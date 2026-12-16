@@ -41,7 +41,7 @@ reports:[
 {id:502,iep:202,period:"Semester",date:"2026-12-08",overall:61,summary:"Sara is progressing in decoding. Fluency practice remains a priority.",observations:"Reading confidence improved with repeated reading."},
 {id:503,iep:204,period:"Quarterly",date:"2026-12-04",overall:74,summary:"Maira completes familiar routines with fewer reminders.",observations:"Task completion improves with visual sequence cards."}
 ]};
-let page="dashboard",studentFilter="",goalFilter="All";
+let page="dashboard",studentFilter="",gradeFilter="",goalFilter="All";
 function student(id){return state.students.find(x=>x.id===Number(id))||{name:"Unassigned",grade:"—"}}
 function iep(id){return state.ieps.find(x=>x.id===Number(id))||{title:"Unknown plan",student:0}}
 function statusPill(s){let c=s==="Active"||s==="On track"||s==="Recorded"||s==="Completed"?"good":s==="At risk"||s==="Review due"||s==="Pending"?"warn":s==="Draft"?"":"bad";return '<span class="pill '+c+'">'+s+'</span>'}
@@ -61,7 +61,7 @@ v+='<div class="grid two" style="margin-top:15px"><section class="card"><h2>Upco
 if(page==="students"){
 v=head("Students","Browse and manage fictional student profiles.",'<button class="btn primary" onclick="openModal(&quot;student&quot;)">＋ Add student</button>');
 v+='<div class="toolbar"><input id="studentSearch" placeholder="Search name or student ID" value="'+studentFilter+'"><select id="gradeFilter"><option value="">All grades</option>'+[...new Set(state.students.map(s=>s.grade))].map(g=>'<option>'+g+'</option>').join("")+'</select></div>';
-let list=state.students.filter(s=>(s.name+" "+s.code).toLowerCase().includes(studentFilter.toLowerCase()));
+let list=state.students.filter(s=>(s.name+" "+s.code).toLowerCase().includes(studentFilter.toLowerCase())&&(!gradeFilter||s.grade===gradeFilter));
 v+='<section class="card"><div class="table-wrap"><table><thead><tr><th>Student</th><th>Grade</th><th>Support area</th><th>Parent / guardian</th><th>Status</th><th>Actions</th></tr></thead><tbody>'+list.map(s=>'<tr><td><div class="person"><span class="initial">'+s.name.split(" ").map(x=>x[0]).join("")+'</span><div><b>'+s.name+'</b><small>'+s.code+'</small></div></div></td><td>'+s.grade+'</td><td>'+s.support+'</td><td>'+s.parent+'</td><td>'+statusPill(s.status)+'</td><td><button class="btn soft" onclick="studentDetails('+s.id+')">View</button></td></tr>').join("")+'</tbody></table></div></section>';
 }
 if(page==="ieps"){
@@ -92,7 +92,7 @@ v=head("About this demo","A guided, transparent preview of the SchoolIEP project
 v+='<div class="notice"><b>Important:</b> This is a standalone portfolio demo. All student names, records, dates, notes and metrics are fictional. Nothing is sent to a school, parent, database or external service.</div><div class="grid about-grid"><section class="card"><h2>What the original project contains</h2><p>SchoolIEP is a React + Vite frontend with a Node.js / Express backend, MongoDB / Mongoose models and JWT middleware. Its repository includes dashboard, student, goal and progress-report screens, plus API modules for IEPs, students, goals, parents and progress.</p><a class="btn" target="_blank" rel="noopener" href="https://github.com/AliShah1029384756/SchoolIEP">View source repository ↗</a></section><section class="card"><h2>What you can explore here</h2><p>Dashboard metrics, sample student profiles, IEP plans, goal progress updates, parent contact profiles, period-based progress reports and a meeting calendar. Forms create local sample records.</p></section><section class="card"><h2>What is simulated</h2><p>Authentication, role permissions, API requests, persistence, report storage, consent workflows and calendar integrations. The role selector changes the displayed context only; it does not enforce security permissions.</p></section><section class="card"><h2>What is not claimed</h2><p>This is not a deployed school system, certified IEP platform, medical service or compliance claim. It does not process real student data or provide educational diagnoses.</p></section></div><p class="footnote">Original repository and implementation details: <a style="color:var(--brand)" href="https://github.com/AliShah1029384756/SchoolIEP">github.com/AliShah1029384756/SchoolIEP</a></p>';
 }
 $("#view").innerHTML=v;
-if(page==="students"){let inp=$("#studentSearch");inp?.addEventListener("input",e=>{studentFilter=e.target.value;let pos=e.target.selectionStart;render();let n=$("#studentSearch");n.focus();n.setSelectionRange(pos,pos)})}
+if(page==="students"){let inp=$("#studentSearch");inp?.addEventListener("input",e=>{studentFilter=e.target.value;let pos=e.target.selectionStart;render();let n=$("#studentSearch");n.focus();n.setSelectionRange(pos,pos)});$("#gradeFilter")?.addEventListener("change",e=>{gradeFilter=e.target.value;render()})}
 }
 function go(p){page=p;$("#app").classList.remove("menu-open");render();window.scrollTo(0,0)}
 $$("[data-page]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
