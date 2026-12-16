@@ -75,6 +75,8 @@ A few things I've built across healthcare, education and computer vision.
 | **VisionSpeak** · Offline computer vision + voice assistant | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/VisionSpeak) |
 | **EduConnect** · Student support and learning platform | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/EduConnect) [![Case Study](https://img.shields.io/badge/Case_Study-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) |
 
+[![Interactive Project Lab](https://img.shields.io/badge/Interactive_Project_Lab-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alishah1029384756.github.io/AliShah1029384756/demos/)
+
 [Explore all projects on my portfolio →](https://alishah1029384756.github.io/AliShah1029384756/projects.html)
 
 ## ◈ Engineering Philosophy
