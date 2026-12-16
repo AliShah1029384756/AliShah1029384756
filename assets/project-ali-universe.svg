@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Project ALI — Personal engineering universe</title>
+<desc id="desc">A custom engineering constellation. A central systems-thinking core connects full-stack engineering, AI integration, healthcare and education products, computer vision, and four named projects.</desc>
+<defs>
+  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#10243a"/><stop offset="1" stop-color="#172b3c"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70f0d2"/><stop offset="1" stop-color="#6aa8ff"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#5edfc9" stop-opacity=".24"/><stop offset="1" stop-color="#5edfc9" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="520" rx="26" fill="url(#space)"/>
+<circle cx="600" cy="255" r="210" fill="url(#halo)" filter="url(#soft)"/>
+<g fill="#a8c6d9" opacity=".55">
+<circle cx="56" cy="70" r="1.6"/><circle cx="175" cy="225" r="1.2"/><circle cx="310" cy="45" r="1.4"/><circle cx="440" cy="470" r="1.3"/><circle cx="760" cy="50" r="1.5"/><circle cx="1015" cy="70" r="1.2"/><circle cx="1130" cy="220" r="1.5"/><circle cx="1040" cy="455" r="1.4"/><circle cx="180" cy="420" r="1.5"/><circle cx="880" cy="475" r="1.2"/><circle cx="680" cy="115" r="1.1"/><circle cx="500" cy="105" r="1.2"/>
+</g>
+<text x="58" y="58" fill="#80e6d5" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="4">PROJECT ALI / 001</text>
+<text x="58" y="88" fill="#f1f7fb" font-family="Arial,sans-serif" font-size="25" font-weight="700">A universe built around useful software.</text>
+<text x="1142" y="62" text-anchor="end" fill="#91aabd" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">PERSONAL ENGINEERING MAP</text>
+<g fill="none" stroke="#52768b" stroke-width="1.4">
+<ellipse cx="600" cy="280" rx="425" ry="155" transform="rotate(-13 600 280)" stroke-dasharray="3 9" opacity=".7"/>
+<ellipse cx="600" cy="280" rx="340" ry="112" transform="rotate(24 600 280)" stroke-dasharray="2 8" opacity=".55"/>
+<path d="M600 270 L230 190 M600 270 L970 190 M600 270 L230 365 M600 270 L970 365" opacity=".8"/>
+<path d="M230 190 L230 365 M970 190 L970 365" stroke-dasharray="4 8" opacity=".35"/>
+</g>
+<g>
+<circle cx="600" cy="270" r="104" fill="#142e40" stroke="#345d70" stroke-width="1.5"/>
+<circle cx="600" cy="270" r="86" fill="#102538" stroke="url(#core)" stroke-width="2.5"/>
+<circle cx="600" cy="270" r="72" fill="none" stroke="#6bdccf" stroke-opacity=".28" stroke-width="1"/>
+<text x="600" y="240" text-anchor="middle" fill="#83e8d8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">THE CORE</text>
+<text x="600" y="274" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" font-weight="700">THINK</text>
+<text x="600" y="301" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" font-weight="700">→ BUILD</text>
+<text x="600" y="326" text-anchor="middle" fill="#a9c2d1" font-family="Arial,sans-serif" font-size="11">Problem-solving first</text>
+</g>
+<g font-family="Arial,sans-serif">
+<g><rect x="76" y="145" width="310" height="88" rx="14" fill="#182f43" stroke="#4b8290"/><circle cx="104" cy="174" r="5" fill="#70e4d0"/><text x="122" y="179" fill="#f4f8fb" font-size="16" font-weight="700">FULL-STACK SYSTEMS</text><text x="104" y="207" fill="#aec4d2" font-size="12">Interfaces · APIs · Data</text></g>
+<g><rect x="814" y="145" width="310" height="88" rx="14" fill="#182f43" stroke="#4b8290"/><circle cx="842" cy="174" r="5" fill="#78b5ff"/><text x="860" y="179" fill="#f4f8fb" font-size="16" font-weight="700">AI INTEGRATION</text><text x="842" y="207" fill="#aec4d2" font-size="12">Useful intelligence in workflows</text></g>
+<g><rect x="76" y="325" width="310" height="88" rx="14" fill="#182f43" stroke="#4b8290"/><circle cx="104" cy="354" r="5" fill="#e8bd77"/><text x="122" y="359" fill="#f4f8fb" font-size="16" font-weight="700">HEALTHCARE + EDTECH</text><text x="104" y="387" fill="#aec4d2" font-size="12">AutiSmart · Spanish Seekho · EduCore</text></g>
+<g><rect x="814" y="325" width="310" height="88" rx="14" fill="#182f43" stroke="#4b8290"/><circle cx="842" cy="354" r="5" fill="#c5a0ff"/><text x="860" y="359" fill="#f4f8fb" font-size="16" font-weight="700">COMPUTER VISION</text><text x="842" y="387" fill="#aec4d2" font-size="12">VisionSpeak · Visual understanding</text></g>
+</g>
+<g font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5" fill="#83a3b8">
+<text x="600" y="475" text-anchor="middle">LEARN CONSTANTLY  /  BUILD WITH PURPOSE  /  IMPROVE THROUGH USE</text>
+</g>
+</svg>
