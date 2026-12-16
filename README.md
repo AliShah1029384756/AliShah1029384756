@@ -1,45 +1,95 @@
-# Syed Muhammad Ali Naqvi
+<!-- PROJECT ALI / ENGINEERING UNIVERSE -->
+<div align="center">
+
+# SYED MUHAMMAD ALI NAQVI
 
 ### Full-Stack Software Engineer · AI Integration · Healthcare & EdTech
 
-<p align="center"><sub>PROJECT ALI · A PERSONAL ENGINEERING UNIVERSE</sub></p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=70E4D0&center=true&vCenter=true&width=650&lines=Turning+ideas+into+useful+systems;Building+for+healthcare+%26+education;Exploring+AI+integration+%26+computer+vision;Learning+by+building%2C+teaching+and+sharing" alt="Animated engineering focus" />
 
-<p align="center">
-  <img src="./assets/project-ali-universe.svg" alt="Project ALI: a custom engineering constellation connecting full-stack systems, AI integration, healthcare and EdTech, and computer vision around a problem-solving core" width="100%" />
+<p><sub>PROJECT ALI · A PERSONAL ENGINEERING UNIVERSE</sub></p>
+
+<img src="./assets/project-ali-universe.svg" alt="Project ALI engineering constellation" width="100%" />
+
+<p>
+  <a href="https://alishah1029384756.github.io/AliShah1029384756/">PORTFOLIO</a> ·
+  <a href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331">LINKEDIN</a> ·
+  <a href="./assets/Syed-Muhammad-Ali-Naqvi-Resume.pdf">RESUME</a> ·
+  <a href="mailto:shahyed99@gmail.com">EMAIL</a>
 </p>
 
-<p align="center">
-  <a href="https://alishah1029384756.github.io/AliShah1029384756/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331">LinkedIn</a> ·
-  <a href="./assets/Syed-Muhammad-Ali-Naqvi-Resume.pdf">Resume</a> ·
-  <a href="mailto:shahyed99@gmail.com">Email</a>
-</p>
-
-I'm a **FAST-NUCES Computer Science graduate** who enjoys turning complex ideas into useful software. My work brings together full-stack development, practical AI integration, and products for learning and healthcare. I also teach computer science, which keeps me grounded in fundamentals and clear problem-solving.
+</div>
 
 ---
 
-## Selected Work
+I'm a **FAST-NUCES Computer Science graduate** who enjoys turning complex ideas into useful software. My work brings together full-stack development, practical AI integration, and products for learning and healthcare. I also teach computer science, which keeps me grounded in fundamentals and clear problem-solving.
 
-A small selection of projects across the domains I enjoy building for.
+## ◈ GitHub Command Centre
 
-| Project | What it explores |
+<p align="center">
+  <img src="https://gitshine.com/card/AliShah1029384756?theme=night" alt="Live GitHub contribution, streak, stars and language statistics" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/card/AliShah1029384756?layout=compact&theme=night" alt="Current and longest GitHub contribution streak" width="49%" />
+  <img src="https://gitshine.com/card/AliShah1029384756?layout=languages&theme=night" alt="GitHub language distribution" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/card/AliShah1029384756?layout=wrapped&theme=night" alt="GitHub year in review" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=AliShah1029384756&theme=onedark&column=4&margin-w=12&margin-h=12" alt="GitHub achievement trophies calculated from public activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/badges/AliShah1029384756" alt="GitHub achievement and activity badges" width="100%" />
+</p>
+
+<details>
+<summary><b>Explore my contribution universe — 3D city and animated snake</b></summary>
+
+<p align="center">
+  <img src="https://gitshine.com/card/AliShah1029384756?layout=city&theme=night" alt="Three-dimensional contribution city built from actual GitHub activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/card/AliShah1029384756?layout=snake&theme=night" alt="Animated snake traversing the actual GitHub contribution calendar" width="100%" />
+</p>
+
+</details>
+
+<sub>These visuals are generated from public GitHub activity. Streaks, trophies, stars and achievements are earned—not manually assigned. Private contributions appear only if GitHub profile settings allow them.</sub>
+
+---
+
+## ◈ Selected Projects
+
+A selection of systems across the domains I enjoy building for.
+
+| Project | Engineering focus |
 |---|---|
 | **[AutiSmart](https://github.com/AliShah1029384756/Fyp-Autismart)** | Collaborative FAST-NUCES final-year project for autism-care support workflows, assessments, progress tracking, and AI-assisted features. *My contribution: Full-Stack Development & AI Integration.* |
 | **[Spanish Seekho](https://github.com/AliShah1029384756/Spanish-Seekho)** | Free Spanish-learning platform designed for Pakistani learners, with Roman Urdu-oriented learning support and Spain-focused content. |
 | **[EduCore](https://github.com/AliShah1029384756/educore-open-learning-hub)** | Open learning hub bringing together 400+ curated educational resources and discovery pathways. |
 | **[VisionSpeak](https://github.com/AliShah1029384756/VisionSpeak)** | Offline Windows vision-and-voice assistant using Python, OpenCV, YOLO11n, and local speech. |
 
+<p align="center">
+  <a href="https://gitshine.com/repo/AliShah1029384756/Fyp-Autismart"><img src="https://gitshine.com/repo/AliShah1029384756/Fyp-Autismart" width="49%" alt="AutiSmart repository activity card" /></a>
+  <a href="https://gitshine.com/repo/AliShah1029384756/Spanish-Seekho"><img src="https://gitshine.com/repo/AliShah1029384756/Spanish-Seekho" width="49%" alt="Spanish Seekho repository activity card" /></a>
+</p>
+
 <sub>AutiSmart is an academic prototype, not a clinically validated diagnostic tool. Spanish Seekho is an independent learning resource, not an accredited CEFR qualification.</sub>
 
 **More work:** [ClinicOS](https://github.com/AliShah1029384756/ClinicOS) · [SchoolIEP](https://github.com/AliShah1029384756/SchoolIEP) · [EduConnect](https://github.com/AliShah1029384756/EduConnect) · [University project archive](https://github.com/AliShah1029384756/university-course-projects)
 
-## Engineering Philosophy
+## ◈ Engineering Philosophy
 
-I like to start with the problem, understand the people and workflow around it, then choose the simplest practical architecture that can solve it. The goal is not to add technology for its own sake; it is to make something clearer, more useful, and dependable.
+I start with the problem, understand the people and workflow around it, then choose the simplest practical architecture that can solve it. The goal is not to add technology for its own sake; it is to make something clearer, more useful, and dependable.
 
 <details>
-<summary>My build loop — from curiosity to a working system</summary>
+<summary><b>My build loop — from curiosity to a working system</b></summary>
 
 1. **Discover** — understand the real user, context, and friction.
 2. **Model** — break the problem into data, workflows, and system boundaries.
@@ -51,15 +101,19 @@ I like to start with the problem, understand the people and workflow around it, 
 
 ```mermaid
 flowchart LR
-    A[Real problem] --> B[Understand the workflow]
-    B --> C[Design the system]
+    A[Real problem] --> B[Understand workflow]
+    B --> C[Design system]
     C --> D[Build & integrate]
-    D --> E[Test with real use cases]
+    D --> E[Test real use cases]
     E --> F[Improve]
     F -. feedback .-> B
 ```
 
-## Technical Toolkit
+## ◈ Technical Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,c,cpp,java,react,nodejs,express,mongodb,mysql,sqlite,firebase,git,github,linux,postman&perline=8" alt="Languages, frameworks, databases and tools used across projects" />
+</p>
 
 - **Languages:** JavaScript, Python, C, C++, Java, SQL
 - **Frontend & backend:** React, Node.js, Express, REST APIs, HTML, CSS
@@ -69,7 +123,7 @@ flowchart LR
 
 *Tools listed reflect hands-on use across projects and learning; depth varies by technology.*
 
-## Experience
+## ◈ Beyond the Code
 
 **Digital Marketing Intern · Atlas Honda Pakistan**  
 *June–August 2026 · Lahore*  
@@ -79,13 +133,15 @@ Completed a six-week internship and gained exposure to digital marketing workflo
 *August 2022–Present*  
 Teach computer science and support students through practical learning, mentoring, and day-to-day hostel responsibilities.
 
-## Education
-
-**BS Computer Science** · FAST-NUCES, Chiniot-Faisalabad Campus  
-*2022–2026*
+**BS Computer Science · FAST-NUCES, Chiniot-Faisalabad Campus**  
+*2022–2026 · Graduate*
 
 ---
 
-<p align="center">
-  <sub>Curiosity is the starting point. Engineering is how I turn it into something useful.</sub>
-</p>
+<div align="center">
+
+*Curiosity is the starting point. Engineering is how I turn it into something useful.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10243A,50:176B72,100:70E4D0&height=100&section=footer" width="100%" alt="Decorative teal wave footer" />
+
+</div>
