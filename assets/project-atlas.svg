@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030" role="img" aria-labelledby="title desc">
+<title id="title">Project ALI — Selected engineering projects</title>
+<desc id="desc">Four project cards showing verified system architecture for AutiSmart, Spanish Seekho, VisionSpeak and EduConnect.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091522"/><stop offset=".55" stop-color="#10283a"/><stop offset="1" stop-color="#0b1d2b"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#70e4d0"/><stop offset="1" stop-color="#4aa7d8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  <style>
+    .eyebrow{font:600 14px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#70e4d0}
+    .heading{font:700 39px 'Segoe UI',Arial,sans-serif;fill:#f3f7fb}
+    .sub{font:16px 'Segoe UI',Arial,sans-serif;fill:#a8bdcb}
+    .name{font:700 25px 'Segoe UI',Arial,sans-serif;fill:#f3f7fb}
+    .tag{font:600 12px 'Segoe UI',Arial,sans-serif;letter-spacing:1.3px;fill:#70e4d0}
+    .body{font:15px 'Segoe UI',Arial,sans-serif;fill:#c5d3dc}
+    .node{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#e8f2f7}
+    .small{font:13px 'Segoe UI',Arial,sans-serif;fill:#91a9b8}
+    .line{stroke:#4b8793;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .card{fill:#102637;stroke:#24485a;stroke-width:1.5}
+    .nodebox{fill:#17394a;stroke:#326879;stroke-width:1.2}
+  </style>
+</defs>
+<rect width="1200" height="1030" rx="30" fill="url(#bg)"/>
+<circle cx="1050" cy="100" r="180" fill="#2aa89b" opacity=".12" filter="url(#glow)"/>
+<circle cx="120" cy="900" r="160" fill="#398dc1" opacity=".10" filter="url(#glow)"/>
+<text x="64" y="72" class="eyebrow">PROJECT ALI / ENGINEERING PORTFOLIO</text>
+<text x="64" y="126" class="heading">Ideas, translated into working systems.</text>
+<text x="64" y="160" class="sub">A selection of real builds across healthcare, learning, computer vision and student support.</text>
+<rect x="64" y="190" width="1072" height="2" rx="1" fill="url(#accent)" opacity=".75"/>
+
+<!-- AutiSmart -->
+<rect x="64" y="224" width="520" height="340" rx="22" class="card"/>
+<rect x="64" y="224" width="7" height="340" rx="3" fill="#70e4d0"/>
+<text x="94" y="266" class="tag">01 / HEALTHCARE-ADJACENT · TEAM FYP</text>
+<text x="94" y="305" class="name">AutiSmart</text>
+<text x="94" y="334" class="body">AI-assisted autism-care support workflows</text>
+<rect x="94" y="365" width="130" height="48" rx="10" class="nodebox"/><text x="159" y="394" text-anchor="middle" class="node">React + Vite</text>
+<path d="M224 389 H250" class="line"/><path d="M244 383 L251 389 L244 395" class="line"/>
+<rect x="252" y="365" width="130" height="48" rx="10" class="nodebox"/><text x="317" y="394" text-anchor="middle" class="node">Express API</text>
+<path d="M382 389 H408" class="line"/><path d="M402 383 L409 389 L402 395" class="line"/>
+<rect x="410" y="365" width="144" height="48" rx="10" class="nodebox"/><text x="482" y="394" text-anchor="middle" class="node">MongoDB</text>
+<path d="M317 413 V437 H482 V413" class="line" opacity=".7"/>
+<rect x="252" y="441" width="302" height="42" rx="9" fill="#193c4d" stroke="#4c8c92"/><text x="403" y="467" text-anchor="middle" class="node">Groq AI · Nodemailer OTP</text>
+<text x="94" y="518" class="small">My documented role: Full-Stack Development &amp; AI Integration</text>
+<text x="94" y="541" class="small">Team project · academic prototype · non-diagnostic</text>
+
+<!-- Spanish Seekho -->
+<rect x="616" y="224" width="520" height="340" rx="22" class="card"/>
+<rect x="616" y="224" width="7" height="340" rx="3" fill="#f0c878"/>
+<text x="646" y="266" class="tag" fill="#f0c878">02 / EDTECH · INDEPENDENT BUILD</text>
+<text x="646" y="305" class="name">Spanish Seekho</text>
+<text x="646" y="334" class="body">Spanish learning designed for Pakistani learners</text>
+<rect x="646" y="365" width="135" height="48" rx="10" class="nodebox"/><text x="713" y="394" text-anchor="middle" class="node">HTML / CSS</text>
+<path d="M781 389 H807" class="line"/><path d="M801 383 L808 389 L801 395" class="line"/>
+<rect x="809" y="365" width="135" height="48" rx="10" class="nodebox"/><text x="876" y="394" text-anchor="middle" class="node">Vanilla JS</text>
+<path d="M944 389 H970" class="line"/><path d="M964 383 L971 389 L964 395" class="line"/>
+<rect x="972" y="365" width="134" height="48" rx="10" class="nodebox"/><text x="1039" y="394" text-anchor="middle" class="node">Browser</text>
+<rect x="646" y="441" width="460" height="42" rx="9" fill="#193c4d" stroke="#4c8c92"/><text x="876" y="467" text-anchor="middle" class="node">Lessons · Practice · localStorage progress</text>
+<text x="646" y="518" class="small">Roman Urdu-first learning direction · Castilian Spanish</text>
+<text x="646" y="541" class="small">Free core learning · service-worker cache configured</text>
+
+<!-- VisionSpeak -->
+<rect x="64" y="592" width="520" height="340" rx="22" class="card"/>
+<rect x="64" y="592" width="7" height="340" rx="3" fill="#8db7ff"/>
+<text x="94" y="634" class="tag">03 / COMPUTER VISION · LOCAL APP</text>
+<text x="94" y="673" class="name">VisionSpeak</text>
+<text x="94" y="702" class="body">Offline object detection with voice announcements</text>
+<rect x="94" y="733" width="130" height="48" rx="10" class="nodebox"/><text x="159" y="762" text-anchor="middle" class="node">Webcam</text>
+<path d="M224 757 H250" class="line"/><path d="M244 751 L251 757 L244 763" class="line"/>
+<rect x="252" y="733" width="130" height="48" rx="10" class="nodebox"/><text x="317" y="762" text-anchor="middle" class="node">OpenCV</text>
+<path d="M382 757 H408" class="line"/><path d="M402 751 L409 757 L402 763" class="line"/>
+<rect x="410" y="733" width="144" height="48" rx="10" class="nodebox"/><text x="482" y="762" text-anchor="middle" class="node">YOLO11n</text>
+<rect x="94" y="809" width="460" height="42" rx="9" fill="#193c4d" stroke="#4c8c92"/><text x="324" y="835" text-anchor="middle" class="node">Streamlit UI · pyttsx3 voice output</text>
+<text x="94" y="884" class="small">Windows 10 · CPU mode · model setup requires initial download</text>
+<text x="94" y="907" class="small">English / Urdu speech depends on installed Windows voices</text>
+
+<!-- EduConnect -->
+<rect x="616" y="592" width="520" height="340" rx="22" class="card"/>
+<rect x="616" y="592" width="7" height="340" rx="3" fill="#d6a5ff"/>
+<text x="646" y="634" class="tag">04 / EDTECH · FULL-STACK PLATFORM</text>
+<text x="646" y="673" class="name">EduConnect</text>
+<text x="646" y="702" class="body">Student support, community and counseling workflows</text>
+<rect x="646" y="733" width="135" height="48" rx="10" class="nodebox"/><text x="713" y="762" text-anchor="middle" class="node">Web UI</text>
+<path d="M781 757 H807" class="line"/><path d="M801 751 L808 757 L801 763" class="line"/>
+<rect x="809" y="733" width="135" height="48" rx="10" class="nodebox"/><text x="876" y="762" text-anchor="middle" class="node">Express</text>
+<path d="M944 757 H970" class="line"/><path d="M964 751 L971 757 L964 763" class="line"/>
+<rect x="972" y="733" width="134" height="48" rx="10" class="nodebox"/><text x="1039" y="762" text-anchor="middle" class="node">MongoDB</text>
+<rect x="646" y="809" width="460" height="42" rx="9" fill="#193c4d" stroke="#4c8c92"/><text x="876" y="835" text-anchor="middle" class="node">Forum · Counseling · Resources · Progress</text>
+<text x="646" y="884" class="small">Node.js · Express · Mongoose · JWT · security middleware</text>
+<text x="646" y="907" class="small">Student-support platform · active development codebase</text>
+
+<text x="64" y="982" class="eyebrow">BUILD WITH PURPOSE · VERIFY THE DETAILS · KEEP LEARNING</text>
+<text x="1136" y="982" text-anchor="end" class="small">PROJECT ALI / 2026</text>
+</svg>
