@@ -2,8 +2,10 @@
 
 ### Full-Stack Software Engineer · AI Integration · Healthcare & EdTech
 
+<p align="center"><sub>PROJECT ALI · A PERSONAL ENGINEERING UNIVERSE</sub></p>
+
 <p align="center">
-  <img src="./assets/engineering-systems-map.svg" alt="Engineering systems map: software engineering, AI integration, healthcare and EdTech, and computer vision connected by a problem-solving core" width="100%" />
+  <img src="./assets/project-ali-universe.svg" alt="Project ALI: a custom engineering constellation connecting full-stack systems, AI integration, healthcare and EdTech, and computer vision around a problem-solving core" width="100%" />
 </p>
 
 <p align="center">
@@ -32,9 +34,20 @@ A small selection of projects across the domains I enjoy building for.
 
 **More work:** [ClinicOS](https://github.com/AliShah1029384756/ClinicOS) · [SchoolIEP](https://github.com/AliShah1029384756/SchoolIEP) · [EduConnect](https://github.com/AliShah1029384756/EduConnect) · [University project archive](https://github.com/AliShah1029384756/university-course-projects)
 
-## How I Approach Building
+## Engineering Philosophy
 
-I like to start with the problem, understand the people and workflow around it, then choose the simplest practical architecture that can solve it.
+I like to start with the problem, understand the people and workflow around it, then choose the simplest practical architecture that can solve it. The goal is not to add technology for its own sake; it is to make something clearer, more useful, and dependable.
+
+<details>
+<summary>My build loop — from curiosity to a working system</summary>
+
+1. **Discover** — understand the real user, context, and friction.
+2. **Model** — break the problem into data, workflows, and system boundaries.
+3. **Build** — integrate the smallest practical set of technologies.
+4. **Validate** — test real use cases, edge cases, and the experience on mobile.
+5. **Refine** — improve what evidence and actual use reveal.
+
+</details>
 
 ```mermaid
 flowchart LR
@@ -74,5 +87,5 @@ Teach computer science and support students through practical learning, mentorin
 ---
 
 <p align="center">
-  <sub>Curiosity keeps me learning. Engineering turns that learning into something useful.</sub>
+  <sub>Curiosity is the starting point. Engineering is how I turn it into something useful.</sub>
 </p>
