@@ -64,55 +64,18 @@ I'm a **FAST-NUCES Computer Science graduate** who enjoys turning complex ideas 
 
 ---
 
-## ◈ Selected Projects
+## ◈ Featured Projects
 
-I prefer building around real workflows: helping caregivers, making learning accessible, exploring local computer vision, and connecting student-support services.
+A few things I've built across healthcare, education and computer vision.
 
-<p align="center">
-  <img src="./assets/project-atlas.svg" alt="Project Atlas — architecture snapshots of AutiSmart, Spanish Seekho, VisionSpeak and EduConnect" width="100%" />
-</p>
+| Project | Quick look |
+|---|---|
+| **AutiSmart** · AI-assisted healthcare support *(team FYP)* | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/Fyp-Autismart) [![Case Study](https://img.shields.io/badge/Case_Study-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alishah1029384756.github.io/AliShah1029384756/projects/autismart.html) |
+| **Spanish Seekho** · Spanish learning for Pakistani learners | [![Live Website](https://img.shields.io/badge/Live_Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alishah1029384756.github.io/Spanish-Seekho/) [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/Spanish-Seekho) |
+| **VisionSpeak** · Offline computer vision + voice assistant | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/VisionSpeak) |
+| **EduConnect** · Student support and learning platform | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliShah1029384756/EduConnect) [![Case Study](https://img.shields.io/badge/Case_Study-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) |
 
-### 01 · [AutiSmart — AI-Assisted Autism Care Platform](https://github.com/AliShah1029384756/Fyp-Autismart)
-<sub>HEALTHCARE-ADJACENT · TEAM FINAL YEAR PROJECT · 2025–2026</sub>
-
-A collaborative FAST-NUCES FYP bringing together caregiver and child profiles, structured assessment workflows, progress history, therapy-oriented activities, role-based access, and AI-assisted content.
-
-- **My documented contribution:** Full-Stack Development & AI Integration.
-- **Architecture:** React + Vite → Express / Node.js → MongoDB; Groq API for AI-assisted generation and Nodemailer for email OTP.
-- **Scope:** Academic prototype, not a clinically validated diagnostic or treatment system.
-- **Explore:** [Repository](https://github.com/AliShah1029384756/Fyp-Autismart) · [Portfolio case study](https://alishah1029384756.github.io/AliShah1029384756/projects/autismart.html)
-
-### 02 · [Spanish Seekho — Spanish Learning for Pakistani Learners](https://github.com/AliShah1029384756/Spanish-Seekho)
-<sub>EDTECH · INDEPENDENT BUILD · FREE CORE LEARNING</sub>
-
-A mobile-first Spanish learning platform focused on making Spain-oriented Spanish more accessible to Pakistani learners, with Roman Urdu learning support, English meanings, Urdu-script pronunciation approximations, lesson pathways, and practice activities.
-
-- **Architecture:** Static HTML / CSS / JavaScript with browser-local progress storage.
-- **Learning design:** Castilian Spanish, A1–C2 pathway structure, practice tools, and Spain Life modules.
-- **Honest status:** Curriculum routes exist at multiple levels, but implementation, language coverage, and QA are still being refined; it is not an accredited CEFR qualification.
-- **Explore:** [Repository](https://github.com/AliShah1029384756/Spanish-Seekho) · [Live learning platform](https://alishah1029384756.github.io/Spanish-Seekho/)
-
-### 03 · [VisionSpeak — Offline Vision & Voice Assistant](https://github.com/AliShah1029384756/VisionSpeak)
-<sub>COMPUTER VISION · WINDOWS DESKTOP · LOCAL INFERENCE</sub>
-
-A Windows 10 application that uses a laptop webcam to detect selected everyday objects and announce detections through local speech.
-
-- **Architecture:** Webcam → OpenCV → pretrained YOLO11n → Streamlit interface → pyttsx3 speech.
-- **Runtime:** CPU mode; after the initial setup and model download, the application can run without internet.
-- **Language note:** English / Urdu voice output depends on the speech voices installed in Windows.
-- **Explore:** [Repository](https://github.com/AliShah1029384756/VisionSpeak)
-
-### 04 · [EduConnect — Student Support Platform](https://github.com/AliShah1029384756/EduConnect)
-<sub>EDTECH · FULL-STACK WEB APPLICATION</sub>
-
-A student-support platform concept bringing community discussion, counseling requests, resource discovery, progress tracking, and profile workflows into one place.
-
-- **Architecture:** Browser UI → Node.js / Express routes and controllers → MongoDB via Mongoose.
-- **Engineering focus:** Authentication, role-aware workflows, modular backend structure, and security middleware.
-- **Status:** Active development codebase; capabilities and deployment status should be assessed from the repository.
-- **Explore:** [Repository](https://github.com/AliShah1029384756/EduConnect) · [Portfolio case study](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html)
-
-**More experiments & coursework:** [ClinicOS](https://github.com/AliShah1029384756/ClinicOS) · [SchoolIEP](https://github.com/AliShah1029384756/SchoolIEP) · [EduCore Open Learning Hub](https://github.com/AliShah1029384756/educore-open-learning-hub) · [University project archive](https://github.com/AliShah1029384756/university-course-projects)
+[Explore all projects on my portfolio →](https://alishah1029384756.github.io/AliShah1029384756/projects.html)
 
 ## ◈ Engineering Philosophy
 
