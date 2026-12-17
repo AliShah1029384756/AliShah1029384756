@@ -140,3 +140,10 @@ Teach computer science and support students through practical learning, mentorin
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10243A,50:176B72,100:70E4D0&height=100&section=footer" width="100%" alt="Decorative teal wave footer" />
 
 </div>
+
+## Explore My Work
+
+- **Portfolio:** https://alishah1029384756.github.io/AliShah1029384756/
+- **Projects & case studies:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
+- **Interactive project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
+- **Spanish Seekho — live learning app:** https://alishah1029384756.github.io/Spanish-Seekho/
