@@ -111,12 +111,39 @@
         <a class="world-pillar pillar-explore" href="skills.html"><span class="pillar-number">03 / EXPLORE</span><span class="pillar-symbol" aria-hidden="true">◎</span><h3>Stay curious. Keep learning.</h3><p>AI-assisted building, computer vision, data, robotics and open learning resources.</p><span class="pillar-link">Explore capabilities ↗</span></a>
       </div>
     </section>
+    <section class="world-playground" aria-labelledby="playground-title">
+      <div class="world-section-heading"><div><p class="tag">A LITTLE INTERACTIVE DETOUR</p><h2 id="playground-title">Explore. Don't just scroll.</h2></div><span class="playground-note">2 small ways to get to know me</span></div>
+      <div class="playground-grid">
+        <div class="explore-console">
+          <p class="console-label">PICK A PATH</p>
+          <div class="explore-choices" role="group" aria-label="Choose what to explore">
+            <button class="explore-choice is-selected" type="button" data-explore="build" aria-pressed="true"><span>⌘</span><strong>BUILD</strong><small>Ideas into useful things</small></button>
+            <button class="explore-choice" type="button" data-explore="teach" aria-pressed="false"><span>✳</span><strong>TEACH</strong><small>Make hard things clearer</small></button>
+            <button class="explore-choice" type="button" data-explore="explore" aria-pressed="false"><span>◎</span><strong>EXPLORE</strong><small>Follow the curiosity</small></button>
+          </div>
+          <div class="explore-detail" id="explore-detail" aria-live="polite">
+            <p class="detail-eyebrow">01 / BUILD</p><h3>I like turning real problems into working systems.</h3><p>From healthcare and education platforms to AI-assisted experiments, I enjoy connecting the pieces that make an idea useful.</p><a href="projects.html">See what I've built ↗</a>
+          </div>
+        </div>
+        <div class="quick-quiz" id="quick-quiz">
+          <div class="quiz-topline"><p class="console-label">THE 20-SECOND ALI QUIZ</p><span class="quiz-progress" id="quiz-progress">01 / 03</span></div>
+          <h3 id="quiz-question">Which project area has been a major part of my work?</h3>
+          <div class="quiz-options" id="quiz-options">
+            <button type="button" class="quiz-option" data-answer="wrong">Food delivery</button>
+            <button type="button" class="quiz-option" data-answer="correct">Healthcare &amp; education tech</button>
+            <button type="button" class="quiz-option" data-answer="wrong">Travel booking</button>
+          </div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite">Pick an answer to see if you got it.</p>
+          <div class="quiz-footer"><span id="quiz-score">SCORE 0</span><button type="button" id="quiz-next" disabled>Next question →</button></div>
+        </div>
+      </div>
+    </section>
     <section class="world-featured" aria-labelledby="world-featured-title">
       <div class="world-section-heading"><div><p class="tag">SELECTED WORK</p><h2 id="world-featured-title">A few things I’ve built.</h2></div><a class="text-link" href="projects.html">See all projects ↗</a></div>
       <div class="world-projects">
-        <a class="world-project project-autismart" href="projects/autismart.html"><span class="project-kicker">FLAGSHIP · TEAM FINAL YEAR PROJECT</span><span class="project-index">01</span><h3>AutiSmart</h3><p>An academic autism-support platform bringing structured assessments, progress tracking and therapy-oriented activities into one experience.</p><span class="project-contribution">My role: Full-stack development & AI integration</span><span class="project-open">Explore case study ↗</span></a>
-        <a class="world-project project-clinicos" href="projects/clinicos.html"><span class="project-kicker">HEALTHCARE WORKFLOWS</span><span class="project-index">02</span><h3>ClinicOS</h3><p>A full-stack system for patient records, therapy sessions, treatment plans and progress workflows.</p><span class="project-open">Explore case study ↗</span></a>
-        <a class="world-project project-schooliep" href="projects/schooliep.html"><span class="project-kicker">EDUCATION TECHNOLOGY</span><span class="project-index">03</span><h3>SchoolIEP</h3><p>An education platform for student records, IEP goals, parent coordination and progress reporting.</p><span class="project-open">Explore case study ↗</span></a>
+        <a class="world-project project-autismart" href="projects.html"><span class="project-kicker">FLAGSHIP · TEAM FINAL YEAR PROJECT</span><span class="project-index">01</span><h3>AutiSmart</h3><p>An academic autism-support platform bringing structured assessments, progress tracking and therapy-oriented activities into one experience.</p><span class="project-contribution">My role: Full-stack development & AI integration</span><span class="project-open">Explore case study ↗</span></a>
+        <a class="world-project project-clinicos" href="projects.html"><span class="project-kicker">HEALTHCARE WORKFLOWS</span><span class="project-index">02</span><h3>ClinicOS</h3><p>A full-stack system for patient records, therapy sessions, treatment plans and progress workflows.</p><span class="project-open">Explore case study ↗</span></a>
+        <a class="world-project project-schooliep" href="projects.html"><span class="project-kicker">EDUCATION TECHNOLOGY</span><span class="project-index">03</span><h3>SchoolIEP</h3><p>An education platform for student records, IEP goals, parent coordination and progress reporting.</p><span class="project-open">Explore case study ↗</span></a>
       </div>
     </section>
     <section class="world-journey">
@@ -147,6 +174,6 @@
     <p><strong>Syed Muhammad Ali Naqvi</strong> · Full-Stack Software Engineer · Healthcare & EdTech · Educator & Mentor</p>
     <p class="footer-fine">Build with purpose. Teach with clarity. Document with care.</p>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js"></script>\n  <script src="home-interactions.js"></script>
 </body>
 </html>
