@@ -25,9 +25,8 @@ return (!query||hay.includes(query))&&(category==="All"||p.category===category)&
 }
 function card(p,index){
 const links=[link(p.live,"Live site",true),link(p.demo,"Interactive demo"),link(p.source,"Source code"),link(p.case,"Project story")].filter(Boolean).join("");
-const initials=String(p.name||"").split(/\\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-const number=String(index+1).padStart(2,"0");
-return '<article class="archive-card archive-card-'+(index%4+1)+'"><div class="archive-card-visual"><span class="archive-card-number">ENTRY / '+number+'</span><strong aria-hidden="true">'+esc(initials)+'</strong><span class="archive-card-stamp">'+esc((p.kind||"PROJECT").toUpperCase())+'</span></div><div class="archive-card-body"><div class="archive-card-top"><span>'+esc(p.kind||"Project")+'</span><span>'+esc(p.category||"")+'</span></div><h3>'+esc(p.name)+'</h3><p class="archive-card-desc">'+esc(p.description)+'</p><div class="archive-contribution"><small>MY CONTRIBUTION</small><b>'+esc(p.role||"")+'</b></div>'+(p.tags&&p.tags.length?'<div class="archive-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>':"")+'<div class="archive-links">'+(links||'<span class="archive-no-links">No public link currently listed</span>')+'</div></div></article>';
+const number=String(index+1).padStart(3,"0");
+return '<article class="archive-card archive-card-'+(index%4+1)+'"><div class="archive-record-head"><span class="archive-record-no">FILE NO. '+number+'</span><span class="archive-record-type">'+esc(p.kind||"PROJECT")+'</span></div><div class="archive-card-body"><div class="archive-card-top"><span>'+esc(p.category||"COLLECTION")+'</span><span>CATALOGUED</span></div><h3>'+esc(p.name)+'</h3><p class="archive-card-desc">'+esc(p.description)+'</p><div class="archive-contribution"><small>MY CONTRIBUTION</small><b>'+esc(p.role||"")+'</b></div>'+(p.tags&&p.tags.length?'<div class="archive-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>':"")+'<div class="archive-links">'+(links||'<span class="archive-no-links">No public link currently listed</span>')+'</div></div><span class="archive-record-corner" aria-hidden="true">✳</span></article>';
 }
 function render(){
 let found=items.filter(matches);
