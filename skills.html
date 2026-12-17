@@ -14,8 +14,9 @@
   <meta property="og:url" content="https://alishah1029384756.github.io/AliShah1029384756/skills.html" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="recovery.css" />
+  <link rel="stylesheet" href="skills.css" />
 </head>
-<body id="top">
+<body id="top" class="skills-page">
   <div class="noise"></div>
   <nav class="global-nav"><div class="nav-container"><a href="index.html" class="nav-logo">Syed Muhammad Ali Naqvi</a><div class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="projects.html" class="nav-link">Projects</a><a href="skills.html" class="nav-link">Skills &amp; Tools</a><a href="cv.html" class="nav-link">CV</a><a href="about.html" class="nav-link">About</a><a href="sites.html" class="nav-link">Sites</a><a href="about.html#contact" class="nav-link">Contact</a><details class="nav-explore"><summary class="nav-link">Explore <span aria-hidden="true">⌄</span></summary><div class="nav-explore-menu"><a class="nav-link" href="workflows.html">How I Build</a><a class="nav-link" href="project-archive.html">Project Archive</a><a class="nav-link" href="sites.html">Learning &amp; Digital Sites</a><a class="nav-link external" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer noopener">GitHub ↗</a></div></details></div><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button></div></nav>
   <header class="hero">
@@ -25,7 +26,13 @@
     <p class="lead">A broad, practical Computer Science toolkit built through university coursework, personal projects, teaching, experimentation and independent learning. This page shows the areas I work in — not a claim that I am an expert in every tool listed.</p>
     <div class="cta-row"><a class="btn" href="projects.html">See Skills in Projects →</a><a class="btn btn-ghost" href="cv.html">Professional CV →</a></div>
   </header>
-  <main>
+  <main class="skills-main">
+    <section class="skills-command" aria-label="Explore skills">
+      <div class="skills-command-copy"><p class="tag">EXPLORE THE TOOLKIT</p><h2>Find a skill. See the bigger picture.</h2><p>Search the technologies, browse by domain, or explore the capabilities behind the work.</p></div>
+      <label class="skills-search-wrap"><span aria-hidden="true">⌕</span><input id="skills-search" type="search" placeholder="Search React, Python, AI, databases..." autocomplete="off" aria-label="Search skills and tools"><kbd>/</kbd></label>
+      <div class="skills-filter-row" id="skills-filters" aria-label="Filter skill categories"></div>
+      <p class="skills-result-count" id="skills-result-count" aria-live="polite">Explore all areas</p>
+    </section>
     <section class="panel"><h2>How to read this page</h2><p>My experience varies by technology. I have used tools in the ways university work naturally requires: coursework, assignments, academic and personal projects, practical exercises and self-directed learning. Not every tool has the same depth of use, and listing a tool does not mean expert-level proficiency. I prefer to show my real learning and practical exposure honestly; project pages provide concrete evidence where available.</p></section>
     <section class="panel" id="capabilities">
       <p class="tag">Beyond the technology list</p>
@@ -77,5 +84,6 @@
   </main>
   <footer><div class="footer-links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="sites.html">Sites</a><a href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer noopener">LinkedIn</a></div><p><strong>Syed Muhammad Ali Naqvi</strong> · FAST-NUCES BSCS Graduate · Software Engineer · AI-Orchestrated Builder · Educator & Mentor</p><p class="footer-fine">Build with purpose. Teach with clarity. Learn continuously.</p></footer>
   <script src="script.js"></script>
+  <script src="skills.js"></script>
 </body>
 </html>
