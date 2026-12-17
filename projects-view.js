@@ -8,8 +8,7 @@ let active="All",query="";
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const action=(url,label,primary)=>url?'<a '+(primary?'class="primary" ':'')+'href="'+esc(url)+'">'+label+' <span aria-hidden="true">↗</span></a>':"";
 function card(p,i){
-const main=p.live||p.demo||p.source;
-const mainLabel=p.live?"Open Live Project":p.demo?"Explore Project Demo":"Explore Project";
+
 const featured=view==="projects";
 const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
 const role=esc(p.role);
@@ -19,7 +18,7 @@ return '<article class="project-card '+(featured?'project-showcase ':'')+(p.feat
 '<h3>'+esc(p.name)+'</h3><p class="project-description">'+esc(p.description)+'</p>'+
 '<div class="project-role"><span>CONTRIBUTION</span><b>'+role+'</b></div>'+
 '<div class="project-tags">'+(p.tags||[]).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>'+
-'<div class="project-actions">'+action(main,mainLabel,true)+action(p.demo&&p.live?p.demo:"", "Try Demo")+action(p.case,"Case Study")+action(p.source,"Source Code")+'</div></div></article>';
+'<div class="project-actions">'+action(p.case,"Explore Project Story",true)+action(p.live,"Open Live Site")+action(p.demo,"Try Interactive Demo")+action(p.source,"Source Code")+'</div></div></article>';
 }
 function filtered(){return items.filter(p=>{const q=(p.name+" "+p.description+" "+p.category+" "+p.kind+" "+p.role+" "+(p.tags||[]).join(" ")).toLowerCase();return(active==="All"||p.category===active)&&(!query||q.includes(query))&&(view!=="projects"||p.featured)&&(view!=="gallery"||(p.demo||p.live))&&(view!=="archive"||!p.featured)&&(view!=="case-studies"||!!p.case)})}
 function render(){
