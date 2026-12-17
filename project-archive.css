@@ -9,7 +9,7 @@
 .archive-controls input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--glass);color:var(--text);font:inherit;outline-offset:3px}
 .archive-control-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:11px}
 .archive-chip-list{display:flex;gap:7px;overflow:auto;max-width:100%;padding:2px 0;scrollbar-width:thin}
-.archive-chip-list button,.archive-empty button{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:8px 12px;background:var(--glass);color:var(--text-dim);font:600 11px inherit;cursor:pointer}
+.archive-chip-list button,.archive-empty button{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:8px 12px;background:var(--glass);color:var(--text-dim);font:600 11px/1.2 sans-serif;cursor:pointer}
 .archive-chip-list button[aria-pressed=true]{background:var(--text);color:var(--bg-0);border-color:var(--text)}
 .archive-control-row select{min-height:34px;max-width:100%;border:1px solid var(--line);border-radius:9px;padding:7px 9px;background:var(--glass);color:var(--text);font:inherit;font-size:11px}
 .archive-result-count{font-size:11px;color:var(--text-dim);margin:10px 0 0}
