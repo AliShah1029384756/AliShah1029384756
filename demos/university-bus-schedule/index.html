@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d2c">
+<title>Bus Schedule Optimizer | Interactive Demo</title>
+<meta name="description" content="Browser-based educational preview of the Bus Schedule Optimizer coursework: linear programming, driver assignment and transportation allocation.">
+<style>
+:root{color-scheme:dark;--bg:#0b1420;--panel:#132235;--panel2:#192b40;--line:#2b4058;--ink:#edf4fb;--muted:#a8b8ca;--mint:#70dfc2;--blue:#82b8ff;--amber:#ffd080;--red:#ff9d9d}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#18334a 0,transparent 38%),var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.wrap{width:min(1120px,92%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.top a{color:var(--mint);text-decoration:none;font-weight:700}.hero{padding:42px 0 28px}.eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:800}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.03;margin:12px 0}.hero p{max-width:740px;color:var(--muted);font-size:17px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chip{border:1px solid var(--line);background:#102033;border-radius:999px;padding:6px 11px;color:#c8d8e8;font-size:12px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:11px 15px;border-radius:11px;cursor:pointer;font:inherit;font-weight:700}.tab[aria-selected=true]{background:var(--mint);border-color:var(--mint);color:#09231f}.panel{display:none;background:linear-gradient(145deg,#15283c,#101d2d);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,28px);margin-bottom:24px}.panel.active{display:block}.panel h2{margin:0 0 5px;font-size:26px}.intro{color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fieldbox{background:#0d1a29;border:1px solid var(--line);border-radius:14px;padding:16px}.fieldbox h3{margin:0 0 12px;font-size:15px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:#bdccdc;font-weight:700}.field input,.field select,.field textarea{width:100%;background:#14263a;border:1px solid #38516c;border-radius:9px;color:var(--ink);padding:10px;font:inherit}.field textarea{min-height:92px;resize:vertical}.hint{font-size:12px;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.btn{border:1px solid var(--line);border-radius:10px;background:#20364d;color:var(--ink);padding:10px 14px;font:inherit;font-weight:750;cursor:pointer}.btn.primary{background:var(--mint);border-color:var(--mint);color:#09231f}.result{margin-top:16px;background:#091522;border:1px solid #2c4c60;border-radius:13px;padding:16px;min-height:100px;overflow:auto}.result h3{margin:0 0 10px;color:var(--mint)}.result p{margin:6px 0;color:#d5e2ef}.metric{display:inline-block;background:#19364a;border-radius:10px;padding:9px 12px;margin:4px 6px 4px 0}.metric b{display:block;font-size:22px;color:var(--mint)}table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}td,th{border:1px solid #334b62;padding:8px;text-align:center}th{background:#1a3045;color:#d8e7f5}.good{color:var(--mint)}.warn{color:var(--amber)}.footnote{border-left:3px solid var(--amber);padding:10px 13px;background:#2a251b;color:#ead8b7;border-radius:0 9px 9px 0;font-size:13px;margin:18px 0}.footer{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--muted);font-size:13px}.footer a{color:var(--mint)}@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{padding-top:22px}.top{align-items:flex-start}.panel{border-radius:15px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a href="../../index.html">← Portfolio</a><a href="https://github.com/AliShah1029384756/university-course-projects/tree/main/Bus%20Schedule%20Optimizer" target="_blank" rel="noopener">Original coursework ↗</a></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">FAST-NUCES · Operations Research</div><h1>Bus Schedule<br>Optimizer</h1><p>An interactive browser preview of the coursework's three optimization areas: route planning with linear programming, driver-to-route assignment, and bus/resource distribution between sources and destinations.</p><div class="chips"><span class="chip">Linear Programming</span><span class="chip">Hungarian Assignment</span><span class="chip">Transportation Models</span><span class="chip">Educational Preview</span></div></section>
+<nav class="tabs" aria-label="Optimization modules"><button class="tab" aria-selected="true" data-tab="lp">01 · Route / Simplex</button><button class="tab" aria-selected="false" data-tab="assign">02 · Driver Assignment</button><button class="tab" aria-selected="false" data-tab="transport">03 · Bus Distribution</button></nav>
+<section class="panel active" id="lp"><h2>Route Optimization · Linear Programming</h2><p class="intro">A compact two-variable LP workbench. Enter an objective and ≤ constraints; the preview evaluates feasible corner points and reports the best result.</p><div class="grid"><div class="fieldbox"><h3>Problem definition</h3><div class="field"><label>Objective coefficients (x, y)</label><input id="lpObj" value="3, 5"></div><div class="field"><label>Constraint rows (a, b, limit) — one per line</label><textarea id="lpRows">1, 0, 4
+0, 2, 12
+3, 2, 18</textarea><div class="hint">Example: 1, 0, 4 means x ≤ 4. Variables are non-negative.</div></div><div class="field"><label>Objective</label><select id="lpType"><option value="max">Maximize</option><option value="min">Minimize</option></select></div><div class="actions"><button class="btn primary" id="lpSolve">Solve LP</button><button class="btn" id="lpExample">Load coursework example</button><button class="btn" id="lpClear">Clear</button></div></div><div class="fieldbox"><h3>Optimization result</h3><div class="result" id="lpResult" aria-live="polite"><p>Run the solver to inspect feasible corner points and the selected solution.</p></div></div></div></section>
+<section class="panel" id="assign"><h2>Driver Assignment · Hungarian Method</h2><p class="intro">Assign each driver to one route while minimizing the total cost. Rectangular matrices are padded with zero-cost dummy rows or columns for this preview.</p><div class="grid"><div class="fieldbox"><h3>Assignment cost matrix</h3><div class="field"><label>Costs — one driver per row, route per column</label><textarea id="asMatrix">9, 2, 7, 8
+6, 4, 3, 7
+5, 8, 1, 8
+7, 6, 9, 4</textarea><div class="hint">Use comma-separated numbers; keep the matrix rectangular and square after padding to at most 8 × 8.</div></div><div class="actions"><button class="btn primary" id="asSolve">Find minimum assignment</button><button class="btn" id="asExample">Load coursework example</button><button class="btn" id="asClear">Clear</button></div></div><div class="fieldbox"><h3>Assignment result</h3><div class="result" id="asResult" aria-live="polite"><p>Load the example or enter a cost matrix, then solve.</p></div></div></div></section>
+<section class="panel" id="transport"><h2>Bus Distribution · Transportation Model</h2><p class="intro">Allocate available buses/resources from depots to destinations using the North-West Corner or Least-Cost initial allocation method.</p><div class="grid"><div class="fieldbox"><h3>Distribution data</h3><div class="field"><label>Cost matrix — one depot per row</label><textarea id="trCosts">8, 6, 10
+9, 12, 13
+14, 9, 16</textarea></div><div class="field"><label>Available supply per depot</label><input id="trSupply" value="20, 30, 25"></div><div class="field"><label>Required demand per destination</label><input id="trDemand" value="15, 25, 35"></div><div class="field"><label>Initial allocation method</label><select id="trMethod"><option value="least">Least Cost</option><option value="nw">North-West Corner</option></select></div><div class="actions"><button class="btn primary" id="trSolve">Allocate resources</button><button class="btn" id="trExample">Load coursework example</button><button class="btn" id="trClear">Clear</button></div></div><div class="fieldbox"><h3>Allocation result</h3><div class="result" id="trResult" aria-live="polite"><p>Run a distribution method to see the allocation table and total transportation cost.</p></div></div></div><div class="footnote">This browser preview shows the initial feasible allocation and its cost. The original Python coursework also includes MODI optimization; the MODI iteration loop is not executed in this lightweight preview.</div></section>
+<section class="footnote">Portfolio preview only: calculations run locally in this browser using JavaScript. It does not launch the original Python/Pygame desktop application, and no live bus routes, dispatch system or operational transport data are connected.</section>
+</main>
+<footer class="wrap footer">Source: <a href="https://github.com/AliShah1029384756/university-course-projects/tree/main/Bus%20Schedule%20Optimizer" target="_blank" rel="noopener">Bus Schedule Optimizer coursework repository</a> · <a href="../../demos/">All project experiences</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
+function nums(s){return s.split(',').map(x=>Number(x.trim()));}
+function matrix(s){const rows=s.trim().split(/\n+/).map(line=>nums(line));if(!rows.length||rows.some(r=>!r.length||r.some(v=>!Number.isFinite(v))))throw Error('Enter valid comma-separated numeric rows.');if(rows.some(r=>r.length!==rows[0].length))throw Error('Every row must have the same number of columns.');return rows;}
+function fmt(n){return Number(n.toFixed(4)).toString();}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showError(id,e){$(id).innerHTML='<p class="warn">'+escapeHtml(e.message||e)+'</p>';}
+function solveLP(){
+ const c=nums($('lpObj').value), rows=matrix($('lpRows').value), type=$('lpType').value;
+ if(c.length!==2||c.some(v=>!Number.isFinite(v)))throw Error('Objective must contain exactly two numbers.');
+ if(rows.some(r=>r.length!==3))throw Error('Each constraint must contain exactly three values: a, b, limit.');
+ const lines=rows.concat([[1,0,0],[0,1,0]]), points=[];
+ for(let i=0;i<lines.length;i++)for(let j=i+1;j<lines.length;j++){
+  const [a,b,d]=lines[i],[e,f,g]=lines[j],det=a*f-b*e;if(Math.abs(det)<1e-9)continue;
+  const x=(d*f-b*g)/det,y=(a*g-d*e)/det;
+  if(x>=-1e-8&&y>=-1e-8&&rows.every(r=>r[0]*x+r[1]*y<=r[2]+1e-7))points.push([Math.max(0,x),Math.max(0,y)]);
+ }
+ const unique=points.filter((p,i)=>points.findIndex(q=>Math.abs(p[0]-q[0])<1e-7&&Math.abs(p[1]-q[1])<1e-7)===i);
+ if(!unique.length)throw Error('No feasible corner point found. Check whether the constraints have a feasible region.');
+ const ranked=unique.map(([x,y])=>({x,y,z:c[0]*x+c[1]*y})).sort((a,b)=>type==='max'?b.z-a.z:a.z-b.z),best=ranked[0];
+ $('lpResult').innerHTML='<h3>Best feasible solution</h3><div class="metric"><b>'+fmt(best.x)+'</b>x</div><div class="metric"><b>'+fmt(best.y)+'</b>y</div><div class="metric"><b>'+fmt(best.z)+'</b>Objective value</div><p class="good">'+type.toUpperCase()+' solution among '+ranked.length+' feasible corner point(s).</p><table><thead><tr><th>Corner</th><th>x</th><th>y</th><th>Objective</th></tr></thead><tbody>'+ranked.map((p,i)=>'<tr><td>'+(i===0?'Best':'Candidate '+(i+1))+'</td><td>'+fmt(p.x)+'</td><td>'+fmt(p.y)+'</td><td>'+fmt(p.z)+'</td></tr>').join('')+'</tbody></table><p class="hint">This two-variable corner-point preview is narrower than the original Python Simplex solver, which supports multiple variables and constraint types.</p>';
+}
+$('lpSolve').onclick=()=>{try{solveLP()}catch(e){showError('lpResult',e)}};
+$('lpExample').onclick=()=>{$('lpObj').value='3, 5';$('lpRows').value='1, 0, 4\n0, 2, 12\n3, 2, 18';$('lpType').value='max';solveLP()};
+$('lpClear').onclick=()=>{$('lpObj').value='';$('lpRows').value='';$('lpResult').innerHTML='<p>Inputs cleared.</p>'};
+function solveAssignment(){
+ let a=matrix($('asMatrix').value),r=a.length,c=a[0].length,n=Math.max(r,c);
+ if(n>8)throw Error('This browser preview supports matrices up to 8 × 8.');
+ a=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>i<r&&j<c?a[i][j]:0));
+ // Hungarian algorithm, 1-indexed potentials.
+ const u=Array(n+1).fill(0),v=Array(n+1).fill(0),p=Array(n+1).fill(0),way=Array(n+1).fill(0);
+ for(let i=1;i<=n;i++){p[0]=i;let j0=0,minv=Array(n+1).fill(Infinity),used=Array(n+1).fill(false);
+  do{used[j0]=true;let i0=p[j0],delta=Infinity,j1=0;
+   for(let j=1;j<=n;j++)if(!used[j]){let cur=a[i0-1][j-1]-u[i0]-v[j];if(cur<minv[j]){minv[j]=cur;way[j]=j0}if(minv[j]<delta){delta=minv[j];j1=j}}
+   for(let j=0;j<=n;j++)if(used[j]){u[p[j]]+=delta;v[j]-=delta}else minv[j]-=delta;j0=j1;
+  }while(p[j0]!==0);
+  do{let j1=way[j0];p[j0]=p[j1];j0=j1}while(j0!==0);
+ }
+ const pairs=[];for(let j=1;j<=n;j++)if(p[j])pairs.push({i:p[j]-1,j:j-1,cost:a[p[j]-1][j-1]});
+ const real=pairs.filter(q=>q.i<r&&q.j<c),total=real.reduce((s,q)=>s+q.cost,0);
+ $('asResult').innerHTML='<h3>Minimum-cost assignment</h3><div class="metric"><b>'+fmt(total)+'</b>Total cost</div><div class="metric"><b>'+real.length+'</b>Real assignments</div><table><thead><tr><th>Driver</th><th>Route</th><th>Cost</th></tr></thead><tbody>'+real.map(q=>'<tr><td>Driver '+(q.i+1)+'</td><td>Route '+(q.j+1)+'</td><td>'+fmt(q.cost)+'</td></tr>').join('')+'</tbody></table><p class="hint">'+(r!==c?'Dummy rows/columns were added to balance the rectangular matrix. ':'')+'Solved with the Hungarian algorithm in the browser preview.</p>';
+}
+$('asSolve').onclick=()=>{try{solveAssignment()}catch(e){showError('asResult',e)}};
+$('asExample').onclick=()=>{$('asMatrix').value='9, 2, 7, 8\n6, 4, 3, 7\n5, 8, 1, 8\n7, 6, 9, 4';solveAssignment()};
+$('asClear').onclick=()=>{$('asMatrix').value='';$('asResult').innerHTML='<p>Inputs cleared.</p>'};
+function solveTransport(){
+ let cost=matrix($('trCosts').value),s=nums($('trSupply').value),d=nums($('trDemand').value);
+ if(cost.length!==s.length||cost[0].length!==d.length)throw Error('Cost matrix dimensions must match the supply and demand lists.');
+ if(s.some(x=>x<0)||d.some(x=>x<0)||cost.some(row=>row.some(x=>x<0)))throw Error('Use non-negative supply, demand and costs.');
+ const sumS=s.reduce((a,b)=>a+b,0),sumD=d.reduce((a,b)=>a+b,0);
+ if(Math.abs(sumS-sumD)>1e-8){if(sumS<sumD){cost.push(Array(d.length).fill(0));s.push(sumD-sumS)}else{cost=cost.map(row=>row.concat(0));d.push(sumS-sumD)}}
+ const m=s.length,n=d.length,alloc=Array.from({length:m},()=>Array(n).fill(0)),ss=s.slice(),dd=d.slice(),method=$('trMethod').value,steps=[];
+ if(method==='nw'){let i=0,j=0;while(i<m&&j<n){let q=Math.min(ss[i],dd[j]);alloc[i][j]=q;ss[i]-=q;dd[j]-=q;steps.push('Allocated '+fmt(q)+' at depot '+(i+1)+' → destination '+(j+1));if(ss[i]===0&&dd[j]===0){i++;j++}else if(ss[i]===0)i++;else j++;}}
+ else{let guard=0;while(ss.some(x=>x>1e-8)&&dd.some(x=>x>1e-8)&&guard++<m*n+5){let best=null;for(let i=0;i<m;i++)for(let j=0;j<n;j++)if(ss[i]>1e-8&&dd[j]>1e-8&&(!best||cost[i][j]<best.cost))best={i,j,cost:cost[i][j]};if(!best)break;let q=Math.min(ss[best.i],dd[best.j]);alloc[best.i][best.j]=q;ss[best.i]-=q;dd[best.j]-=q;steps.push('Least-cost cell ('+(best.i+1)+','+(best.j+1)+'): allocate '+fmt(q)+' at unit cost '+fmt(best.cost));}}
+ const total=alloc.reduce((sum,row,i)=>sum+row.reduce((v,q,j)=>v+q*cost[i][j],0),0);
+ $('trResult').innerHTML='<h3>Initial feasible allocation</h3><div class="metric"><b>'+fmt(total)+'</b>Total cost</div><table><thead><tr><th>Depot / Destination</th>'+d.map((_,j)=>'<th>D'+(j+1)+'</th>').join('')+'</tr></thead><tbody>'+alloc.map((row,i)=>'<tr><th>Depot '+(i+1)+'</th>'+row.map((q,j)=>'<td>'+fmt(q)+(q?' <span class="hint">('+fmt(cost[i][j])+'/unit)</span>':'')+'</td>').join('')+'</tr>').join('')+'</tbody></table><p class="good">'+(method==='nw'?'North-West Corner':'Least-Cost')+' allocation completed.</p><p class="hint">'+steps.map(escapeHtml).join('<br>')+'</p>'+(sumS!==sumD?'<p class="warn">A zero-cost dummy '+(sumS<sumD?'depot':'destination')+' balanced the problem.</p>':'');
+}
+$('trSolve').onclick=()=>{try{solveTransport()}catch(e){showError('trResult',e)}};
+$('trExample').onclick=()=>{$('trCosts').value='8, 6, 10\n9, 12, 13\n14, 9, 16';$('trSupply').value='20, 30, 25';$('trDemand').value='15, 25, 35';$('trMethod').value='least';solveTransport()};
+$('trClear').onclick=()=>{$('trCosts').value='';$('trSupply').value='';$('trDemand').value='';$('trResult').innerHTML='<p>Inputs cleared.</p>'};
+solveAssignment();
+</script>
+</body></html>
