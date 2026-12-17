@@ -63,3 +63,26 @@
 @media(max-width:980px){.gallery-room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-hero{min-height:520px}.gallery-preview{height:340px}}
 @media(max-width:650px){.gallery-shell{width:calc(100% - 26px)}.gallery-hero{min-height:510px;padding:68px 0 74px}.gallery-hero:before{inset:22px 0 0}.gallery-hero h1{font-size:clamp(3.1rem,15vw,5.1rem)}.gallery-intro{display:block;padding:29px 0 18px}.gallery-intro p{margin-top:12px}.gallery-tools{top:62px;gap:8px}.gallery-search{max-width:none;flex-basis:100%}.gallery-filters{width:100%}.gallery-count{margin-left:0}.gallery-room-grid{grid-template-columns:1fr;gap:28px}.gallery-preview{height:420px}.gallery-artwork{padding:10px}.gallery-plaque h3{font-size:22px}.gallery-room{margin-bottom:48px}.gallery-room-heading{align-items:start;flex-direction:column;gap:6px}.gallery-modal-head{padding:10px}.gallery-modal-head a{display:none}.gallery-modal-title strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.gallery-artwork,.gallery-enter{transition:none}}
+
+
+/* Reliable gallery presentation: lightweight designed artwork cards; demos load on demand. */
+.gallery-room-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery-artwork-inner{padding:0;background:#111;min-height:290px}
+.gallery-cover{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:290px;overflow:hidden;padding:18px 19px;color:#f7f0e4;background:radial-gradient(ellipse at 80% 15%,hsl(var(--cover-hue) 35% 38% / .8),transparent 48%),linear-gradient(145deg,#29271f,#11120f 68%);font-family:"JetBrains Mono",monospace}
+.gallery-cover:before,.gallery-cover:after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid hsl(var(--cover-hue) 42% 72% / .3);border-radius:50%;aspect-ratio:1}
+.gallery-cover:before{width:245px;right:-85px;top:18px;box-shadow:0 0 0 24px hsl(var(--cover-hue) 42% 72% / .06),0 0 0 54px hsl(var(--cover-hue) 42% 72% / .04)}
+.gallery-cover:after{width:170px;left:-100px;bottom:-85px}
+.gallery-cover-top,.gallery-cover-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#c9b98f;font-size:8px;letter-spacing:.13em}
+.gallery-cover-center{display:flex;flex-direction:column;align-items:flex-start;gap:9px;max-width:100%}
+.gallery-cover-monogram{display:grid;place-items:center;width:54px;height:54px;border:1px solid #d8b97a99;color:#e8d09e;font:500 21px Georgia,serif;background:#d8b97a12}
+.gallery-cover-center strong{max-width:100%;color:#f5eddd;font:500 clamp(23px,2.4vw,34px)/1.05 Georgia,serif;letter-spacing:-.04em}
+.gallery-cover-center small{color:#c4b89e;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.gallery-cover-play{display:grid;place-items:center;width:30px;height:30px;border:1px solid #d8b97a99;border-radius:50%;color:#e8d09e;font:15px sans-serif}
+.gallery-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}
+.gallery-tags span{padding:4px 6px;border:1px solid #b99b6840;color:#c9bda6;font:8px "JetBrains Mono",monospace}
+.gallery-piece-actions .enter-piece{min-height:38px}
+.gallery-modal:after{content:"Opening interactive experience…";position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);padding:12px 16px;background:#171713;border:1px solid #b99b68;color:#ead9b8;font:10px "JetBrains Mono",monospace;letter-spacing:.08em;pointer-events:none;opacity:0;transition:opacity .2s}
+.gallery-modal.is-loading:after{opacity:1}
+.gallery-modal.is-loaded:after{display:none}
+@media(max-width:980px){.gallery-room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-cover,.gallery-artwork-inner{min-height:280px}}
+@media(max-width:650px){.gallery-room-grid{grid-template-columns:1fr}.gallery-cover,.gallery-artwork-inner{min-height:320px}.gallery-cover{padding:20px}.gallery-cover-center strong{font-size:30px}}
