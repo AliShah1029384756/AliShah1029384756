@@ -60,3 +60,21 @@ html[data-theme="light"] .project-item{background:linear-gradient(145deg,#fff,#f
 .projects-main .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 @media(max-width:760px){.projects-main{width:min(100% - 24px,620px)}.projects-main>.panel{padding:20px;margin:16px 0;border-radius:17px}.projects-page .page-header{padding:74px 18px 28px}.projects-page .page-header h1{font-size:clamp(46px,13vw,68px)}.projects-catalog{grid-template-columns:1fr}.projects-control-panel{position:relative;top:auto}.projects-controls{grid-template-columns:1fr}.projects-controls .search-label,.results-row{grid-column:auto}.filter-row{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.filter-btn{white-space:nowrap}.projects-lab-panel{align-items:flex-start}.projects-lab-panel:after{display:none}.projects-main .section-heading-row{align-items:flex-start;flex-direction:column}.projects-main .section-note{text-align:left}.projects-main .about-list,.projects-main .quick-actions-grid{grid-template-columns:1fr}.featured-flagship{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){.project-item{transition:none}.project-item:hover{transform:none}}
+
+/* Project discovery paths — make a large archive feel navigable */
+.project-path-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:22px 0 26px}
+.project-path-nav a{display:flex;flex-direction:column;gap:7px;min-width:0;padding:16px 14px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(99,230,215,.075),var(--glass));text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+.project-path-nav a:hover{transform:translateY(-3px);border-color:var(--brand)}
+.project-path-nav a span{font:700 .65rem "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--brand)}
+.project-path-nav a strong{font-size:.88rem;color:var(--text);line-height:1.25}
+.project-path-nav a small{font-size:.7rem;line-height:1.45;color:var(--text-dim)}
+.projects-main [id]{scroll-margin-top:100px}
+.projects-main>.panel:not(.projects-intro-panel):not(.projects-control-panel):not(.projects-lab-panel)>.section-heading-row{padding-bottom:14px;border-bottom:1px solid var(--line-soft)}
+.projects-main>.panel:not(.projects-intro-panel):not(.projects-control-panel):not(.projects-lab-panel)>.section-heading-row .tag{margin-bottom:5px}
+.projects-main .project-item:focus-within{border-color:var(--brand)!important}
+.project-item .project-links a{min-height:38px}
+.projects-main .projects-control-panel{backdrop-filter:blur(18px);box-shadow:0 14px 36px rgba(0,0,0,.14)}
+.projects-main .projects-control-panel .filter-btn{min-height:40px}
+@media(max-width:900px){.project-path-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.project-path-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 20px}.project-path-nav a{padding:13px 12px}.project-path-nav a strong{font-size:.82rem}.project-path-nav a small{font-size:.66rem}}
+@media(prefers-reduced-motion:reduce){.project-path-nav a{transition:none}.project-path-nav a:hover{transform:none}}
