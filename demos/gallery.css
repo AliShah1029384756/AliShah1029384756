@@ -20,7 +20,7 @@
 .gallery-intro h2,.gallery-room-heading h2{margin:6px 0 0;font:500 clamp(1.8rem,4vw,3rem)/1.1 Georgia,serif;letter-spacing:-.04em;color:#f2eadb}
 .gallery-intro p{max-width:490px;margin:0;color:#b9b2a5;font-size:13px;line-height:1.7}
 .gallery-tools{position:sticky;top:70px;z-index:20;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:15px 0;background:#10110fee;backdrop-filter:blur(14px);border-bottom:1px solid #d9bd8526}
-.gallery-search{flex:1 1 220px;min-width:0;max-width:340px;padding:11px 13px;border:1px solid #a98e5c55;border-radius:2px;background:#1a1a16;color:#f4eddf;font:13px inherit;outline:none}
+.gallery-search{flex:1 1 220px;min-width:0;max-width:340px;padding:11px 13px;border:1px solid #a98e5c55;border-radius:2px;background:#1a1a16;color:#f4eddf;font:13px/1.4 "Space Grotesk",sans-serif;outline:none}
 .gallery-search:focus{border-color:#d8b97a}
 .gallery-filters{display:flex;gap:7px;overflow:auto;max-width:100%;scrollbar-width:thin}
 .gallery-filter{flex:0 0 auto;padding:9px 12px;border:1px solid #a98e5c45;background:transparent;color:#c9c0ae;font:600 10px "JetBrains Mono",monospace;letter-spacing:.03em;cursor:pointer}
