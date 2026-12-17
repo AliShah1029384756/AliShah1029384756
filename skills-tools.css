@@ -17,3 +17,8 @@
 .st-tags .tool-icon{width:19px;height:19px;object-fit:contain;flex:0 0 19px}
 .st-tags .tool-icon-mark{width:19px;height:19px;flex:0 0 19px;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;background:rgba(99,230,215,.12);color:var(--brand);font:800 7px "JetBrains Mono",monospace;letter-spacing:-.04em}
 @media(max-width:480px){.st-tags b{gap:6px}.st-tags .tool-icon,.st-tags .tool-icon-mark{width:17px;height:17px;flex-basis:17px}}
+
+/* Brand marks inside the existing assistant pills */
+.st-assistant{display:inline-flex;align-items:center;gap:8px}
+.st-assistant img{width:20px;height:20px;object-fit:contain;display:block}
+@media(max-width:480px){.st-assistant img{width:18px;height:18px}}
