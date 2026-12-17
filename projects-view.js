@@ -13,7 +13,7 @@ const featured=view==="projects";
 const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
 const role=esc(p.role);
 return '<article class="project-card '+(featured?'project-showcase ':'')+(p.featured&&featured?'project-showcase--lead ':'')+'project-'+esc(p.id)+'" data-project-id="'+esc(p.id)+'">'+
-(featured?'<div class="project-art" aria-hidden="true"><span class="project-art-index">'+String(i+1).padStart(2,"0")+'</span><span class="project-art-mark">'+initials+'</span><span class="project-art-orbit"></span><span class="project-art-caption">'+esc(p.domain||p.category)+'</span></div>':'')+
+(featured?'<div class="project-preview"><div class="project-preview-bar"><span></span><span></span><span></span><b>'+esc(p.name)+' · '+(p.demo?"Interactive demo":"Live website")+'</b></div>'+(p.demo||p.live?'<iframe src="'+esc(p.demo||p.live)+'" title="'+esc(p.name)+' live preview" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="project-preview-open" href="'+esc(p.demo||p.live)+'" target="_blank" rel="noopener noreferrer">Open full experience ↗</a>':'<div class="project-preview-empty">A browser preview is not available for this project.</div>')+'</div>':'')+
 '<div class="project-card-content"><div class="project-meta"><span>'+esc(p.kind)+'</span><span class="project-meta-dot">•</span><span>'+esc(p.category)+'</span></div>'+
 '<h3>'+esc(p.name)+'</h3><p class="project-description">'+esc(p.description)+'</p>'+
 '<div class="project-role"><span>CONTRIBUTION</span><b>'+role+'</b></div>'+
