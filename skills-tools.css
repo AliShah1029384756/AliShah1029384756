@@ -216,3 +216,32 @@
 .st-code-copy a{display:inline-block;margin-top:9px;color:var(--brand);font-size:11px;font-weight:700;text-decoration:none}
 @media(max-width:720px){.st-code-showcase{grid-template-columns:1fr;gap:13px;padding:17px 0}.st-terminal-lines{font-size:10px}.st-code-copy{padding:0 0 0 57px}.st-code-copy h3{font-size:18px}}
 @media(max-width:380px){.st-terminal-body{padding:13px 8px;gap:7px}.st-terminal-lines{font-size:8px}.st-terminal-status{font-size:7px}}
+
+
+/* Part 3 — AI & computer vision: intelligent vision console */
+.st-ai-showcase{grid-template-columns:minmax(0,1.12fr) minmax(190px,.88fr);gap:18px;align-items:center;padding:18px 0 22px}
+.st-ai-visual{position:relative;min-width:0;overflow:hidden;border:1px solid rgba(174,144,255,.38);border-radius:13px;background:#0b1020;box-shadow:0 14px 38px rgba(0,0,0,.24)}
+.st-ai-screen-top,.st-ai-screen-foot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:#151a30;color:#9ba7c5;font:700 8px "JetBrains Mono",monospace;letter-spacing:.1em}
+.st-ai-screen-top{border-bottom:1px solid rgba(174,144,255,.16)}
+.st-ai-live{display:flex;align-items:center;gap:5px;color:#8ce9d0}
+.st-ai-live i{width:6px;height:6px;border-radius:50%;background:#69e4bd;box-shadow:0 0 9px #69e4bd}
+.st-ai-screen{position:relative;display:flex;align-items:center;justify-content:center;min-height:172px;overflow:hidden;background:radial-gradient(ellipse at 48% 48%,rgba(110,90,190,.2),transparent 58%),linear-gradient(135deg,#111a32,#101629 60%,#17142c)}
+.st-ai-scan-grid{position:absolute;inset:0;opacity:.26;background-image:linear-gradient(rgba(174,144,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(174,144,255,.16) 1px,transparent 1px);background-size:18px 18px}
+.st-ai-subject{position:relative;width:112px;height:112px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(145,224,255,.55);border-radius:13px;background:rgba(95,139,195,.08);box-shadow:0 0 28px rgba(127,155,255,.12)}
+.st-ai-face{position:relative;width:55px;height:65px;border:1px solid rgba(181,198,255,.75);border-radius:48% 48% 43% 43%;background:linear-gradient(145deg,rgba(153,171,255,.24),rgba(89,112,171,.05))}
+.st-ai-face i{position:absolute;top:25px;width:5px;height:5px;border-radius:50%;background:#b9c9ff;box-shadow:0 0 7px #a9c4ff}
+.st-ai-face i:first-child{left:13px}.st-ai-face i:nth-child(2){right:13px}
+.st-ai-face b{position:absolute;left:19px;bottom:13px;width:16px;height:7px;border-bottom:1px solid #b9c9ff;border-radius:50%}
+.st-ai-corner{position:absolute;width:12px;height:12px;border-color:#8ce9e0;border-style:solid}
+.st-ai-corner.tl{top:-4px;left:-4px;border-width:2px 0 0 2px}.st-ai-corner.tr{top:-4px;right:-4px;border-width:2px 2px 0 0}.st-ai-corner.bl{bottom:-4px;left:-4px;border-width:0 0 2px 2px}.st-ai-corner.br{bottom:-4px;right:-4px;border-width:0 2px 2px 0}
+.st-ai-subject>small{position:absolute;left:50%;bottom:-19px;width:max-content;transform:translateX(-50%);color:#8ce9e0;font:7px "JetBrains Mono",monospace;letter-spacing:.06em}
+.st-ai-chip{position:absolute;right:13px;top:17px;width:43px;height:43px;display:grid;place-items:center;border:1px solid rgba(183,151,255,.42);border-radius:12px;background:rgba(91,68,153,.2);color:#c4adff;box-shadow:0 0 20px rgba(165,133,255,.12)}
+.st-ai-chip svg{width:32px;height:32px}
+.st-ai-screen-foot{border-top:1px solid rgba(174,144,255,.16);background:#11172b;font-size:7px;color:#7f8bab}
+.st-ai-screen-foot span{display:grid;gap:4px}.st-ai-screen-foot b{color:#c4d4ef;font-size:8px;letter-spacing:.05em}
+.st-ai-copy{min-width:0;padding:3px 10px 3px 0}
+.st-ai-copy>small{display:block;margin-bottom:6px;color:#c2aaff;font:700 9px "JetBrains Mono",monospace;letter-spacing:.12em}
+.st-ai-copy h3{margin:0 0 7px;font-size:20px;line-height:1.25;letter-spacing:-.03em}
+.st-ai-copy p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.65}
+.st-ai-copy a{display:inline-block;margin-top:9px;color:var(--brand);font-size:11px;font-weight:700;text-decoration:none}
+@media(max-width:720px){.st-ai-showcase{grid-template-columns:1fr;gap:13px;padding:17px 0}.st-ai-screen{min-height:164px}.st-ai-copy{padding:0 0 0 57px}.st-ai-copy h3{font-size:18px}}
