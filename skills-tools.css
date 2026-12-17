@@ -156,3 +156,35 @@
  .st-map-caption{margin:6px 0 0 4px}
 }
 @media(prefers-reduced-motion:reduce){.st-map-node a{text-decoration:none}}
+
+
+/* Part 1 — Web development: browser-inspired showcase */
+.st-web-showcase{grid-template-columns:minmax(0,1.12fr) minmax(190px,.88fr);gap:18px;align-items:center;padding:18px 0 22px}
+.st-web-showcase:before{top:50%;z-index:0}
+.st-web-visual{position:relative;min-width:0;overflow:hidden;border:1px solid rgba(99,230,215,.34);border-radius:13px;background:#0b1720;box-shadow:0 14px 38px rgba(0,0,0,.2)}
+.st-browser-bar{height:29px;display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1px solid rgba(255,255,255,.09);background:#14232e}
+.st-browser-bar>span{width:6px;height:6px;border-radius:50%;background:#6b8791}
+.st-browser-bar i{margin-left:7px;color:#91a8b2;font:9px "JetBrains Mono",monospace;font-style:normal}
+.st-browser-body{padding:12px}
+.st-browser-nav{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08)}
+.st-browser-nav b{color:#65e6d7;font-size:15px;margin-right:auto}
+.st-browser-nav span{width:22px;height:3px;border-radius:4px;background:#536b78}
+.st-browser-content{display:grid;grid-template-columns:1fr .8fr;gap:8px;align-items:center;padding:16px 2px 12px}
+.st-browser-copy{display:grid;gap:7px}
+.st-browser-copy small{color:#65e6d7;font:700 7px "JetBrains Mono",monospace;letter-spacing:.08em}
+.st-browser-copy>b{color:#edf7f7;font-size:clamp(13px,2vw,20px);line-height:1.1;letter-spacing:-.04em}
+.st-browser-copy>span{width:85%;height:3px;border-radius:5px;background:#3c5663}
+.st-browser-copy>span+span{width:62%}
+.st-browser-copy em{width:max-content;margin-top:4px;padding:5px 7px;border:1px solid rgba(101,230,215,.35);border-radius:4px;color:#65e6d7;font-size:7px;font-style:normal}
+.st-browser-art{position:relative;min-height:94px;border:1px solid rgba(101,230,215,.22);border-radius:9px;background:linear-gradient(145deg,#1c4450,#172a46 65%,#26344d)}
+.st-browser-art div{position:absolute;width:48%;height:58%;left:25%;top:21%;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:linear-gradient(145deg,rgba(101,230,215,.38),rgba(124,183,255,.12));transform:rotate(-8deg)}
+.st-browser-art i{position:absolute;width:37%;height:43%;left:42%;top:31%;border:1px solid rgba(255,255,255,.3);border-radius:5px;background:rgba(255,255,255,.12);transform:rotate(8deg)}
+.st-browser-art b{position:absolute;right:10%;top:7%;color:#8cf4e8;font-size:18px}
+.st-browser-code{display:flex;gap:6px;flex-wrap:wrap;padding-top:9px;border-top:1px solid rgba(255,255,255,.08)}
+.st-browser-code span{padding:4px 6px;border-radius:4px;background:rgba(101,230,215,.08);color:#9fc6c8;font:8px "JetBrains Mono",monospace}
+.st-web-copy{min-width:0;padding:3px 10px 3px 0}
+.st-web-copy>small{display:block;margin-bottom:6px;color:var(--brand);font:700 9px "JetBrains Mono",monospace;letter-spacing:.12em}
+.st-web-copy h3{margin:0 0 7px;font-size:20px;line-height:1.25;letter-spacing:-.03em}
+.st-web-copy p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.65}
+.st-web-copy a{display:inline-block;margin-top:9px;color:var(--brand);font-size:11px;font-weight:700;text-decoration:none}
+@media(max-width:720px){.st-web-showcase{grid-template-columns:1fr;gap:13px;padding:17px 0}.st-web-visual{max-width:100%}.st-browser-copy>b{font-size:20px}.st-web-copy{padding:0 0 0 57px}.st-web-copy h3{font-size:18px}}
