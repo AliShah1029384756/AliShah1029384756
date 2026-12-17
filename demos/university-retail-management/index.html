@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b2b">
+<title>Retail Management System · Interactive Preview</title>
+<style>
+:root{--bg:#f3f6fa;--paper:#fff;--ink:#182437;--muted:#718096;--line:#e5eaf1;--nav:#101b2b;--teal:#168c80;--teal2:#e4f5f1;--red:#c84d59;--amber:#a76a18;--shadow:0 12px 34px #15243a0d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.app{min-height:100vh;display:grid;grid-template-columns:248px 1fr}.side{background:var(--nav);color:#eaf1f8;padding:25px 17px;display:flex;flex-direction:column;gap:24px}.brand{display:flex;align-items:center;gap:12px;padding:0 9px}.brand-mark{width:40px;height:40px;border-radius:13px;background:#1b998c;display:grid;place-items:center;font-size:20px}.brand b{display:block;font-size:16px}.brand small{color:#9bacc0}.nav-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#71849b;padding:0 10px;margin:0 0 7px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#bdc9d7;text-align:left;padding:11px 12px;border-radius:10px;font:inherit;cursor:pointer;display:flex;gap:11px;align-items:center}.nav button.active,.nav button:hover{background:#203448;color:white}.nav button span:first-child{width:20px;text-align:center}.side-note{margin-top:auto;padding:14px;border:1px solid #30445a;border-radius:12px;color:#a9b8c9;font-size:12px}.main{min-width:0}.top{height:74px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px;gap:15px}.crumb{color:var(--muted);font-size:13px}.role{border:1px solid var(--line);background:white;border-radius:9px;padding:9px 12px;color:var(--ink);font:inherit}.profile{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:50%;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800}.content{padding:30px 32px 48px;max-width:1400px;margin:auto}.page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:23px}.eyebrow{color:var(--teal);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.page-head h1{font-size:29px;line-height:1.15;margin:5px 0}.page-head p{color:var(--muted);margin:0}.btn{border:1px solid var(--line);background:white;border-radius:9px;padding:9px 13px;color:var(--ink);font:600 13px inherit;cursor:pointer}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn.danger{color:var(--red)}.btn:disabled{opacity:.45;cursor:not-allowed}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:19px}.stat,.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.stat{padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin:5px 0}.stat em{font-style:normal;color:var(--teal);font-size:11px}.grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}.panel{padding:19px;margin-bottom:16px;min-width:0}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.panel h2{font-size:16px;margin:0}.muted{color:var(--muted)}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:500px}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;padding:10px;border-bottom:1px solid var(--line)}td{padding:12px 10px;border-bottom:1px solid #edf0f4}tr:last-child td{border-bottom:0}.tag{display:inline-block;padding:4px 8px;border-radius:99px;background:var(--teal2);color:var(--teal);font-size:11px;font-weight:700}.low{background:#fff3df;color:var(--amber)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.field{border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:inherit;min-width:0;background:white;color:var(--ink)}.toolbar .field{flex:1;min-width:150px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.form-grid label{display:grid;gap:5px;color:var(--muted);font-size:12px}.form-grid .field{width:100%}.form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}.empty{text-align:center;color:var(--muted);padding:30px 10px}.cart-line{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.total{display:flex;justify-content:space-between;font-size:19px;font-weight:800;padding:15px 0}.notice{background:#fff8e9;border:1px solid #f1dfb8;color:#7e591b;border-radius:11px;padding:12px 14px;font-size:12px;margin-bottom:17px}.disclosure{border-top:1px solid var(--line);margin-top:25px;padding-top:14px;color:var(--muted);font-size:11px}.hidden{display:none!important}.actions{display:flex;gap:7px;flex-wrap:wrap}.action{border:0;background:none;color:var(--teal);font:600 12px inherit;cursor:pointer}.modal-backdrop{position:fixed;inset:0;background:#09132199;display:grid;place-items:center;padding:18px;z-index:5}.modal{width:min(520px,100%);background:white;border-radius:16px;padding:22px;box-shadow:0 25px 70px #0003}.modal h2{margin:0 0 16px}.toast{position:fixed;right:20px;bottom:20px;background:#14283b;color:white;padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);z-index:10}.mobile-menu{display:none}.small{font-size:12px}
+@media(max-width:900px){.app{grid-template-columns:1fr}.side{position:sticky;top:0;z-index:3;padding:12px 14px;gap:10px}.brand{padding:0}.nav-label,.side-note{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px 11px}.top{height:60px;padding:0 17px}.content{padding:22px 17px 38px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.page-head{flex-direction:column}.page-head h1{font-size:25px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:22px}.profile .role{max-width:120px}.form-grid{grid-template-columns:1fr}.top{padding:0 12px}.content{padding:18px 12px 30px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+<div class="brand"><div class="brand-mark">▦</div><div><b>RetailDesk</b><small>Management workspace</small></div></div>
+<div><p class="nav-label">Workspace</p><nav class="nav" id="nav">
+<button class="active" data-view="dashboard"><span>▦</span>Overview</button>
+<button data-view="sales"><span>▣</span>Sales & checkout</button>
+<button data-view="products"><span>◫</span>Products</button>
+<button data-view="categories"><span>▤</span>Categories</button>
+<button data-view="sellers"><span>♙</span>Sellers</button>
+<button data-view="bills"><span>▧</span>Bill history</button>
+</nav></div>
+<div class="side-note">Interactive browser preview<br>Sample records are stored only in this browser.</div>
+</aside>
+<main class="main">
+<header class="top"><div class="crumb">Retail operations <span class="muted">/</span> <b id="crumb">Overview</b></div><div class="profile"><select class="role" id="role"><option>Admin preview</option><option>Seller preview</option></select><div class="avatar">A</div><b id="userLabel">Admin</b></div></header>
+<div class="content">
+<div class="notice"><b>Demo mode:</b> This is a client-side recreation of the archived C# WinForms workflows. No Oracle database, real login, payment processing or original desktop code is connected.</div>
+<section id="dashboard" class="view">
+<div class="page-head"><div><div class="eyebrow">Retail operations</div><h1>Overview</h1><p>A quick view of catalogue, sellers and recorded sales.</p></div><button class="btn primary" data-go="sales">＋ New sale</button></div>
+<div class="stats"><div class="stat"><small>Products</small><strong id="statProducts">0</strong><em>Catalogue items</em></div><div class="stat"><small>Categories</small><strong id="statCategories">0</strong><em>Product groups</em></div><div class="stat"><small>Sellers</small><strong id="statSellers">0</strong><em>Team records</em></div><div class="stat"><small>Recorded bills</small><strong id="statBills">0</strong><em>Saved transactions</em></div></div>
+<div class="grid"><div class="panel"><div class="panel-head"><h2>Recent bills</h2><button class="btn" data-go="bills">View all</button></div><div class="table-wrap"><table><thead><tr><th>Bill ID</th><th>Seller</th><th>Date</th><th>Amount</th></tr></thead><tbody id="recentBills"></tbody></table></div></div><div class="panel"><div class="panel-head"><h2>Stock watch</h2><span class="tag low">Low stock</span></div><div id="stockWatch"></div></div></div>
+</section>
+<section id="sales" class="view hidden">
+<div class="page-head"><div><div class="eyebrow">Point of sale</div><h1>Sales & checkout</h1><p>Select catalogue items, build an order and record a bill.</p></div></div>
+<div class="grid"><div class="panel"><div class="panel-head"><h2>Product catalogue</h2><button class="btn" id="refreshSales">Refresh</button></div><div class="toolbar"><input class="field" id="saleSearch" placeholder="Search product name"><select class="field" id="saleCategory"></select></div><div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>In stock</th><th>Price</th><th></th></tr></thead><tbody id="saleProducts"></tbody></table></div></div>
+<div class="panel"><div class="panel-head"><h2>Current order</h2><span class="tag" id="cartCount">0 items</span></div><div class="form-grid"><label>Bill ID<input class="field" id="billId" placeholder="e.g. 1005"></label><label>Seller<select class="field" id="saleSeller"></select></label></div><div id="cart" style="margin-top:14px"></div><div class="total"><span>Total</span><span id="cartTotal">Rs 0</span></div><div class="form-actions"><button class="btn" id="clearCart">Clear</button><button class="btn primary" id="saveBill">Record bill</button></div><p class="muted small">Recording a bill reduces the demo stock quantities.</p></div></div>
+</section>
+<section id="products" class="view hidden">
+<div class="page-head"><div><div class="eyebrow">Catalogue</div><h1>Products</h1><p>Add, update, remove and review stock items.</p></div><button class="btn primary" id="newProduct">＋ Add product</button></div>
+<div class="panel"><div class="toolbar"><input class="field" id="productSearch" placeholder="Search by name or ID"><select class="field" id="productCategoryFilter"></select></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Product</th><th>Category</th><th>Quantity</th><th>Price</th><th>Actions</th></tr></thead><tbody id="productsTable"></tbody></table></div></div>
+</section>
+<section id="categories" class="view hidden">
+<div class="page-head"><div><div class="eyebrow">Catalogue structure</div><h1>Categories</h1><p>Maintain product groups and descriptions.</p></div><button class="btn primary" id="newCategory">＋ Add category</button></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Description</th><th>Actions</th></tr></thead><tbody id="categoriesTable"></tbody></table></div></div>
+</section>
+<section id="sellers" class="view hidden">
+<div class="page-head"><div><div class="eyebrow">People</div><h1>Sellers</h1><p>Maintain seller records used by the sales workspace.</p></div><button class="btn primary" id="newSeller">＋ Add seller</button></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Mobile</th><th>Actions</th></tr></thead><tbody id="sellersTable"></tbody></table></div></div>
+</section>
+<section id="bills" class="view hidden">
+<div class="page-head"><div><div class="eyebrow">Transactions</div><h1>Bill history</h1><p>Review recorded orders and open a printable receipt preview.</p></div></div>
+<div class="panel"><div class="toolbar"><input class="field" id="billSearch" placeholder="Search bill ID or seller"></div><div class="table-wrap"><table><thead><tr><th>Bill ID</th><th>Seller</th><th>Date</th><th>Amount</th><th></th></tr></thead><tbody id="billsTable"></tbody></table></div></div>
+</section>
+<div class="disclosure">Academic project preview · The archived application is a C# WinForms desktop project using Oracle Managed Data Access. This web version is an independent browser simulation with fictional sample data and local storage. It does not connect to Oracle or implement production authentication, payment processing or real inventory controls.</div>
+</div></main></div>
+<div id="modalRoot"></div><div id="toastRoot"></div>
+<script>
+(function(){
+const KEY="retaildesk-preview-v1";
+const seed={
+ products:[
+ {id:"P101",name:"Wireless Mouse",category:"Accessories",quantity:18,price:1250},
+ {id:"P102",name:"USB-C Cable",category:"Accessories",quantity:6,price:650},
+ {id:"P103",name:"Notebook A5",category:"Stationery",quantity:42,price:180},
+ {id:"P104",name:"Desk Lamp",category:"Home & Office",quantity:4,price:2850},
+ {id:"P105",name:"Water Bottle",category:"Home & Office",quantity:23,price:950},
+ {id:"P106",name:"Ballpoint Pen",category:"Stationery",quantity:55,price:60}
+ ],
+ categories:[{id:"C01",name:"Accessories",description:"Computer and mobile accessories"},{id:"C02",name:"Stationery",description:"Everyday writing and paper supplies"},{id:"C03",name:"Home & Office",description:"Useful desk and office items"}],
+ sellers:[{id:"S01",name:"Ayesha Khan",age:24,mobile:"0300-1234567"},{id:"S02",name:"Hamza Ali",age:27,mobile:"0301-7654321"}],
+ bills:[{id:"1001",seller:"Ayesha Khan",date:"2026-12-12",amount:1900,items:[{name:"Wireless Mouse",quantity:1,price:1250},{name:"USB-C Cable",quantity:1,price:650}]}]
+};
+let db=load(),cart=[];
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||structuredClone(seed)}catch(e){return structuredClone(seed)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function money(n){return "Rs "+Number(n||0).toLocaleString("en-PK")}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(s){const root=document.getElementById("toastRoot");root.innerHTML='<div class="toast">'+esc(s)+'</div>';setTimeout(()=>root.innerHTML="",2200)}
+function empty(n){return '<tr><td colspan="'+n+'" class="empty">No records yet.</td></tr>'}
+function options(items,selected,all){return (all?'<option value="">All categories</option>':"")+items.map(x=>'<option '+(x.name===selected?'selected':'')+' value="'+esc(x.name)+'">'+esc(x.name)+'</option>').join("")}
+function go(view){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(view).classList.remove("hidden");document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("active",x.dataset.view===view));document.getElementById("crumb").textContent=({dashboard:"Overview",sales:"Sales & checkout",products:"Products",categories:"Categories",sellers:"Sellers",bills:"Bill history"})[view];render()}
+function render(){
+ document.getElementById("statProducts").textContent=db.products.length;document.getElementById("statCategories").textContent=db.categories.length;document.getElementById("statSellers").textContent=db.sellers.length;document.getElementById("statBills").textContent=db.bills.length;
+ document.getElementById("recentBills").innerHTML=db.bills.slice().reverse().slice(0,5).map(b=>'<tr><td>'+esc(b.id)+'</td><td>'+esc(b.seller)+'</td><td>'+esc(b.date)+'</td><td>'+money(b.amount)+'</td></tr>').join("")||empty(4);
+ document.getElementById("stockWatch").innerHTML=db.products.filter(p=>p.quantity<=8).map(p=>'<div class="cart-line"><span>'+esc(p.name)+'<br><small class="muted">'+esc(p.id)+'</small></span><b class="tag low">'+p.quantity+' left</b></div>').join("")||'<p class="muted">No low-stock items.</p>';
+ const pf=document.getElementById("productCategoryFilter"),sf=document.getElementById("saleCategory");
+ const prev=pf.value,prevS=sf.value;pf.innerHTML=options(db.categories,prev,true);sf.innerHTML=options(db.categories,prevS,true);
+ const q=(document.getElementById("productSearch").value||"").toLowerCase(),cat=pf.value;
+ const rows=db.products.filter(p=>(!cat||p.category===cat)&&(p.name.toLowerCase().includes(q)||p.id.toLowerCase().includes(q)));
+ document.getElementById("productsTable").innerHTML=rows.map(p=>'<tr><td>'+esc(p.id)+'</td><td><b>'+esc(p.name)+'</b></td><td>'+esc(p.category)+'</td><td><span class="tag '+(p.quantity<=8?'low':'')+'">'+p.quantity+'</span></td><td>'+money(p.price)+'</td><td><div class="actions"><button class="action" data-edit-product="'+esc(p.id)+'">Edit</button><button class="action" data-delete-product="'+esc(p.id)+'">Delete</button></div></td></tr>').join("")||empty(6);
+ document.getElementById("categoriesTable").innerHTML=db.categories.map(c=>'<tr><td>'+esc(c.id)+'</td><td><b>'+esc(c.name)+'</b></td><td>'+esc(c.description)+'</td><td><div class="actions"><button class="action" data-edit-category="'+esc(c.id)+'">Edit</button><button class="action" data-delete-category="'+esc(c.id)+'">Delete</button></div></td></tr>').join("")||empty(4);
+ document.getElementById("sellersTable").innerHTML=db.sellers.map(s=>'<tr><td>'+esc(s.id)+'</td><td><b>'+esc(s.name)+'</b></td><td>'+esc(s.age)+'</td><td>'+esc(s.mobile)+'</td><td><div class="actions"><button class="action" data-edit-seller="'+esc(s.id)+'">Edit</button><button class="action" data-delete-seller="'+esc(s.id)+'">Delete</button></div></td></tr>').join("")||empty(5);
+ const search=(document.getElementById("saleSearch").value||"").toLowerCase(),sc=sf.value;
+ document.getElementById("saleProducts").innerHTML=db.products.filter(p=>(!sc||p.category===sc)&&p.name.toLowerCase().includes(search)).map(p=>'<tr><td><b>'+esc(p.name)+'</b><br><small class="muted">'+esc(p.id)+'</small></td><td>'+esc(p.category)+'</td><td>'+p.quantity+'</td><td>'+money(p.price)+'</td><td><button class="action" data-add-cart="'+esc(p.id)+'" '+(p.quantity<1?'disabled':'')+'>＋ Add</button></td></tr>').join("")||empty(5);
+ const sellers=document.getElementById("saleSeller");const selected=sellers.value;sellers.innerHTML=db.sellers.map(s=>'<option value="'+esc(s.name)+'">'+esc(s.name)+'</option>').join("");if(db.sellers.some(s=>s.name===selected))sellers.value=selected;
+ document.getElementById("cart").innerHTML=cart.map((x,i)=>'<div class="cart-line"><span>'+esc(x.name)+'<br><small class="muted">'+x.quantity+' × '+money(x.price)+'</small></span><span><b>'+money(x.quantity*x.price)+'</b> <button class="action" data-remove-cart="'+i+'">×</button></span></div>').join("")||'<div class="empty">Your order is empty. Add an item from the catalogue.</div>';
+ document.getElementById("cartCount").textContent=cart.reduce((a,x)=>a+x.quantity,0)+" items";document.getElementById("cartTotal").textContent=money(cart.reduce((a,x)=>a+x.quantity*x.price,0));
+ const bq=(document.getElementById("billSearch").value||"").toLowerCase();
+ document.getElementById("billsTable").innerHTML=db.bills.slice().reverse().filter(b=>b.id.toLowerCase().includes(bq)||b.seller.toLowerCase().includes(bq)).map(b=>'<tr><td>'+esc(b.id)+'</td><td>'+esc(b.seller)+'</td><td>'+esc(b.date)+'</td><td>'+money(b.amount)+'</td><td><button class="action" data-print-bill="'+esc(b.id)+'">Receipt</button></td></tr>').join("")||empty(5);
+}
+function modal(title,fields,values,onSave){
+ const root=document.getElementById("modalRoot");
+ root.innerHTML='<div class="modal-backdrop" id="backdrop"><div class="modal"><h2>'+title+'</h2><form id="editForm"><div class="form-grid">'+fields.map(f=>'<label>'+f.label+(f.type==="select"?'<select class="field" name="'+f.name+'">'+f.options+'</select>':'<input class="field" name="'+f.name+'" type="'+(f.type||"text")+'" value="'+esc(values[f.name]??"")+'" '+(f.required===false?'':'required')+' '+(f.min!==undefined?'min="'+f.min+'"':'')+'>')+'</label>').join("")+'</div><div class="form-actions"><button type="button" class="btn" id="cancelModal">Cancel</button><button class="btn primary">Save</button></div></form></div></div>';
+ root.querySelector("#cancelModal").onclick=()=>root.innerHTML="";root.querySelector("#backdrop").onclick=e=>{if(e.target.id==="backdrop")root.innerHTML=""};
+ root.querySelector("#editForm").onsubmit=e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));onSave(data);root.innerHTML=""};
+}
+function productForm(id){const p=db.products.find(x=>x.id===id)||{};modal(id?"Edit product":"Add product",[{name:"id",label:"Product ID"},{name:"name",label:"Product name"},{name:"category",label:"Category",type:"select",options:db.categories.map(c=>'<option '+(c.name===p.category?'selected':'')+'>'+esc(c.name)+'</option>').join("")},{name:"quantity",label:"Quantity",type:"number",min:0},{name:"price",label:"Price (Rs)",type:"number",min:0}],p,d=>{if(db.products.some(x=>x.id===d.id&&x.id!==id)){toast("Product ID already exists");return}if(id){db.products=db.products.map(x=>x.id===id?{...d,quantity:+d.quantity,price:+d.price}:x)}else db.products.push({...d,quantity:+d.quantity,price:+d.price});save();toast("Product saved")})}
+function categoryForm(id){const c=db.categories.find(x=>x.id===id)||{};modal(id?"Edit category":"Add category",[{name:"id",label:"Category ID"},{name:"name",label:"Category name"},{name:"description",label:"Description"}],c,d=>{if(db.categories.some(x=>x.id===d.id&&x.id!==id)){toast("Category ID already exists");return}if(id)db.categories=db.categories.map(x=>x.id===id?d:x);else db.categories.push(d);save();toast("Category saved")})}
+function sellerForm(id){const s=db.sellers.find(x=>x.id===id)||{};modal(id?"Edit seller":"Add seller",[{name:"id",label:"Seller ID"},{name:"name",label:"Seller name"},{name:"age",label:"Age",type:"number",min:18},{name:"mobile",label:"Mobile number"}],s,d=>{if(db.sellers.some(x=>x.id===d.id&&x.id!==id)){toast("Seller ID already exists");return}if(id)db.sellers=db.sellers.map(x=>x.id===id?{...d,age:+d.age}:x);else db.sellers.push({...d,age:+d.age});save();toast("Seller saved")})}
+function addToCart(id){const p=db.products.find(x=>x.id===id);if(!p)return;const line=cart.find(x=>x.id===id);if((line?.quantity||0)>=p.quantity){toast("Not enough stock");return}if(line)line.quantity++;else cart.push({id:p.id,name:p.name,quantity:1,price:p.price});render()}
+function receipt(b){const w=window.open("","_blank","width=420,height=620");if(!w){toast("Allow pop-ups to print the receipt");return}w.document.write('<title>Receipt '+esc(b.id)+'</title><style>body{font:14px Arial;padding:25px}h2{text-align:center}hr{border:0;border-top:1px dashed #999}p{display:flex;justify-content:space-between}</style><h2>RetailDesk · Receipt</h2><hr><p><b>Bill ID</b><span>'+esc(b.id)+'</span></p><p><b>Seller</b><span>'+esc(b.seller)+'</span></p><p><b>Date</b><span>'+esc(b.date)+'</span></p><hr>'+b.items.map(x=>'<p><span>'+esc(x.name)+' × '+x.quantity+'</span><b>'+money(x.price*x.quantity)+'</b></p>').join("")+'<hr><h3>Total: '+money(b.amount)+'</h3>');w.document.close();w.print()}
+document.getElementById("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-view]");if(b)go(b.dataset.view)});
+document.addEventListener("click",e=>{
+ const t=e.target.closest("[data-go]");if(t)go(t.dataset.go);
+ const a=e.target.closest("[data-add-cart]");if(a)addToCart(a.dataset.addCart);
+ const rem=e.target.closest("[data-remove-cart]");if(rem){cart.splice(+rem.dataset.removeCart,1);render()}
+ const ep=e.target.closest("[data-edit-product]");if(ep)productForm(ep.dataset.editProduct);
+ const dp=e.target.closest("[data-delete-product]");if(dp&&confirm("Delete this product?")){db.products=db.products.filter(x=>x.id!==dp.dataset.deleteProduct);cart=cart.filter(x=>x.id!==dp.dataset.deleteProduct);save();toast("Product deleted")}
+ const ec=e.target.closest("[data-edit-category]");if(ec)categoryForm(ec.dataset.editCategory);
+ const dc=e.target.closest("[data-delete-category]");if(dc){const used=db.products.some(p=>p.category===db.categories.find(x=>x.id===dc.dataset.deleteCategory)?.name);if(used){toast("Move products out of this category first");return}if(confirm("Delete this category?")){db.categories=db.categories.filter(x=>x.id!==dc.dataset.deleteCategory);save()}}
+ const es=e.target.closest("[data-edit-seller]");if(es)sellerForm(es.dataset.editSeller);
+ const ds=e.target.closest("[data-delete-seller]");if(ds){if(db.bills.some(b=>b.seller===db.sellers.find(x=>x.id===ds.dataset.deleteSeller)?.name)){toast("Seller has bill history and cannot be removed");return}if(confirm("Delete this seller?")){db.sellers=db.sellers.filter(x=>x.id!==ds.dataset.deleteSeller);save()}}
+ const pb=e.target.closest("[data-print-bill]");if(pb){const b=db.bills.find(x=>x.id===pb.dataset.printBill);if(b)receipt(b)}
+});
+document.getElementById("newProduct").onclick=()=>productForm();document.getElementById("newCategory").onclick=()=>categoryForm();document.getElementById("newSeller").onclick=()=>sellerForm();
+["productSearch","productCategoryFilter","saleSearch","saleCategory","billSearch"].forEach(id=>document.getElementById(id).addEventListener(id.includes("Search")?"input":"change",render));
+document.getElementById("refreshSales").onclick=render;document.getElementById("clearCart").onclick=()=>{cart=[];render()};
+document.getElementById("saveBill").onclick=()=>{
+ const id=document.getElementById("billId").value.trim(),seller=document.getElementById("saleSeller").value;
+ if(!id||!cart.length||!seller){toast("Enter a bill ID, seller and at least one item");return}
+ if(db.bills.some(b=>b.id===id)){toast("Bill ID already exists");return}
+ for(const line of cart){const p=db.products.find(x=>x.id===line.id);if(!p||p.quantity<line.quantity){toast("Stock changed; review the order");return}}
+ const bill={id,seller,date:new Date().toISOString().slice(0,10),amount:cart.reduce((a,x)=>a+x.price*x.quantity,0),items:cart.map(x=>({...x}))};
+ bill.items.forEach(x=>{db.products.find(p=>p.id===x.id).quantity-=x.quantity});db.bills.push(bill);cart=[];document.getElementById("billId").value="";save();toast("Bill recorded; demo stock updated");go("bills");
+};
+document.getElementById("role").onchange=e=>{document.getElementById("userLabel").textContent=e.target.value.startsWith("Seller")?"Seller preview":"Admin";toast("Role preview changed — no authentication is performed")};
+document.getElementById("role").addEventListener("change",e=>{const admin=e.target.value.startsWith("Admin");document.querySelectorAll('#nav button[data-view="products"],#nav button[data-view="categories"],#nav button[data-view="sellers"]').forEach(b=>b.classList.toggle("hidden",!admin));if(!admin&&["products","categories","sellers"].includes(document.querySelector(".view:not(.hidden)")?.id))go("sales")});
+document.getElementById("role").dispatchEvent(new Event("change"));
+document.getElementById("billId").value="1002";
+render();
+})();
+</script>
+</body></html>
