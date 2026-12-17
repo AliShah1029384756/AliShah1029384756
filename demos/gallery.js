@@ -8,13 +8,13 @@ const categories=["All Exhibitions",...new Set(pieces.map(p=>p.category).filter(
 let active="All Exhibitions",query="",serial=0,observer;
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const titleCase=s=>String(s||"Exhibition").replace(/\s*&\s*/g," & ");
-function frameScale(preview){const iframe=preview.querySelector("iframe");if(!iframe)return;const scale=preview.clientWidth/1280;iframe.style.transform="scale("+scale+")";iframe.style.height=(900*scale)+"px";}
+function frameScale(preview){const iframe=preview.querySelector("iframe");if(!iframe)return;iframe.style.width="100%";iframe.style.height="100%";}
 function observeFrames(){
 if(observer)observer.disconnect();
 observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
 if(!entry.isIntersecting)return;
 const iframe=entry.target;const src=iframe.dataset.src;
-if(src&&!iframe.src){iframe.src=src;const preview=iframe.closest(".gallery-preview");if(preview){frameScale(preview);new ResizeObserver(()=>frameScale(preview)).observe(preview);}}
+if(src&&!iframe.src){iframe.src=src;const preview=iframe.closest(".gallery-preview");if(preview)frameScale(preview);}
 observer.unobserve(iframe);
 }),{rootMargin:"260px 0px"});
 root.querySelectorAll("iframe[data-src]").forEach(f=>observer.observe(f));
