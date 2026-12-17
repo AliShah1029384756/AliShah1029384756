@@ -59,3 +59,10 @@
 2. Optional: hub-specific 1200×630 preview images
 3. Final cross-page consistency pass (title/description vs on-page H1)
 4. Close Social Preview phase in this log
+
+
+## University Coursework Demo Continuation — 17 Dec 2026
+
+- **Artificial Intelligence Project:** closed for this demo pass — the repository README only points to `AI Complete project.docx`; the document could not be located, so no implementation was guessed or fabricated.
+- **Bus Schedule Optimizer:** browser preview added at `demos/university-bus-schedule/`; case study added at `projects/university-bus-schedule.html`; linked from the demos gallery and university archive.
+- Preview scope is intentionally disclosed: two-variable corner-point LP, Hungarian assignment, and North-West Corner / Least-Cost transportation initial allocation. Original Python/Pygame source remains authoritative; the preview does not execute the original runtime or MODI optimization.
