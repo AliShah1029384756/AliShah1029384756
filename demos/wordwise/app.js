@@ -268,7 +268,17 @@ function toggleFavourite() {
   showToast(exists ? 'Removed from favourites' : 'Added to favourites');
 }
 
+function getTranslationOverride(sourceText, targetLanguage) {
+  const source = String(sourceText || '').trim().replace(/[.!?]+$/, '').trim().toLowerCase();
+  const target = String(targetLanguage || '').toLowerCase().split('-')[0];
+  // MyMemory currently returns an offensive false match for this exact pair.
+  if (source === 'beautiful' && target === 'ur') return 'خوبصورت';
+  return null;
+}
+
 async function translateText(text, targetLanguage) {
+  const override = getTranslationOverride(text, targetLanguage);
+  if (override) return override;
   const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) +
     '&langpair=' + encodeURIComponent('en|' + targetLanguage);
   const response = await fetch(url);
@@ -506,6 +516,8 @@ document.addEventListener('keydown', event => {
     const chunks = text.match(/[\s\S]{1,430}(?:\s|$)|[\s\S]{1,430}/g) || [];
     const translated = [];
     for (const chunk of chunks) {
+      const override = getTranslationOverride(chunk.trim(), targetCode);
+      if (override) { translated.push(override); continue; }
       const url='https://api.mymemory.translated.net/get?q='+encodeURIComponent(chunk.trim())+'&langpair='+encodeURIComponent('autodetect|'+targetCode);
       const response=await fetch(url);
       if(!response.ok) throw new Error('Translation service HTTP '+response.status);
