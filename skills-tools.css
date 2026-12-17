@@ -22,3 +22,19 @@
 .st-assistant{display:inline-flex;align-items:center;gap:8px}
 .st-assistant img{width:20px;height:20px;object-fit:contain;display:block}
 @media(max-width:480px){.st-assistant img{width:18px;height:18px}}
+
+
+/* Skills page — visual capability cards */
+.st-skill-visual{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.st-skill-card{position:relative;overflow:hidden;min-height:285px;padding:22px;display:flex;flex-direction:column;background:linear-gradient(150deg,rgba(99,230,215,.075),var(--glass) 46%,rgba(124,183,255,.045));}
+.st-skill-card:after{content:"";position:absolute;width:150px;height:150px;right:-76px;top:-76px;border-radius:50%;background:radial-gradient(circle,rgba(99,230,215,.15),transparent 70%);pointer-events:none}
+.st-skill-card-top{display:flex;align-items:center;justify-content:space-between}
+.st-skill-symbol{width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(99,230,215,.28);border-radius:15px;background:linear-gradient(145deg,rgba(99,230,215,.16),rgba(124,183,255,.10));color:var(--brand);font-size:25px;font-weight:700}
+.st-skill-card-top small{font:700 11px "JetBrains Mono",monospace;color:var(--brand);letter-spacing:.12em}
+.st-skill-card h3{font-size:19px;margin:18px 0 7px;line-height:1.25}
+.st-skill-desc{font-size:13px;line-height:1.65;color:var(--text-dim);margin:0 0 15px;min-height:43px}
+.st-skill-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.st-skill-chips span{font-size:11px;line-height:1.35;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:rgba(124,183,255,.045);color:var(--text-dim)}
+.st-skill-card>a{margin-top:18px;padding-top:12px;border-top:1px solid var(--line-soft)}
+@media(max-width:900px){.st-skill-visual{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.st-skill-visual{grid-template-columns:1fr;gap:11px}.st-skill-card{min-height:unset;padding:19px}.st-skill-desc{min-height:unset}}
