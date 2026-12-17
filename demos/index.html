@@ -1,1 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Gallery | Syed Muhammad Ali Naqvi</title><meta name="description" content="Try interactive browser demos and previews, connected to their original projects and case studies."><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../recovery.css"><link rel="stylesheet" href="../project-experience.css"></head><body id="top"><div class="noise"></div><header class="page-header"><p class="tag">A connected project universe</p></header><main class="project-experience"><section class="project-hero"><div class="project-kicker">Build · Learn · Explore</div><h1>Digital Gallery</h1><p>Try interactive browser demos and previews, connected to their original projects and case studies.</p><nav class="project-paths"><a class="project-path" href="../projects.html"><div class="project-kicker">01 / Curated</div><b>Projects</b><span>Selected work, contribution and context</span></a><a class="project-path" href="../sites.html"><div class="project-kicker">02 / Live</div><b>Sites</b><span>Independent websites and usable applications</span></a><a class="project-path" href="index.html"><div class="project-kicker">03 / Try it</div><b>Digital Gallery</b><span>Interactive demos and browser experiences</span></a><a class="project-path" href="../project-archive.html"><div class="project-kicker">04 / Discover</div><b>Project Archive</b><span>University work, learning builds and experiments</span></a><a class="project-path" href="../case-studies.html"><div class="project-kicker">05 / Deep dive</div><b>Case Studies</b><span>Project stories, decisions and contributions</span></a></nav></section><div data-project-view="gallery"></div><p class="project-footer-note">Each project has one central identity. Original applications remain the primary experience when available; demos and case studies are additional ways to explore the same work.</p></main><script src="../header.js" defer></script><script src="../projects-data.js"></script><script src="../projects-view.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10110f">
+<title>Digital Gallery | Syed Muhammad Ali Naqvi</title>
+<meta name="description" content="Walk through a digital exhibition of real interactive projects, browser experiences and creative builds by Syed Muhammad Ali Naqvi.">
+<link rel="canonical" href="https://alishah1029384756.github.io/AliShah1029384756/demos/">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../recovery.css">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body id="top" class="gallery-page">
+<div class="noise" aria-hidden="true"></div>
+<main>
+<section class="gallery-hero">
+<div class="gallery-shell">
+<div class="gallery-eyebrow">A PERSONAL EXHIBITION · DIGITAL / 2026</div>
+<h1>Welcome to<br><em>the Gallery.</em></h1>
+<p class="gallery-hero-copy">A collection of things made, imagined, tested and learned. Walk through the rooms, look closer at each piece, and step inside the real interactive experience.</p>
+<div class="gallery-hero-meta"><span><i></i> REAL BROWSER EXPERIENCES</span><span><i></i> CURATED EXHIBITIONS</span><span><i></i> OPEN TO EXPLORE</span></div>
+<button class="gallery-enter" type="button" data-gallery-enter>ENTER THE EXHIBITION <span>↘</span></button>
+</div>
+<div class="gallery-hero-index">ALI'S DIGITAL COLLECTION · NO. 001—030</div>
+</section>
+<div class="gallery-shell">
+<section class="gallery-intro" id="gallery-exhibitions">
+<div><div class="gallery-eyebrow">THE EXHIBITION ROOMS</div><h2>Explore the collection</h2></div>
+<p>Every framed preview is connected to its actual browser demo. Open an exhibit for the full-size experience, or follow its project story for more context.</p>
+</section>
+<div class="gallery-tools">
+<input class="gallery-search" type="search" placeholder="Find an artwork, project or idea…" aria-label="Search gallery exhibits" data-gallery-search>
+<div class="gallery-filters" data-gallery-filters aria-label="Filter exhibition rooms"></div>
+<div class="gallery-count" data-gallery-count>LOADING EXHIBITS</div>
+</div>
+<div class="gallery-exhibitions" data-digital-gallery aria-live="polite"></div>
+<div class="gallery-footer">A DIGITAL EXHIBITION BY SYED MUHAMMAD ALI NAQVI · SELECT A FRAME TO ENTER THE WORK · BUILT FOR DESKTOP & MOBILE</div>
+</div>
+</main>
+<div class="gallery-modal" id="gallery-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Interactive gallery exhibit">
+<div class="gallery-modal-head">
+<div class="gallery-modal-title"><strong data-modal-title>Exhibition</strong><small data-modal-kind>INTERACTIVE VIEW</small></div>
+<a data-modal-open href="#" target="_blank" rel="noopener noreferrer">OPEN IN NEW TAB ↗</a>
+<button class="gallery-modal-close" type="button" data-gallery-close aria-label="Close exhibit">×</button>
+</div>
+<iframe class="gallery-modal-frame" title="Full interactive exhibit" src="about:blank" allow="fullscreen; clipboard-read; clipboard-write"></iframe>
+</div>
+<script src="../header.js" defer></script>
+<script src="../projects-data.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
