@@ -22,8 +22,9 @@
   <meta name="twitter:image" content="https://alishah1029384756.github.io/AliShah1029384756/images/portfolio-cover.png" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="recovery.css" />
+  <link rel="stylesheet" href="projects.css" />
 </head>
-<body id="top">
+<body id="top" class="projects-page">
   <div class="noise"></div>
   <nav class="global-nav"><div class="nav-container"><a href="index.html" class="nav-logo">Syed Muhammad Ali Naqvi</a><div class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="projects.html" class="nav-link">Projects</a><a href="skills.html" class="nav-link">Skills &amp; Tools</a><a href="cv.html" class="nav-link">CV</a><a href="about.html" class="nav-link">About</a><a href="sites.html" class="nav-link">Sites</a><a href="about.html#contact" class="nav-link">Contact</a><details class="nav-explore"><summary class="nav-link">Explore <span aria-hidden="true">⌄</span></summary><div class="nav-explore-menu"><a class="nav-link" href="workflows.html">How I Build</a><a class="nav-link" href="project-archive.html">Project Archive</a><a class="nav-link" href="sites.html">Learning &amp; Digital Sites</a><a class="nav-link external" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer noopener">GitHub ↗</a></div></details></div><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button></div></nav>
 
@@ -33,10 +34,10 @@
     <p>Start with the flagship full-stack systems, then explore technical engineering work, academic depth and the learning ecosystem.</p>
   </header>
 
-  <main>
+  <main class="projects-main">
     <section class="panel projects-intro-panel"><p class="tag">Selected work · Engineering · Learning</p><h2>Ideas turned into working systems</h2><p class="featured-intro">A curated view of my work — from full-stack applications and AI integration to systems coursework and learning resources. Each project is labelled so visitors can understand the context and my role.</p><div class="project-intro-pills"><span>Full-Stack Development</span><span>AI Integration</span><span>Healthcare & EdTech</span><span>Systems & Coursework</span></div></section>
 
-    <section class="panel" style="border:1px solid #2c6b69;background:linear-gradient(120deg,#102b35,#101b2b);"><p class="tag">Try the projects</p><h2>Interactive Project Lab</h2><p class="featured-intro">Open browser-based previews for Chess, Compiler Construction, Bus Schedule Optimizer, EduConnect, ClinicOS, SchoolIEP, E-Commerce, Authentication, P2P networking, AI workflows and VisionSpeak.</p><div class="project-links"><a class="btn-link" href="demos/index.html">Launch Interactive Demos →</a></div></section>
+    <section class="panel projects-lab-panel"><p class="tag">Try the projects</p><h2>Interactive Project Lab</h2><p class="featured-intro">Open browser-based previews for Chess, Compiler Construction, Bus Schedule Optimizer, EduConnect, ClinicOS, SchoolIEP, E-Commerce, Authentication, P2P networking, AI workflows and VisionSpeak.</p><div class="project-links"><a class="btn-link" href="demos/index.html">Launch Interactive Demos →</a></div></section>
 
   <article class="project-item searchable-project" data-type="public" data-text="VisionSpeak student project YOLO-World Python Streamlit OpenCV object detection 100 categories voice assistance computer vision"><div class="project-content"><p class="tag">Student project · Computer vision</p><h3>VisionSpeak — Student Project</h3><p>Separate student-built object-awareness app using YOLO-World with 100 curated everyday object categories, image upload, webcam snapshots and English/optional Urdu offline Windows speech.</p><div class="project-links"><a class="btn-link" href="demos/visionspeak-student/">Open browser preview →</a><a class="btn-link" href="projects/visionspeak-student.html">Case study</a><a class="btn-link" href="https://github.com/aaa234-design/Vision-speak" target="_blank" rel="noopener">Student repository ↗</a></div><p class="muted">Browser preview is illustrative; no YOLO inference, camera access or Windows TTS runs here. Distinct from Ali Naqvi’s personal VisionSpeak.</p></div></article><section class="panel"><p class="tag">Academic coursework · Discrete Mathematics</p><h2>Discrete Project</h2><p>Four C++ exercises for relation properties, graph walks, bipartite graphs and propositional logic.</p><div class="project-links"><a class="btn-link" href="demos/university-discrete/">Open interactive demo →</a><a class="btn-link" href="projects/university-discrete.html">Case study</a><a class="btn-link" href="https://github.com/AliShah1029384756/university-course-projects/tree/main/Discrete%20Project" target="_blank" rel="noopener">Original source ↗</a></div></section><section class="panel projects-control-panel">
       <h2>Find Projects Fast</h2>
@@ -57,18 +58,7 @@
       </div>
     </section>
 
-    <section class="panel">
-      <h2>How to Read This Portfolio</h2>
-      <ul class="about-list">
-        <li><strong>Featured:</strong> AutiSmart — the primary team FYP case study.</li>
-        <li><strong>Featured systems:</strong> ClinicOS and SchoolIEP — full-stack healthcare and education applications.</li>
-        <li><strong>Technical projects:</strong> Networking, compilers, real-time systems and supporting application work.</li>
-        <li><strong>Academic & Learning:</strong> University breadth and public learning hubs (supporting evidence of teaching and knowledge organization).</li>
-        <li><strong>Small frontend apps:</strong> Practice builds — useful but not primary engineering proof.</li>
-      </ul>
-    </section>
-
-    <section class="panel" id="featured-projects">
+<section class="panel" id="featured-projects">
       <div class="section-heading-row">
         <div>
           <p class="tag">Featured systems</p>
@@ -78,7 +68,7 @@
       </div>
 
       <div class="projects-catalog">
-        <article class="project-item searchable-project" data-type="public" data-text="autismart final year project fyp autism asd screening support platform ai healthcare fast nuces node express mongodb audio video text symptom therapy parent expert portal games">
+        <article class="project-item searchable-project featured-flagship" data-type="public" data-text="autismart final year project fyp autism asd screening support platform ai healthcare fast nuces node express mongodb audio video text symptom therapy parent expert portal games">
           <div class="item-header"><h3>AutiSmart</h3><div class="badge public">Featured · Team FYP · Public Repository</div></div>
           <p class="project-subtitle">Hybrid web-based Autism Spectrum Disorder screening and support platform — final team FYP.</p>
           <p><strong>Why it matters:</strong> Brings stage detection, symptom tracking, therapy workflows, caregiver/expert interaction, progress reporting, awareness material and AI-assisted support into one system.</p>
