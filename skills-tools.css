@@ -119,3 +119,40 @@
 .st-skill-card>a{display:inline-block;align-self:flex-start;margin-top:15px;padding-top:12px;border-top:1px solid var(--line-soft)}
 .st-note a{display:inline}
 @media(max-width:720px){.st-skill-visual{grid-template-columns:1fr;gap:12px}.st-skill-card{padding:19px}.st-skill-card h3{font-size:19px}}
+
+/* Skills visual map — connected infographic, no card grid */
+.st-skill-map{position:relative;display:grid;grid-template-columns:220px minmax(0,1fr);gap:34px;align-items:center;margin:26px 0 0;padding:18px 0}
+.st-map-core{position:sticky;top:110px;align-self:center;width:190px;height:190px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:50%;border:1px solid rgba(99,230,215,.42);background:radial-gradient(circle,rgba(99,230,215,.16),rgba(99,230,215,.035) 62%,transparent 63%);box-shadow:0 0 0 12px rgba(99,230,215,.025),0 0 55px rgba(99,230,215,.08)}
+.st-core-orbit{font-size:35px;line-height:1;color:var(--brand);margin-bottom:9px}
+.st-map-core b{font:800 14px/1.25 "JetBrains Mono",monospace;letter-spacing:.08em}
+.st-map-core small{margin-top:8px;color:var(--text-dim);font-size:11px}
+.st-map-branches{position:relative;display:grid;gap:0}
+.st-map-branches:before{content:"";position:absolute;left:23px;top:28px;bottom:28px;width:1px;background:linear-gradient(180deg,transparent,var(--brand) 8%,var(--brand) 92%,transparent);opacity:.45}
+.st-map-node{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:17px;align-items:start;padding:18px 0 20px}
+.st-map-node:before{content:"";position:absolute;left:-34px;top:42px;width:57px;height:1px;background:var(--brand);opacity:.42}
+.st-map-icon{position:relative;z-index:1;width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(99,230,215,.38);border-radius:50%;background:var(--bg,var(--glass));color:var(--brand);font-size:22px;box-shadow:0 0 0 6px rgba(99,230,215,.045)}
+.st-map-node>div{min-width:0;padding-bottom:15px;border-bottom:1px solid var(--line-soft)}
+.st-map-node:last-child>div{border-bottom:0}
+.st-map-node small{display:block;margin:1px 0 5px;color:var(--brand);font:700 9px "JetBrains Mono",monospace;letter-spacing:.12em}
+.st-map-node h3{margin:0 0 5px;font-size:18px;line-height:1.3;letter-spacing:-.025em}
+.st-map-node p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.6}
+.st-map-node a{display:inline-block;margin-top:8px;color:var(--brand);font-size:11px;font-weight:700;text-decoration:none}
+.st-map-node a:hover{text-decoration:underline}
+.st-map-caption{display:flex;align-items:center;gap:9px;margin:4px 0 0 254px;color:var(--text-dim);font-size:11px;line-height:1.6}
+.st-map-caption span{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:var(--brand);box-shadow:0 0 12px var(--brand)}
+@media(max-width:720px){
+ .st-skill-map{grid-template-columns:1fr;gap:12px;margin-top:18px;padding:8px 0}
+ .st-map-core{position:relative;top:auto;width:128px;height:128px;margin:0 auto 12px}
+ .st-core-orbit{font-size:25px;margin-bottom:5px}
+ .st-map-core b{font-size:11px}
+ .st-map-core small{font-size:10px;margin-top:5px}
+ .st-map-branches{padding-left:4px}
+ .st-map-branches:before{left:22px;top:24px;bottom:24px}
+ .st-map-node{grid-template-columns:44px minmax(0,1fr);gap:13px;padding:15px 0 16px}
+ .st-map-icon{width:44px;height:44px;font-size:20px}
+ .st-map-node:before{display:none}
+ .st-map-node h3{font-size:16px}
+ .st-map-node p{font-size:12px}
+ .st-map-caption{margin:6px 0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){.st-map-node a{text-decoration:none}}
