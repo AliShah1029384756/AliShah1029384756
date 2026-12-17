@@ -54,36 +54,6 @@ projectCards.forEach((card) => {
   });
 });
 
-const navToggle = document.querySelector(".nav-toggle");
-const navLinks = document.querySelector(".nav-links");
-
-setupThemeToggle();
-
-if (navToggle && navLinks) {
-  navToggle.addEventListener("click", () => {
-    const isActive = navLinks.classList.contains("is-open");
-    navLinks.classList.toggle("is-open");
-    navToggle.setAttribute("aria-expanded", isActive ? "false" : "true");
-    document.body.style.overflow = isActive ? "" : "hidden";
-  });
-
-  navLinks.querySelectorAll("a.nav-link").forEach((link) => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
-      document.body.style.overflow = "";
-    });
-  });
-
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 768) {
-      navLinks.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
-      document.body.style.overflow = "";
-    }
-  });
-}
-
 function getCurrentPage() {
   const page = window.location.pathname.split("/").pop();
   return page || "index.html";
