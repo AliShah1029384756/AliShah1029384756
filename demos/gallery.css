@@ -37,10 +37,10 @@
 .gallery-artwork{position:relative;padding:13px;background:linear-gradient(145deg,#b89b68,#725a36 48%,#d6bd8b);box-shadow:0 12px 35px #0008,0 0 0 1px #e8d5ad44;transition:transform .25s,box-shadow .25s}
 .gallery-piece:hover .gallery-artwork{transform:translateY(-5px);box-shadow:0 22px 45px #0009,0 0 0 1px #f0d6a2}
 .gallery-artwork-inner{position:relative;overflow:hidden;background:#e9e5dc;border:5px solid #30291d;box-shadow:inset 0 0 0 1px #f6e4bd}
-.gallery-preview{position:relative;width:100%;height:220px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#d9d1c0,#a9a08d)}
-.gallery-preview iframe{position:absolute;left:0;top:0;width:1280px;height:900px;border:0;transform-origin:top left;pointer-events:none;background:#fff}
-.gallery-preview-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 65%,#090a0ac4);pointer-events:none}
-.gallery-live-mark{position:absolute;left:12px;bottom:10px;z-index:2;color:#fff;font:700 9px "JetBrains Mono",monospace;letter-spacing:.12em;text-shadow:0 1px 5px #000}
+.gallery-preview{position:relative;width:100%;height:clamp(310px,27vw,390px);overflow:hidden;background:radial-gradient(circle at 50% 40%,#d9d1c0,#a9a08d)}
+.gallery-preview iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:auto;background:#fff}
+.gallery-preview-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 80%,#090a0a66);pointer-events:none}
+.gallery-live-mark{position:absolute;left:12px;bottom:10px;z-index:2;pointer-events:none;color:#fff;font:700 9px "JetBrains Mono",monospace;letter-spacing:.12em;text-shadow:0 1px 5px #000}
 .gallery-live-mark:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:6px;background:#8ce0ae;box-shadow:0 0 8px #8ce0ae}
 .gallery-plaque{display:flex;align-items:start;justify-content:space-between;gap:10px;padding:14px 2px 2px}
 .gallery-plaque h3{margin:0;color:#f0e7d7;font:500 20px/1.15 Georgia,serif;letter-spacing:-.025em}
@@ -60,6 +60,6 @@
 .gallery-modal-head a,.gallery-modal-close{padding:9px 12px;border:1px solid #b99b6870;background:transparent;color:#ead9b8;text-decoration:none;font:700 10px "JetBrains Mono",monospace;cursor:pointer}
 .gallery-modal-close{font-size:18px;line-height:1}
 .gallery-modal-frame{flex:1;min-height:0;width:100%;border:0;background:#fff}
-@media(max-width:980px){.gallery-room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-hero{min-height:520px}}
-@media(max-width:650px){.gallery-shell{width:calc(100% - 26px)}.gallery-hero{min-height:510px;padding:68px 0 74px}.gallery-hero:before{inset:22px 0 0}.gallery-hero h1{font-size:clamp(3.1rem,15vw,5.1rem)}.gallery-intro{display:block;padding:29px 0 18px}.gallery-intro p{margin-top:12px}.gallery-tools{top:62px;gap:8px}.gallery-search{max-width:none;flex-basis:100%}.gallery-filters{width:100%}.gallery-count{margin-left:0}.gallery-room-grid{grid-template-columns:1fr;gap:28px}.gallery-preview{height:235px}.gallery-artwork{padding:10px}.gallery-plaque h3{font-size:22px}.gallery-room{margin-bottom:48px}.gallery-room-heading{align-items:start;flex-direction:column;gap:6px}.gallery-modal-head{padding:10px}.gallery-modal-head a{display:none}.gallery-modal-title strong{font-size:16px}}
+@media(max-width:980px){.gallery-room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-hero{min-height:520px}.gallery-preview{height:340px}}
+@media(max-width:650px){.gallery-shell{width:calc(100% - 26px)}.gallery-hero{min-height:510px;padding:68px 0 74px}.gallery-hero:before{inset:22px 0 0}.gallery-hero h1{font-size:clamp(3.1rem,15vw,5.1rem)}.gallery-intro{display:block;padding:29px 0 18px}.gallery-intro p{margin-top:12px}.gallery-tools{top:62px;gap:8px}.gallery-search{max-width:none;flex-basis:100%}.gallery-filters{width:100%}.gallery-count{margin-left:0}.gallery-room-grid{grid-template-columns:1fr;gap:28px}.gallery-preview{height:420px}.gallery-artwork{padding:10px}.gallery-plaque h3{font-size:22px}.gallery-room{margin-bottom:48px}.gallery-room-heading{align-items:start;flex-direction:column;gap:6px}.gallery-modal-head{padding:10px}.gallery-modal-head a{display:none}.gallery-modal-title strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.gallery-artwork,.gallery-enter{transition:none}}
