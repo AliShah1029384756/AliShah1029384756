@@ -100,3 +100,22 @@
 @media(max-width:760px){.st-explorer-layout{grid-template-columns:1fr}.st-explorer-menu{grid-template-columns:repeat(2,minmax(0,1fr))}.st-explorer-tab{grid-template-columns:26px 1fr;padding:13px 11px}.st-tab-arrow{display:none}.st-outcome-grid{grid-template-columns:1fr}.st-outcome-grid>div{display:grid;grid-template-columns:90px 1fr;gap:5px 10px;align-items:start}.st-outcome-grid small{grid-row:span 2;margin:2px 0 0}.st-outcome-grid span{margin-top:0}}
 @media(max-width:440px){.st-explorer-menu{grid-template-columns:1fr}.st-explorer-tab{grid-template-columns:30px 1fr 18px}.st-tab-arrow{display:block}.st-cap-panel{padding:19px}.st-panel-proof{align-items:flex-start;flex-direction:column}.st-panel-proof>a{width:100%;text-align:center}.st-foundation{gap:8px}.st-foundation b{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.st-explorer-tab,.st-tab-arrow{transition:none}.st-cap-panel{animation:none}.st-explorer-tab:hover{transform:none}}
+
+
+/* Skills page refresh — clear, scannable capability cards */
+.st-skills-intro h2{font-size:clamp(28px,4.5vw,43px);line-height:1.08;letter-spacing:-.05em;margin:0 0 12px}
+.st-skills-intro h2 span{color:var(--brand)}
+.st-skills-intro p:not(.st-eyebrow){max-width:760px}
+.st-skill-visual{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.st-skill-card{min-height:0;padding:23px;display:flex;flex-direction:column}
+.st-skill-card h3{font-size:20px;margin:15px 0 8px}
+.st-skill-desc{min-height:0;margin-bottom:15px}
+.st-skill-chips{margin:0 0 16px;gap:7px}
+.st-skill-chips span{background:rgba(99,230,215,.055);color:var(--text);font-size:11px}
+.st-skill-example{margin-top:auto;padding:13px 0 0;border-top:1px solid var(--line-soft)}
+.st-skill-example>b{display:block;color:var(--brand);font:700 10px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.st-skill-example p{margin:7px 0 0;color:var(--text-dim);font-size:12px;line-height:1.7}
+.st-skill-example a,.st-note a{color:var(--brand);font-weight:700;text-decoration:none}
+.st-skill-card>a{display:inline-block;align-self:flex-start;margin-top:15px;padding-top:12px;border-top:1px solid var(--line-soft)}
+.st-note a{display:inline}
+@media(max-width:720px){.st-skill-visual{grid-template-columns:1fr;gap:12px}.st-skill-card{padding:19px}.st-skill-card h3{font-size:19px}}
