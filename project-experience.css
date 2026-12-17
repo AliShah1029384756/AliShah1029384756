@@ -33,3 +33,15 @@
 .project-clinicos .project-art{background:radial-gradient(circle at 70% 25%,rgba(255,130,145,.28),transparent 35%),linear-gradient(145deg,#512b42,#211b30)}
 .project-schooliep .project-art{background:radial-gradient(circle at 70% 25%,rgba(255,204,112,.25),transparent 35%),linear-gradient(145deg,#514021,#211d2e)}
 @media(max-width:760px){.project-grid--showcase{grid-template-columns:1fr}.project-showcase,.project-showcase--lead{grid-column:auto;grid-template-columns:1fr}.project-art,.project-showcase--lead .project-art{min-height:155px;border-right:0;border-bottom:1px solid var(--line)}.project-art-mark{font-size:54px}.project-card-content,.project-showcase--lead .project-card-content{padding:19px}.project-showcase--lead h3{font-size:29px}.project-showcase .project-actions a{font-size:11px}}
+
+/* Real project previews replace decorative initials: show the actual experience. */
+.project-showcase{grid-template-columns:minmax(0,1fr);align-content:start}
+.project-preview{position:relative;overflow:hidden;background:#eef2f6;border-bottom:1px solid var(--line);min-width:0}
+.project-preview-bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#e6ebf1;color:#263548}
+.project-preview-bar>span{width:8px;height:8px;border-radius:50%;background:#b5c1ce}
+.project-preview-bar b{font:500 10px "JetBrains Mono",monospace;margin-left:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.project-preview iframe{display:block;width:100%;height:250px;border:0;background:#fff}
+.project-showcase--lead .project-preview iframe{height:330px}
+.project-preview-open{position:absolute;right:10px;bottom:10px;padding:7px 10px;border-radius:8px;background:#101827eF;color:#fff;text-decoration:none;font-size:10px;font-weight:700}
+.project-preview-empty{height:220px;display:grid;place-items:center;color:#526174;font-size:13px}
+@media(max-width:760px){.project-showcase,.project-showcase--lead{grid-template-columns:1fr}.project-preview iframe,.project-showcase--lead .project-preview iframe{height:250px}.project-card-content,.project-showcase--lead .project-card-content{padding:19px}}
