@@ -9,7 +9,7 @@
     ["sites.html","Sites"],["about.html#contact","Contact"]
   ];
   const explore = [
-    ["workflows.html","How I Build"],["project-archive.html","Project Archive"],
+    ["workflows.html","How I Build"],["case-studies.html","Case Studies"],["project-archive.html","Project Archive"],
     ["https://github.com/AliShah1029384756","GitHub ↗"],
     ["https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/","LinkedIn ↗"]
   ];
