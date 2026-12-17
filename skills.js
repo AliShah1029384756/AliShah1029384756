@@ -1,52 +1,57 @@
 (() => {
-  const main=document.querySelector('.skills-main');
   const search=document.getElementById('skills-search');
   const filters=document.getElementById('skills-filters');
   const count=document.getElementById('skills-result-count');
-  if(!main||!search||!filters||!count)return;
-  const panels=[...main.querySelectorAll(':scope > .panel')];
-  const groups=[
-    {name:'All areas',match:()=>true},
-    {name:'Core capabilities',match:t=>/how to read|capabilities & how/i.test(t)},
-    {name:'AI & automation',match:t=>/ai-assisted|artificial intelligence|machine learning|computer vision/i.test(t)},
-    {name:'Software & web',match:t=>/programming languages|web & full-stack|software engineering|developer tools/i.test(t)},
-    {name:'Data & cloud',match:t=>/databases|data, bi|cloud, systems/i.test(t)},
-    {name:'Systems & robotics',match:t=>/operating systems|robotics|compilers|academic foundations/i.test(t)},
-    {name:'Teaching & people',match:t=>/teaching|learn by building/i.test(t)}
-  ];
-  const overview=document.createElement('div');
-  overview.className='skills-overview';
-  overview.innerHTML='<div class="skills-overview-item featured"><strong>Build with purpose</strong><span>Engineering mindset</span></div><div class="skills-overview-item"><strong>Full-stack</strong><span>Web & application systems</span></div><div class="skills-overview-item"><strong>AI-integrated</strong><span>Human-led workflows</span></div><div class="skills-overview-item"><strong>Cross-domain</strong><span>Data · systems · robotics</span></div>';
-  const command=main.querySelector('.skills-command');
-  command.insertAdjacentElement('afterend',overview);
-  const empty=document.createElement('div');empty.className='skills-empty';empty.textContent='No matching skills found. Try another keyword or choose “All areas”.';overview.insertAdjacentElement('afterend',empty);
-  panels.forEach((panel,i)=>{
-    const h=panel.querySelector('h2');
-    const title=h?h.textContent.trim():'Additional experience';
-    panel.dataset.skillTitle=title;
-    panel.dataset.skillSearch=(panel.innerText||'').toLowerCase();
-    panel.dataset.skillGroups=groups.slice(1).filter(g=>g.match(title.toLowerCase())).map(g=>g.name).join('|');
-    const label=document.createElement('p');label.className='skills-section-label';label.textContent='TECHNICAL DOMAIN '+String(i+1).padStart(2,'0');
-    if(h)h.insertAdjacentElement('beforebegin',label);
+  const grid=document.getElementById('technology-grid');
+  const empty=document.getElementById('skills-empty');
+  if(!search||!filters||!count||!grid)return;
+  const cards=[...grid.querySelectorAll('.tech-card')];
+  const categories=['All tools',...new Set(cards.map(c=>c.dataset.category))];
+  let active='All tools';
+  categories.forEach((category,index)=>{
+    const button=document.createElement('button');
+    button.type='button';button.className='skills-filter';button.textContent=category;
+    button.setAttribute('aria-pressed',String(index===0));
+    button.addEventListener('click',()=>{
+      active=category;
+      filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+      apply();
+    });
+    filters.appendChild(button);
   });
-  let active='All areas';
-  groups.forEach((g,i)=>{
-    const btn=document.createElement('button');btn.type='button';btn.className='skills-filter';btn.textContent=g.name;btn.setAttribute('aria-pressed',i===0?'true':'false');
-    btn.addEventListener('click',()=>{active=g.name;filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));apply();});
-    filters.appendChild(btn);
+  const iconMap={
+    c:'c',cplusplus:'cplusplus',java:'java',python:'python',javascript:'javascript',mysql:'mysql',r:'r',html5:'html5',css3:'css3',react:'react',bootstrap:'bootstrap',tailwindcss:'tailwindcss',jquery:'jquery',vite:'vitejs',npm:'npm',nodedotjs:'nodejs',express:'express',socketdotio:'socketio',git:'git',github:'github',visualstudiocode:'vscode',postman:'postman',mongodb:'mongodb',oracle:'oracle',sqlite:'sqlite',firebase:'firebase',dotnet:'dotnet',opencv:'opencv',mediapipe:'google',pytorch:'pytorch',langchain:'langchain',groq:'groq',yolo:'python',plantuml:'plantuml',junit5:'java',apachemaven:'maven',mocha:'mocha',jest:'jest',vitest:'vitest',selenium:'selenium',amazonwebservices:'amazonwebservices',docker:'docker',prometheus:'prometheus',grafana:'grafana',linux:'linux',ubuntu:'ubuntu',kalilinux:'kalilinux',wireshark:'wireshark',cisco:'cisco',powerbi:'powerbi',microsoft:'microsoft',numpy:'numpy',matlab:'mathworks',arduino:'arduino',proteus:'arduino',anaconda:'anaconda',pygame:'python',jira:'jira',trello:'trello'
+  };
+  const simpleIcons=new Set(['groq','langchain','powerbi','prometheus','grafana','kalilinux','wireshark','jira','trello','tailwindcss','vite','socketdotio','nodedotjs','express']);
+  const simpleSlug={nodedotjs:'nodedotjs',socketdotio:'socketdotio',tailwindcss:'tailwindcss'};
+  function iconUrl(key){
+    if(!iconMap[key])return '';
+    if(simpleIcons.has(key))return 'https://cdn.simpleicons.org/'+(simpleSlug[key]||key);
+    const slug=iconMap[key];
+    return 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/'+slug+'/'+slug+'-original.svg';
+  }
+  document.querySelectorAll('.tool-chip[data-logo]').forEach(chip=>{
+    const key=chip.dataset.logo;const url=iconUrl(key);
+    if(!url)return;
+    const img=document.createElement('img');img.src=url;img.alt='';img.loading='lazy';img.decoding='async';
+    img.onerror=()=>{img.remove();const fallback=document.createElement('span');fallback.className='tool-fallback';fallback.textContent=chip.textContent.trim().slice(0,2);chip.prepend(fallback);};
+    chip.prepend(img);
   });
   function apply(){
-    const q=search.value.trim().toLowerCase();let shown=0;
-    panels.forEach(p=>{
-      const group=groups.find(g=>g.name===active);
-      const groupOk=active==='All areas'||(group&&group.match(p.dataset.skillTitle.toLowerCase()));
-      const queryOk=!q||p.dataset.skillSearch.includes(q);
-      const visible=groupOk&&queryOk;p.hidden=!visible;if(visible)shown++;
+    const query=search.value.trim().toLowerCase();let visible=0;
+    cards.forEach(card=>{
+      const categoryMatch=active==='All tools'||card.dataset.category===active;
+      const queryMatch=!query||(card.dataset.search+' '+card.innerText).toLowerCase().includes(query);
+      const show=categoryMatch&&queryMatch;card.hidden=!show;if(show)visible++;
     });
-    count.textContent=shown+' of '+panels.length+' sections · '+(active==='All areas'?'All skill areas':active);
-    empty.classList.toggle('is-visible',shown===0);
+    count.textContent=visible+' of '+cards.length+' technology collections · '+active;
+    if(empty)empty.hidden=visible!==0;
   }
   search.addEventListener('input',apply);
-  document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();search.focus();}});
+  document.addEventListener('keydown',event=>{
+    if(event.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)){
+      event.preventDefault();search.focus();
+    }
+  });
   apply();
 })();
