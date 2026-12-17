@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111d"><title>Snake Game — University Demo</title>
+<style>
+:root{color-scheme:dark;--bg:#07111d;--panel:#101f30;--line:#263c50;--mint:#65f0b2;--muted:#9db0c2;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#142a3b,var(--bg) 65%);color:#eef7ff;font:15px/1.5 system-ui,Segoe UI,sans-serif;min-height:100vh}
+main{max-width:980px;margin:auto;padding:24px 16px 40px}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.kicker{color:var(--mint);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1;margin:.35rem 0}p{color:var(--muted);margin:.5rem 0}
+.pill{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:var(--muted);font-size:.8rem}
+.layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,.8fr);gap:16px;margin-top:22px}
+.panel{background:linear-gradient(145deg,#122337,#0c1927);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 18px 50px #0004}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.stat{background:#091522;border:1px solid #20364a;border-radius:12px;padding:10px}.stat small{display:block;color:var(--muted);font-size:.72rem}.stat strong{font-size:1.25rem;color:var(--mint);font-variant-numeric:tabular-nums}
+.canvas-wrap{background:#050d15;border:1px solid #29465a;border-radius:12px;padding:8px;position:relative}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:7px}
+.overlay{position:absolute;inset:8px;display:flex;align-items:center;justify-content:center;background:#06111bdc;border-radius:7px;text-align:center;padding:20px}
+.overlay[hidden]{display:none}.overlay h2{font-size:1.8rem;margin:0 0 5px}.overlay p{max-width:330px;margin:0 auto 14px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}button{border:1px solid #35516a;background:#172c40;color:#f3f8ff;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}button.primary{background:var(--mint);color:#062016;border-color:var(--mint)}button:disabled{opacity:.4;cursor:not-allowed}
+h2{font-size:1.1rem;margin:0 0 10px}.side section+section{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+ul{margin:8px 0;padding-left:20px;color:var(--muted)}li{margin:5px 0}.key{display:inline-block;border:1px solid #3a5369;border-bottom-width:3px;border-radius:5px;padding:1px 6px;color:#fff;font-size:.8rem}
+.pad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,46px);gap:6px;justify-content:center;margin:12px auto 4px}.pad button{padding:4px;font-size:1.1rem;touch-action:manipulation}.pad .up{grid-column:2}.pad .left{grid-column:1;grid-row:2}.pad .down{grid-column:2;grid-row:2}.pad .right{grid-column:3;grid-row:2}
+.note{font-size:.78rem;color:var(--muted)}footer{margin-top:18px;color:#71879b;font-size:.78rem}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr;gap:14px}.side section+section{border:0;margin:0;padding:0}.panel{padding:12px}}
+@media(max-width:430px){main{padding:18px 10px 30px}.side{grid-template-columns:1fr}.stat{padding:8px}.stat strong{font-size:1.1rem}}
+</style></head>
+<body><main>
+<header class="top"><div><div class="kicker">Low Level Programming · x86 Assembly</div><h1>Snake Game</h1><p>A browser-playable interpretation of the original DOS game.</p></div><span class="pill">320 × 200 · Retro mode</span></header>
+<div class="layout"><section class="panel">
+<div class="stats"><div class="stat"><small>SCORE</small><strong id="score">00000</strong></div><div class="stat"><small>LIVES</small><strong id="lives">♥ ♥ ♥</strong></div><div class="stat"><small>LENGTH</small><strong id="length">4 / 120</strong></div></div>
+<div class="canvas-wrap"><canvas id="game" width="640" height="400" aria-label="Snake game board"></canvas><div class="overlay" id="overlay"><div><h2 id="overlayTitle">SNAKE</h2><p id="overlayText">Collect food, grow your snake and avoid the walls and your own body. Press Start when ready.</p><button class="primary" id="start">Start game</button></div></div></div>
+<div class="actions"><button class="primary" id="pause">Pause</button><button id="restart">Restart</button><button id="about">About</button></div>
+<div class="pad" aria-label="Touch controls"><span></span><button class="up" data-dir="up" aria-label="Up">▲</button><span></span><button class="left" data-dir="left" aria-label="Left">◀</button><button class="down" data-dir="down" aria-label="Down">▼</button><button class="right" data-dir="right" aria-label="Right">▶</button></div>
+<p class="note" style="text-align:center">Keyboard: Arrow keys · P pause · A about · Esc quit/reset</p>
+</section>
+<aside class="panel side"><section><h2>How to play</h2><ul><li>Move with the arrow keys or touch pad.</li><li>Each food item adds <b>10 points</b> and one segment.</li><li>Wall or self collision costs one life.</li><li>You start with <b>3 lives</b>.</li><li>Reach 120 segments to win.</li></ul></section><section><h2>Original project</h2><p>This coursework archive contains an x86 Assembly (NASM) implementation designed for a DOS-compatible environment.</p><p class="note">The browser version recreates its gameplay rules and retro presentation; it does not execute the original COM binary.</p><p><a href="https://github.com/AliShah1029384756/university-course-projects/tree/main/Snake%20Game" target="_blank" rel="noreferrer" style="color:var(--mint)">View original source ↗</a></p></section></aside></div>
+<footer>University project demo · Original source attribution: Lukasz (Cepa) Cepowski, 2004. Browser adaptation for demonstration.</footer>
+</main>
+<script>
+(()=>{'use strict';
+const c=document.getElementById('game'),ctx=c.getContext('2d'),W=64,H=40,CELL=10;
+const $=id=>document.getElementById(id);let snake,food,dir,nextDir,score,lives,running=false,paused=false,over=false,timer=null,about=false;
+function reset(){snake=[{x:8,y:12},{x:12,y:12},{x:12,y:11},{x:12,y:10}];dir=null;nextDir=null;score=0;lives=3;running=false;paused=false;over=false;placeFood();draw();update();show('SNAKE','Collect food, grow your snake and avoid the walls and your own body. Press Start when ready.','Start game');}
+function placeFood(){let p;do{p={x:1+Math.floor(Math.random()*(W-2)),y:3+Math.floor(Math.random()*(H-4))}}while(snake.some(s=>s.x===p.x&&s.y===p.y));food=p}
+function show(title,msg,button){$('overlayTitle').textContent=title;$('overlayText').textContent=msg;$('start').textContent=button;$('overlay').hidden=false}
+function hide(){ $('overlay').hidden=true }
+function update(){$('score').textContent=String(score).padStart(5,'0');$('lives').textContent='♥ '.repeat(lives).trim()||'—';$('length').textContent=snake.length+' / 120';$('pause').textContent=paused?'Resume':'Pause';$('pause').disabled=over||!running}
+function draw(){ctx.fillStyle='#071522';ctx.fillRect(0,0,c.width,c.height);
+ctx.strokeStyle='#12283a';ctx.lineWidth=1;for(let x=0;x<=W;x+=2){ctx.beginPath();ctx.moveTo(x*CELL,0);ctx.lineTo(x*CELL,c.height);ctx.stroke()}for(let y=0;y<=H;y+=2){ctx.beginPath();ctx.moveTo(0,y*CELL);ctx.lineTo(c.width,y*CELL);ctx.stroke()}
+ctx.strokeStyle='#55758a';ctx.lineWidth=5;ctx.strokeRect(2,2,c.width-4,c.height-4);
+ctx.fillStyle='#ffcf66';ctx.shadowColor='#ffb84d';ctx.shadowBlur=12;ctx.fillRect(food.x*CELL+1,food.y*CELL+1,CELL-2,CELL-2);ctx.shadowBlur=0;
+snake.forEach((s,i)=>{ctx.fillStyle=i===0?'#b4ffda':'#54d99e';ctx.fillRect(s.x*CELL+1,s.y*CELL+1,CELL-2,CELL-2);ctx.fillStyle='#173e34';ctx.fillRect(s.x*CELL+3,s.y*CELL+3,4,4)});
+ctx.fillStyle='#9ab3c5';ctx.font='12px monospace';ctx.fillText('SNAKE  ·  '+String(score).padStart(5,'0'),12,22)}
+function tick(){if(!running||paused||over)return;if(nextDir)dir=nextDir;if(dir){const h={x:snake[0].x,y:snake[0].y};if(dir==='up')h.y--;if(dir==='down')h.y++;if(dir==='left')h.x--;if(dir==='right')h.x++;
+const ate=h.x===food.x&&h.y===food.y;const body=ate?snake:snake.slice(0,-1);if(h.x<=0||h.x>=W-1||h.y<=2||h.y>=H-1||body.some(s=>s.x===h.x&&s.y===h.y)){lives--;if(lives<=0){over=true;running=false;show('GAME OVER','Final score: '+score+'. Press Restart to play again.','Play again')}else{resetSnakeAfterHit();show('LIFE LOST','Careful! '+lives+' '+(lives===1?'life':'lives')+' remaining. Press Continue to resume.','Continue')}update();draw();return}
+snake.unshift(h);if(ate){score+=10;if(snake.length>=120){over=true;running=false;show('YOU WIN!','Your snake reached the maximum length. Final score: '+score,'Play again')}else placeFood()}else snake.pop()}
+draw();update()}
+function resetSnakeAfterHit(){snake=[{x:8,y:12},{x:12,y:12},{x:12,y:11},{x:12,y:10}];dir=null;nextDir=null;placeFood();running=false;paused=false}
+function start(){if(over){reset()}running=true;paused=false;hide();if(!timer)timer=setInterval(tick,105);update()}
+function setDirection(d){if(!running){start()}const opposite={up:'down',down:'up',left:'right',right:'left'};if(dir&&opposite[d]===dir)return;nextDir=d}
+function pause(){if(!running||over)return;paused=!paused;if(paused)show('PAUSED','Press Resume or P to continue.','Resume');else hide();update()}
+document.addEventListener('keydown',e=>{const map={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'};if(map[e.key]){e.preventDefault();setDirection(map[e.key])}else if(e.key.toLowerCase()==='p'){pause()}else if(e.key.toLowerCase()==='a'){about=!about;show('SNAKE · VERSION 1.0','Original low-level game by CEPA (2004). Browser adaptation for this project demo.','Back to game')}else if(e.key==='Escape'){reset()}});
+document.querySelectorAll('[data-dir]').forEach(b=>{b.addEventListener('click',()=>setDirection(b.dataset.dir));b.addEventListener('pointerdown',e=>e.preventDefault())});
+$('start').onclick=()=>start();$('pause').onclick=()=>paused?start():pause();$('restart').onclick=()=>{reset();start()};$('about').onclick=()=>show('ABOUT SNAKE','Original x86 Assembly project by Lukasz (Cepa) Cepowski, 2004. This is a browser recreation, not an emulator.','Back to game');
+$('overlay').addEventListener('click',e=>{if(e.target.id==='overlay')return});reset();
+})();
+</script></body></html>
