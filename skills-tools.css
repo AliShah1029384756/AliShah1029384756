@@ -46,7 +46,7 @@
 .st-skill-search input{width:100%;min-width:0;padding:13px 0;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:14px}
 .st-skill-search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(99,230,215,.09)}
 .st-skill-filters{display:flex;flex-wrap:wrap;gap:7px}
-.st-skill-filters button{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--glass);color:var(--text-dim);font:600 12px inherit;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
+.st-skill-filters button{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--glass);color:var(--text-dim);font:inherit;font-size:12px;font-weight:600;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
 .st-skill-filters button:hover,.st-skill-filters button.active{border-color:var(--brand);background:rgba(99,230,215,.11);color:var(--text)}
 .st-skill-count{margin:0;color:var(--text-dim);font-size:11px}
 .st-skill-card[hidden]{display:none}
