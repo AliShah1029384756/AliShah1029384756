@@ -18,7 +18,7 @@ const groups=[
 ];
 let query="",category="All",kind="All",sort="relevant";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const link=(url,label,primary=false)=>url?'<a '+(primary?'class="archive-link-primary" ':'')+'href="'+esc(url)+'"'+(/^https?:/i.test(url)?' target="_blank" rel="noopener noreferrer"':'')+'>'+ico(primary?'external':'external')+'<span>'+label+'</span></a>':"";
+const link=(url,label,primary=false)=>url?'<a '+(primary?'class="archive-link-primary" ':'')+'href="'+esc(url)+'"'+(/^https?:/i.test(url)?' target="_blank" rel="noopener noreferrer"':'')+'>'+ico(label==="Source code"?"github":label==="Try demo"?"play":label==="Details"?"file":"external")+'<span>'+label+'</span></a>':"";
 function bucket(p){
 if(/university|coursework|academic|student project/i.test(p.kind||"")||p.category==="Engineering & University Lab")return "university";
 if(/learning hub|learning initiative|resource project|teaching|student learning/i.test((p.kind||"")+" "+(p.domain||""))||p.category==="Education & Learning")return "learning";
