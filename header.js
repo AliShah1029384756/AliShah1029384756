@@ -4,11 +4,10 @@
   const inDemos = path.includes("/demos/");
   const base = inProjects || inDemos ? "../" : "";
   const links = [
-    ["index.html","Home"],["projects.html","Projects"],["demos/index.html","Interactive Demos"],
-    ["skills.html","Skills"],["tools.html","Tools"],["cv.html","CV"],["about.html","About"],
-    ["sites.html","Sites"],["about.html#contact","Contact"]
+    ["index.html","Home"],["projects.html","Projects"],["sites.html","Sites"],["skills.html","Skills"],["cv.html","CV"]
   ];
   const explore = [
+    ["demos/index.html","Interactive Demos"],["tools.html","Tools"],["about.html","About"],["about.html#contact","Contact"],
     ["workflows.html","How I Build"],["case-studies.html","Case Studies"],["project-archive.html","Project Archive"],
     ["https://github.com/AliShah1029384756","GitHub ↗"],
     ["https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/","LinkedIn ↗"]
@@ -32,7 +31,7 @@ html[data-theme="light"] .global-nav{background:rgba(247,250,255,.92);border-col
 .global-nav .nav-container{width:min(1180px,94vw);min-height:70px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative}
 .global-nav .nav-logo{font-weight:800;letter-spacing:-.03em;color:var(--text,#eaf2ff);text-decoration:none;white-space:nowrap}
 .global-nav .nav-links{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin-left:auto}
-.global-nav .nav-link,.global-nav .theme-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 10px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--text-dim,#aab8cc);text-decoration:none;font:600 .78rem/1.2 inherit;cursor:pointer}
+.global-nav .nav-link,.global-nav .theme-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 10px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--text-dim,#aab8cc);text-decoration:none;font-family:inherit;font-size:.78rem;line-height:1.2;font-weight:600;cursor:pointer}
 .global-nav .nav-link:hover,.global-nav .nav-link.active,.global-nav .nav-link[aria-current="page"],.global-nav .theme-toggle:hover{color:var(--brand,#63e6d7);background:rgba(99,230,215,.08);border-color:rgba(99,230,215,.18)}
 .global-nav .nav-explore{position:relative}.global-nav .nav-explore>summary{list-style:none;cursor:pointer}.global-nav .nav-explore>summary::-webkit-details-marker{display:none}
 .global-nav .nav-explore-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:210px;padding:8px;border:1px solid var(--line-soft,rgba(124,183,255,.2));border-radius:13px;background:var(--glass,rgba(10,18,32,.97));box-shadow:0 16px 40px rgba(0,0,0,.25)}
