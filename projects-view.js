@@ -1,1 +1,37 @@
-(function(){const items=window.PROJECT_REGISTRY||[];const root=document.querySelector("[data-project-view]");if(!root)return;const view=root.dataset.projectView;const cats=["All","AI & Intelligent Systems","Healthcare & Human Impact","Education & Learning","Web & Full-Stack Experiences","Engineering & University Lab","Experiments & Creative Builds"];let active="All",query="";const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));const action=(url,label,primary)=>url?'<a '+(primary?'class="primary" ':'')+'href="'+esc(url)+'">'+label+'</a>':"";function card(p){const main=p.live||p.demo||p.source;const mainLabel=p.live?"Open Original Project":p.demo?"Try Interactive Demo":"View Source";return '<article class="project-card '+(p.featured&&view==="projects"?'featured':'')+'"><div class="project-meta">'+esc(p.kind)+' · '+esc(p.category)+'</div><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><p class="project-meta">Your role: '+esc(p.role)+'</p><div class="project-tags">'+(p.tags||[]).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div><div class="project-actions">'+action(main,mainLabel,true)+action(p.demo&&p.live?p.demo:null,"Try Demo")+action(p.case,"Case Study")+action(p.source,"Source Code")+'</div></article>'}function filtered(){return items.filter(p=>{const q=(p.name+" "+p.description+" "+p.category+" "+p.kind+" "+p.role+" "+(p.tags||[]).join(" ")).toLowerCase();return (active==="All"||p.category===active)&&(!query||q.includes(query))&&(view!=="projects"||p.featured)&&(view!=="gallery"||(p.demo||p.live))&&(view!=="archive"||!p.featured)&&(view!=="case-studies"||!!p.case)})}function render(){const found=filtered().sort((a,b)=>(a.rank||99)-(b.rank||99)||a.name.localeCompare(b.name));const groups=view==="projects"?["Featured Projects"]:view==="gallery"?["Interactive Digital Gallery"]:["More Projects & Coursework"];let html='<div class="project-toolbar"><input id="project-search" type="search" placeholder="Search projects, topics, technologies…" value="'+esc(query)+'" aria-label="Search projects"><div class="project-filters">'+cats.map(c=>'<button type="button" data-category="'+esc(c)+'" aria-pressed="'+(active===c)+'">'+(c==="All"?"All categories":esc(c))+'</button>').join("")+'</div><div class="project-count">'+found.length+' projects shown</div></div>';for(const g of groups){html+='<section class="project-section"><div class="project-section-head"><div><div class="project-meta">'+(view==="projects"?"Selected work · ranked by relevance":view==="gallery"?"Hands-on experiences · demos and previews":"The wider body of work")+'</div><h2>'+g+'</h2></div></div><div class="project-grid">'+(found.length?found.map(card).join(""):'<div class="project-empty">No projects match this filter. Try another category or search term.</div>')+'</div></section>'}root.innerHTML=html;root.querySelector("#project-search").addEventListener("input",e=>{query=e.target.value;render();const el=root.querySelector("#project-search");el.focus();el.setSelectionRange(query.length,query.length)});root.querySelectorAll("[data-category]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.category;render()}))}render()})();
+(function(){
+const items=window.PROJECT_REGISTRY||[];
+const root=document.querySelector("[data-project-view]");
+if(!root)return;
+const view=root.dataset.projectView;
+const cats=["All","AI & Intelligent Systems","Healthcare & Human Impact","Education & Learning","Web & Full-Stack Experiences","Engineering & University Lab","Experiments & Creative Builds"];
+let active="All",query="";
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const action=(url,label,primary)=>url?'<a '+(primary?'class="primary" ':'')+'href="'+esc(url)+'">'+label+' <span aria-hidden="true">↗</span></a>':"";
+function card(p,i){
+const main=p.live||p.demo||p.source;
+const mainLabel=p.live?"Open Live Project":p.demo?"Explore Project Demo":"Explore Project";
+const featured=view==="projects";
+const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
+const role=esc(p.role);
+return '<article class="project-card '+(featured?'project-showcase ':'')+(p.featured&&featured?'project-showcase--lead ':'')+'project-'+esc(p.id)+'" data-project-id="'+esc(p.id)+'">'+
+'<div class="project-art" aria-hidden="true"><span class="project-art-index">'+String(i+1).padStart(2,"0")+'</span><span class="project-art-mark">'+initials+'</span><span class="project-art-orbit"></span><span class="project-art-caption">'+esc(p.domain||p.category)+'</span></div>'+
+'<div class="project-card-content"><div class="project-meta"><span>'+esc(p.kind)+'</span><span class="project-meta-dot">•</span><span>'+esc(p.category)+'</span></div>'+
+'<h3>'+esc(p.name)+'</h3><p class="project-description">'+esc(p.description)+'</p>'+
+'<div class="project-role"><span>CONTRIBUTION</span><b>'+role+'</b></div>'+
+'<div class="project-tags">'+(p.tags||[]).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>'+
+'<div class="project-actions">'+action(main,mainLabel,true)+action(p.demo&&p.live?p.demo:"", "Try Demo")+action(p.case,"Case Study")+action(p.source,"Source Code")+'</div></div></article>';
+}
+function filtered(){return items.filter(p=>{const q=(p.name+" "+p.description+" "+p.category+" "+p.kind+" "+p.role+" "+(p.tags||[]).join(" ")).toLowerCase();return(active==="All"||p.category===active)&&(!query||q.includes(query))&&(view!=="projects"||p.featured)&&(view!=="gallery"||(p.demo||p.live))&&(view!=="archive"||!p.featured)&&(view!=="case-studies"||!!p.case)})}
+function render(){
+const found=filtered().sort((a,b)=>(a.rank||99)-(b.rank||99)||a.name.localeCompare(b.name));
+const isProjects=view==="projects";
+const heading=isProjects?"Selected work":view==="gallery"?"Interactive Digital Gallery":view==="case-studies"?"Project stories":"More projects & coursework";
+const intro=isProjects?"A closer look at the ideas, systems and experiences I’ve helped bring to life.":"Explore the work by category, topic or technology.";
+let html='<div class="project-toolbar"><input id="project-search" type="search" placeholder="Search projects, topics, technologies…" value="'+esc(query)+'" aria-label="Search projects"><div class="project-filters">'+cats.map(c=>'<button type="button" data-category="'+esc(c)+'" aria-pressed="'+(active===c)+'">'+(c==="All"?"All categories":esc(c))+'</button>').join("")+'</div><div class="project-count">'+found.length+' projects shown</div></div>'+
+'<section class="project-section '+(isProjects?'project-section--showcase':'')+'"><div class="project-section-head"><div><div class="project-meta">'+(isProjects?"A FEW THINGS I’VE BUILT":"BROWSE THE COLLECTION")+'</div><h2>'+heading+'</h2><p class="project-section-intro">'+intro+'</p></div></div><div class="project-grid '+(isProjects?'project-grid--showcase':'')+'">'+(found.length?found.map(card).join(""):'<div class="project-empty">No projects match this filter. Try another category or search term.</div>')+'</div></section>';
+root.innerHTML=html;
+root.querySelector("#project-search").addEventListener("input",e=>{query=e.target.value;render();const el=root.querySelector("#project-search");el.focus();el.setSelectionRange(query.length,query.length)});
+root.querySelectorAll("[data-category]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.category;render()}));
+}
+render();
+})();
