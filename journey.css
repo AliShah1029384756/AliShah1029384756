@@ -1,0 +1,28 @@
+/* Journey experience — editorial timeline, accessible native disclosure, mobile-first */
+.journey-section{position:relative}
+.journey-heading{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(240px,.8fr);gap:28px;align-items:end;margin-bottom:26px}
+.journey-heading h2{margin:5px 0 0}
+.journey-heading>p{margin:0;color:var(--text-dim);line-height:1.75}
+.journey-eyebrow{margin:0;color:#72d9cb;font:700 10px/1.5 "JetBrains Mono",monospace;letter-spacing:.13em}
+.journey-timeline{position:relative;display:grid;gap:12px;padding-left:26px}
+.journey-timeline:before{content:"";position:absolute;top:19px;bottom:20px;left:9px;width:1px;background:linear-gradient(to bottom,rgba(105,217,200,.7),rgba(121,170,255,.15))}
+.journey-milestone{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:17px;background:linear-gradient(125deg,var(--glass),rgba(16,26,42,.34));transition:border-color .2s,background .2s}
+.journey-milestone:before{content:"";position:absolute;left:-23px;top:25px;width:9px;height:9px;border:2px solid #72d9cb;border-radius:50%;background:var(--bg-0);box-shadow:0 0 0 4px rgba(114,217,203,.09)}
+.journey-milestone[open]{border-color:rgba(114,217,203,.38);background:linear-gradient(125deg,rgba(35,77,78,.22),var(--glass) 68%)}
+.journey-milestone summary{display:grid;grid-template-columns:38px minmax(140px,.75fr) minmax(0,1.5fr) 24px;gap:14px;align-items:center;min-height:78px;padding:15px 18px;cursor:pointer;list-style:none}
+.journey-milestone summary::-webkit-details-marker{display:none}
+.journey-number{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(114,217,203,.28);border-radius:10px;color:#72d9cb;font:700 11px "JetBrains Mono",monospace}
+.journey-date{color:var(--text-dim);font:600 9px/1.5 "JetBrains Mono",monospace;letter-spacing:.08em}
+.journey-title{font-size:clamp(15px,2vw,18px);font-weight:700;letter-spacing:-.025em}
+.journey-toggle{display:grid;place-items:center;width:24px;height:24px;border:1px solid var(--line);border-radius:50%;color:var(--text-dim);font-size:17px;transition:transform .2s}
+.journey-milestone[open] .journey-toggle{transform:rotate(45deg);color:#72d9cb;border-color:rgba(114,217,203,.45)}
+.journey-detail{padding:0 58px 20px 70px;color:var(--text-dim);line-height:1.75;animation:journey-reveal .22s ease both}
+.journey-detail p{margin:0 0 10px}
+.journey-takeaway{padding:11px 13px;border-left:2px solid #72d9cb;background:rgba(114,217,203,.055);border-radius:0 9px 9px 0;font-size:13px}
+.journey-takeaway b,.learning-note b{color:#72d9cb;font:700 9px "JetBrains Mono",monospace;letter-spacing:.1em}
+.journey-footnote{margin:17px 0 0 26px;color:var(--text-dim);font-size:12px;font-style:italic}
+.learning-note{margin:13px 0 0;padding:11px 13px;border-left:2px solid rgba(114,217,203,.65);border-radius:0 9px 9px 0;background:rgba(114,217,203,.05);font-size:13px;line-height:1.65;color:var(--text-dim)}
+@keyframes journey-reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+.journey-milestone summary:focus-visible{outline:2px solid #72d9cb;outline-offset:-3px;border-radius:15px}
+@media(max-width:700px){.journey-heading{grid-template-columns:1fr;gap:8px}.journey-timeline{padding-left:20px;gap:9px}.journey-timeline:before{left:6px}.journey-milestone:before{left:-18px;width:8px;height:8px}.journey-milestone summary{grid-template-columns:32px minmax(0,1fr) 22px;gap:10px;padding:14px 12px;min-height:74px}.journey-number{width:30px;height:30px}.journey-date{grid-column:2;grid-row:1;font-size:8px}.journey-title{grid-column:2;grid-row:2;font-size:15px}.journey-toggle{grid-column:3;grid-row:1/3}.journey-detail{padding:0 14px 16px 54px;font-size:13px}.journey-footnote{margin-left:20px}}
+@media(prefers-reduced-motion:reduce){.journey-milestone,.journey-toggle{transition:none}.journey-detail{animation:none}}
