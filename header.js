@@ -7,7 +7,7 @@
     ["index.html","Home"],["projects.html","Projects"],["sites.html","Sites"],["skills.html","Skills"],["cv.html","CV"]
   ];
   const explore = [
-    [inDemos ? "index.html" : "demos/index.html","Digital Gallery"],["tools.html","Tools"],["about.html","About"],["about.html#contact","Contact"],
+    ["demos/index.html","Digital Gallery"],["tools.html","Tools"],["about.html","About"],["about.html#contact","Contact"],
     ["workflows.html","How I Build"],["case-studies.html","Case Studies"],["project-archive.html","Project Archive"],
     ["https://github.com/AliShah1029384756","GitHub ↗"],
     ["https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/","LinkedIn ↗"]
