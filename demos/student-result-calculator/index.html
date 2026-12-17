@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c36"><title>Student Result Calculator</title>
+<style>
+:root{--bg:#f3f6fb;--ink:#172033;--muted:#64718a;--line:#dfe6ef;--blue:#315de8;--blue2:#eaf0ff;--green:#14804a;--red:#b42332;--card:#fff;--navy:#101c36}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 Inter,"Segoe UI",system-ui,sans-serif}.wrap{width:min(1080px,94%);margin:auto}.top{background:var(--navy);color:#fff;padding:17px 0}.top-inner{display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.5px}.mark{width:40px;height:40px;border-radius:12px;background:#304b83;display:grid;place-items:center;font-size:20px}.brand small{display:block;font-size:9px;letter-spacing:1.7px;color:#a9b8d6;font-weight:600}.top a{color:#d4e1ff;text-decoration:none;font-size:12px}.top a:hover{color:white}.hero{padding:30px 0 19px;display:flex;justify-content:space-between;align-items:end;gap:15px}.eyebrow{font-size:10px;letter-spacing:1.7px;color:#4b63a2;font-weight:850}.hero h1{font-size:clamp(27px,4vw,39px);letter-spacing:-1.3px;margin:5px 0}.hero p{margin:0;color:var(--muted)}.hero-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:8px;padding:10px 13px;font:inherit;font-size:12px;font-weight:750;cursor:pointer}.primary{background:var(--blue);color:white}.secondary{background:var(--blue2);color:#2447b5}.ghost{background:white;border:1px solid var(--line);color:var(--ink)}.danger{background:#fff0f0;color:var(--red)}button:disabled{opacity:.5;cursor:not-allowed}.notice{border:1px solid #c9d8ff;background:#eef3ff;color:#3b4c77;padding:11px 14px;border-radius:10px;font-size:11px;margin-bottom:16px}.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:15px;align-items:start}.panel{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:19px;margin-bottom:14px;box-shadow:0 5px 20px #17294b08}.panel h2{font-size:17px;margin:0 0 15px}.student-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;font-size:11px;font-weight:750;color:#4b5870;margin-bottom:5px}.field input,.subject-row input,.toolbar select{width:100%;border:1px solid #cbd5e1;border-radius:8px;padding:10px;background:#fff;color:var(--ink);font:inherit;min-width:0}.field input:focus,.subject-row input:focus{outline:3px solid #e0e9ff;border-color:#7293ff}.subject-head,.subject-row{display:grid;grid-template-columns:minmax(105px,1.5fr) minmax(80px,1fr) minmax(80px,1fr) 34px;gap:8px;align-items:center}.subject-head{font-size:10px;color:#6b7890;font-weight:800;padding:0 4px 7px}.subject-row{margin:8px 0}.subject-row input{padding:9px;font-size:12px}.remove{border:0;border-radius:7px;background:#fff0f0;color:var(--red);height:34px;font-size:18px;cursor:pointer}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.hint{font-size:10px;color:var(--muted);margin:12px 0 0}.summary{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stat{background:#f5f7fc;border:1px solid #edf0f6;border-radius:10px;padding:12px}.stat small{display:block;color:#69768d;font-size:10px;margin-bottom:5px}.stat strong{font-size:22px;letter-spacing:-.5px}.status{display:inline-block;margin-top:4px;padding:3px 8px;border-radius:30px;font-size:9px;font-weight:850}.pass{background:#e0f6e9;color:#12653a}.fail{background:#ffe7e8;color:#9e1e2b}.neutral{background:#edf0f5;color:#637086}.breakdown{margin-top:17px}.breakdown h3{font-size:13px;margin:0 0 8px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px}table{border-collapse:collapse;width:100%;font-size:11px;min-width:480px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #edf0f5}th{background:#f6f8fc;color:#68758b;font-size:10px}tbody tr:last-child td{border:0}.pill{padding:3px 7px;border-radius:20px;font-size:9px;font-weight:800}.records-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.records-head h2{margin:0}.toolbar{margin:12px 0}.toolbar label{font-size:10px;font-weight:750;color:#65718a;display:block;margin-bottom:5px}.toolbar select{max-width:250px}.records{overflow-x:auto}.empty{padding:20px;text-align:center;color:var(--muted);font-size:12px}.record-actions{display:flex;gap:5px}.record-actions button{padding:6px 8px;font-size:10px}.side-sticky{position:sticky;top:12px}.grade-scale{display:grid;gap:7px}.grade-row{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:8px;background:#f7f8fb;font-size:11px}.grade-row b{color:#304f9f}.foot{border-top:1px solid var(--line);padding:18px 0 30px;color:#778398;font-size:10px;display:flex;justify-content:space-between;gap:10px}.foot a{color:#3857b5;text-decoration:none}.print-root{display:none}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.side-sticky{position:static}.hero{align-items:start;flex-direction:column}.hero-actions{width:100%}}
+@media(max-width:540px){.wrap{width:calc(100% - 22px)}.top-inner{align-items:start}.top a{font-size:10px}.hero{padding-top:22px}.panel{padding:14px}.student-grid{grid-template-columns:1fr}.subject-head,.subject-row{grid-template-columns:minmax(78px,1.25fr) minmax(66px,1fr) minmax(66px,1fr) 30px;gap:5px}.subject-head{font-size:9px}.subject-row input{padding:8px 6px;font-size:11px}.remove{height:32px}.summary{gap:7px}.stat{padding:10px}.stat strong{font-size:20px}.foot{flex-direction:column}}
+@media print{body{background:white}.top,.hero,.notice,.layout,.foot{display:none!important}.print-root{display:block!important;padding:20px;color:#111}.print-root h1{font-size:22px}.print-root table{min-width:0}.print-root th,.print-root td{border:1px solid #bbb}.print-root .print-meta{margin:12px 0}.print-root .print-page{break-after:page}.print-root .print-page:last-child{break-after:auto}}
+</style></head>
+<body>
+<div class="top"><div class="wrap top-inner"><div class="brand"><span class="mark">∑</span><span>STUDENT RESULT CALCULATOR<small>OFFLINE ACADEMIC TOOL</small></span></div><a href="../../projects.html">← Portfolio projects</a></div></div>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">ACADEMIC RECORDS · SIMPLE & PRACTICAL</div><h1>Calculate student results.</h1><p>Enter marks, review grades, save records and prepare class reports.</p></div><div class="hero-actions"><button class="btn secondary" id="printCurrent">Print / Save Current PDF</button><button class="btn ghost" id="export">Export JSON</button></div></section>
+<div class="notice"><strong>Local-only preview:</strong> records stay in this browser on this device. The original project works offline too. PDF actions open your browser's print dialog; choose “Save as PDF”. No server or cloud storage is connected.</div>
+<div class="layout"><div>
+<section class="panel"><h2>01 · Student information</h2><div class="student-grid"><div class="field"><label for="studentName">Student name</label><input id="studentName" placeholder="Enter student name" autocomplete="off"></div><div class="field"><label for="rollNumber">Roll number</label><input id="rollNumber" placeholder="Enter roll number" autocomplete="off"></div><div class="field"><label for="className">Class / grade</label><input id="className" placeholder="e.g. Class 9, 10-A" autocomplete="off"></div></div></section>
+<section class="panel"><h2>02 · Subjects & marks</h2><div class="subject-head"><span>Subject</span><span>Obtained</span><span>Total marks</span><span></span></div><div id="subjects"></div><div class="actions"><button class="btn secondary" id="addSubject">＋ Add extra subject</button><button class="btn primary" id="calculate">Calculate result</button></div><p class="hint">Seven default subjects are included. Rename subjects, change each subject's maximum marks or add more. A student must score at least 40% in every subject to pass overall.</p></section>
+<section class="panel" id="resultPanel"><h2>03 · Result summary</h2><div class="summary"><div class="stat"><small>Total obtained</small><strong id="obtained">0</strong></div><div class="stat"><small>Total marks</small><strong id="total">0</strong></div><div class="stat"><small>Percentage</small><strong id="percentage">0%</strong></div><div class="stat"><small>Grade / status</small><strong id="grade">—</strong><div id="status" class="status neutral">Not calculated</div></div></div><div id="breakdown" class="breakdown"></div><div class="actions"><button class="btn primary" id="save">Save student record</button><button class="btn secondary" id="printSummary">Print current result</button></div></section>
+</div><aside class="side-sticky">
+<section class="panel"><h2>Grade scale</h2><div class="grade-scale"><div class="grade-row"><b>A+</b><span>90% and above</span></div><div class="grade-row"><b>A</b><span>80–89.99%</span></div><div class="grade-row"><b>B</b><span>70–79.99%</span></div><div class="grade-row"><b>C</b><span>60–69.99%</span></div><div class="grade-row"><b>D</b><span>50–59.99%</span></div><div class="grade-row"><b>E</b><span>40–49.99%</span></div><div class="grade-row"><b>F</b><span>Below 40%</span></div></div><p class="hint">Overall pass also requires 40% or more in each individual subject.</p></section>
+<section class="panel"><h2>Quick workflow</h2><p class="hint">1. Enter student details.<br><br>2. Add obtained marks and edit totals as needed.<br><br>3. Calculate and review each subject's status.<br><br>4. Save the record, then filter and print class reports.</p></section>
+</aside></div>
+<section class="panel"><div class="records-head"><h2>04 · Saved student records</h2><span class="status neutral" id="recordCount">0 RECORDS</span></div><div class="toolbar"><label for="classFilter">Filter by class</label><select id="classFilter"><option value="">All classes</option></select></div><div class="actions" style="margin:0 0 12px"><button class="btn primary" id="printClass">Print class / all results</button><button class="btn secondary" id="exportRecords">Export saved records (JSON)</button></div><div id="records" class="records"><div class="empty">No records saved yet. Calculate and save a student result to begin.</div></div></section>
+<footer class="foot"><span>STUDENT RESULT CALCULATOR · STUDENT PROJECT SHOWCASE</span><span><a href="../../projects.html">Portfolio</a> · <a href="https://github.com/aaa234-design/Student-Result-Calculator" target="_blank" rel="noopener">Original repository ↗</a></span></footer>
+</main><div id="printRoot" class="print-root"></div>
+<script>
+const defaults=["English","Urdu","Mathematics","Physics","Chemistry","Computer","Islamiyat"];
+const subjectsEl=document.getElementById("subjects");
+let currentResult=null;
+const $=id=>document.getElementById(id);
+const fmt=n=>Number(Number(n).toFixed(2)).toString();
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function addSubject(name="",max=100,obtained=""){
+ const row=document.createElement("div");row.className="subject-row";
+ const nameInput=document.createElement("input");nameInput.className="subject-name";nameInput.placeholder="Subject";nameInput.setAttribute("aria-label","Subject name");nameInput.value=name;
+ const got=document.createElement("input");got.className="subject-obtained";got.type="number";got.min="0";got.step="any";got.placeholder="0";got.setAttribute("aria-label","Obtained marks");got.value=obtained;
+ const total=document.createElement("input");total.className="subject-max";total.type="number";total.min="0.01";total.step="any";total.placeholder="100";total.setAttribute("aria-label","Total marks");total.value=max;
+ const remove=document.createElement("button");remove.className="remove";remove.type="button";remove.textContent="×";remove.title="Remove subject";remove.setAttribute("aria-label","Remove subject");
+ remove.addEventListener("click",()=>{row.remove();currentResult=null});
+ [nameInput,got,total].forEach(input=>input.addEventListener("input",()=>{currentResult=null}));
+ row.append(nameInput,got,total,remove);subjectsEl.append(row);
+}
+defaults.forEach(s=>addSubject(s,100,""));
+$("addSubject").addEventListener("click",()=>addSubject("Extra Subject",100,""));
+function collect(){
+ return [...subjectsEl.querySelectorAll(".subject-row")].map((row,i)=>({name:row.querySelector(".subject-name").value.trim()||"Subject "+(i+1),obtained:Number(row.querySelector(".subject-obtained").value||0),max:Number(row.querySelector(".subject-max").value)}));
+}
+function grade(p){return p>=90?"A+":p>=80?"A":p>=70?"B":p>=60?"C":p>=50?"D":p>=40?"E":"F"}
+function calculate(){
+ const rows=collect();if(!rows.length){alert("Add at least one subject.");return null}
+ for(const s of rows){if(!Number.isFinite(s.max)||s.max<=0||!Number.isFinite(s.obtained)||s.obtained<0||s.obtained>s.max){alert("Check the marks: each total must be above zero and obtained marks must be between zero and the subject total.");return null}}
+ const obtained=rows.reduce((a,s)=>a+s.obtained,0),total=rows.reduce((a,s)=>a+s.max,0),percentage=obtained/total*100;
+ rows.forEach(s=>{s.percentage=s.obtained/s.max*100;s.status=s.percentage>=40?"PASS":"FAIL"});
+ const passed=rows.every(s=>s.status==="PASS");
+ currentResult={name:$("studentName").value.trim(),roll:$("rollNumber").value.trim(),className:$("className").value.trim(),subjects:rows,obtained,total,percentage,grade:grade(percentage),status:passed?"PASS":"FAIL",date:new Date().toLocaleString()};
+ $("obtained").textContent=fmt(obtained);$("total").textContent=fmt(total);$("percentage").textContent=percentage.toFixed(2)+"%";$("grade").textContent=currentResult.grade;
+ $("status").textContent=currentResult.status;$("status").className="status "+(passed?"pass":"fail");
+ $("breakdown").innerHTML='<h3>Subject-wise result</h3><div class="table-wrap"><table><thead><tr><th>Subject</th><th>Obtained</th><th>Total</th><th>Percent</th><th>Status</th></tr></thead><tbody>'+rows.map(s=>'<tr><td><b>'+esc(s.name)+'</b></td><td>'+fmt(s.obtained)+'</td><td>'+fmt(s.max)+'</td><td>'+s.percentage.toFixed(2)+'%</td><td><span class="pill '+(s.status==="PASS"?"pass":"fail")+'">'+s.status+'</span></td></tr>').join("")+'</tbody></table></div>';
+ return currentResult;
+}
+$("calculate").addEventListener("click",calculate);
+function loadRecords(){try{const parsed=JSON.parse(localStorage.getItem("studentResults")||"[]");return Array.isArray(parsed)?parsed:[]}catch{return []}}
+function saveRecords(records){localStorage.setItem("studentResults",JSON.stringify(records))}
+function saveCurrent(){
+ const r=calculate();if(!r)return;if(!r.name){alert("Enter the student name before saving.");$("studentName").focus();return}
+ const all=loadRecords();const saved={...r,id:(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random())};all.unshift(saved);saveRecords(all);renderRecords();alert("Student result saved in this browser.");
+}
+$("save").addEventListener("click",saveCurrent);
+function renderRecords(){
+ const all=loadRecords(),selected=$("classFilter").value;
+ const classes=[...new Set(all.map(r=>r.className||"Unassigned"))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+ $("classFilter").innerHTML='<option value="">All classes</option>'+classes.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("");
+ $("classFilter").value=classes.includes(selected)?selected:"";
+ const rows=$("classFilter").value?all.filter(r=>(r.className||"Unassigned")===$("classFilter").value):all;
+ $("recordCount").textContent=all.length+" RECORD"+(all.length===1?"":"S");
+ if(!all.length){$("records").innerHTML='<div class="empty">No records saved yet. Calculate and save a student result to begin.</div>';return}
+ if(!rows.length){$("records").innerHTML='<div class="empty">No students found for this class.</div>';return}
+ $("records").innerHTML='<div class="table-wrap"><table><thead><tr><th>Class</th><th>Name</th><th>Roll no.</th><th>Percent</th><th>Grade</th><th>Status</th><th>Actions</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+esc(r.className||"Unassigned")+'</td><td><b>'+esc(r.name)+'</b></td><td>'+esc(r.roll||"—")+'</td><td>'+Number(r.percentage).toFixed(2)+'%</td><td>'+esc(r.grade)+'</td><td><span class="pill '+(r.status==="PASS"?"pass":"fail")+'">'+esc(r.status)+'</span></td><td><div class="record-actions"><button class="btn secondary" data-print="'+esc(r.id)+'">PDF</button><button class="btn danger" data-delete="'+esc(r.id)+'">Delete</button></div></td></tr>').join("")+'</tbody></table></div>';
+ $("records").querySelectorAll("[data-print]").forEach(b=>b.addEventListener("click",()=>{const rec=loadRecords().find(x=>String(x.id)===b.dataset.print);if(rec)printResults([rec],"STUDENT RESULT")}));
+ $("records").querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",()=>{if(!confirm("Delete this saved result?"))return;saveRecords(loadRecords().filter(x=>String(x.id)!==b.dataset.delete));renderRecords()}));
+}
+$("classFilter").addEventListener("change",renderRecords);
+function resultHtml(r){return '<div class="print-page"><h1>Student Result</h1><div class="print-meta"><b>Name:</b> '+esc(r.name||"Not specified")+' &nbsp; <b>Roll:</b> '+esc(r.roll||"—")+' &nbsp; <b>Class:</b> '+esc(r.className||"Unassigned")+'<br><b>Date:</b> '+esc(r.date||"")+'</div><table><thead><tr><th>Subject</th><th>Obtained</th><th>Total</th><th>Percentage</th><th>Status</th></tr></thead><tbody>'+r.subjects.map(s=>'<tr><td>'+esc(s.name)+'</td><td>'+fmt(s.obtained)+'</td><td>'+fmt(s.max)+'</td><td>'+Number(s.percentage??(s.obtained/s.max*100)).toFixed(2)+'%</td><td>'+((s.obtained/s.max)>=.4?"PASS":"FAIL")+'</td></tr>').join("")+'</tbody></table><p><b>Total:</b> '+fmt(r.obtained)+' / '+fmt(r.total)+' &nbsp; <b>Percentage:</b> '+Number(r.percentage).toFixed(2)+'% &nbsp; <b>Grade:</b> '+esc(r.grade)+' &nbsp; <b>Overall:</b> '+esc(r.status)+'</p></div>'}
+function printResults(rows,title){
+ if(!rows.length){alert("No saved results are available for this report.");return}
+ $("printRoot").innerHTML='<h1>'+esc(title)+'</h1>'+rows.map(resultHtml).join("");
+ window.print();
+}
+function printCurrent(){const r=calculate();if(!r)return;if(!r.name){alert("Enter a student name before preparing the PDF.");return}printResults([r],"CURRENT STUDENT RESULT")}
+$("printCurrent").addEventListener("click",printCurrent);$("printSummary").addEventListener("click",printCurrent);
+$("printClass").addEventListener("click",()=>{const cls=$("classFilter").value,all=loadRecords(),rows=cls?all.filter(r=>(r.className||"Unassigned")===cls):all;printResults(rows,cls?"CLASS RESULT — "+cls:"ALL STUDENT RESULTS")});
+function exportData(){
+ const data=JSON.stringify(loadRecords(),null,2),blob=new Blob([data],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="student-results.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$("export").addEventListener("click",exportData);$("exportRecords").addEventListener("click",exportData);
+renderRecords();calculate();
+</script></body></html>
