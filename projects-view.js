@@ -14,7 +14,7 @@ const featured=view==="projects";
 const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
 const role=esc(p.role);
 return '<article class="project-card '+(featured?'project-showcase ':'')+(p.featured&&featured?'project-showcase--lead ':'')+'project-'+esc(p.id)+'" data-project-id="'+esc(p.id)+'">'+
-'<div class="project-art" aria-hidden="true"><span class="project-art-index">'+String(i+1).padStart(2,"0")+'</span><span class="project-art-mark">'+initials+'</span><span class="project-art-orbit"></span><span class="project-art-caption">'+esc(p.domain||p.category)+'</span></div>'+
+(featured?'<div class="project-art" aria-hidden="true"><span class="project-art-index">'+String(i+1).padStart(2,"0")+'</span><span class="project-art-mark">'+initials+'</span><span class="project-art-orbit"></span><span class="project-art-caption">'+esc(p.domain||p.category)+'</span></div>':'')+
 '<div class="project-card-content"><div class="project-meta"><span>'+esc(p.kind)+'</span><span class="project-meta-dot">•</span><span>'+esc(p.category)+'</span></div>'+
 '<h3>'+esc(p.name)+'</h3><p class="project-description">'+esc(p.description)+'</p>'+
 '<div class="project-role"><span>CONTRIBUTION</span><b>'+role+'</b></div>'+
