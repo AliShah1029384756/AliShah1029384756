@@ -118,6 +118,26 @@ footer{border-top:1px solid var(--show-line);padding:25px 20px;text-align:center
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding-top:65px}.hero-visual{min-height:220px}.visual-count{font-size:4.5rem}.product-card.featured{display:flex}.product-card.featured .preview-viewport{height:auto;min-height:0;aspect-ratio:16/10;border-right:0}.section-heading{align-items:start;flex-direction:column;gap:9px}.closing{align-items:flex-start;flex-direction:column}}
 @media(max-width:620px){.showcase{padding:0 16px}.hero{padding:49px 0 42px;gap:24px}.hero h1{font-size:clamp(2.75rem,13vw,4.2rem)}.hero-copy>p{font-size:.91rem}.hero-visual{min-height:190px;padding:18px}.visual-count{font-size:4rem;margin-top:20px}.hero-foot{gap:19px;margin-top:22px}.products{padding:46px 0 55px}.product-grid{grid-template-columns:1fr;gap:14px}.product-card.featured{grid-column:auto}.product-card.featured .preview-viewport{aspect-ratio:16/10}.product-content{padding:18px}.product-content h3{font-size:1.18rem}.toolbar{align-items:stretch}.filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.filter{white-space:nowrap}.search{width:100%}.closing{padding:25px 21px;margin-bottom:52px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Digital Gallery feature — a visible second doorway, not a footer afterthought. */
+.gallery-feature{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:28px;align-items:center;margin:34px 0 8px;padding:clamp(24px,4vw,42px);overflow:hidden;border:1px solid #b99b6855;border-radius:18px;background:radial-gradient(ellipse at 85% 20%,#d8b97a1c,transparent 42%),linear-gradient(115deg,#1b1a16,#111511 72%);color:#f4eddf;box-shadow:0 18px 48px #0002}
+.gallery-feature:before{content:"";position:absolute;z-index:-1;width:310px;aspect-ratio:1;border:1px solid #d8b97a30;border-radius:50%;right:7%;top:-64%;box-shadow:0 0 0 25px #d8b97a08,0 0 0 55px #d8b97a06}
+.gallery-feature-copy{min-width:0}
+.gallery-feature-kicker{font:600 .65rem "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#d8b97a}
+.gallery-feature h2{font:500 clamp(1.75rem,3.4vw,2.8rem)/1.06 Georgia,serif;letter-spacing:-.045em;margin:10px 0 12px;color:#f5eddd}
+.gallery-feature p{max-width:590px;color:#c8c1b4;font-size:.84rem;line-height:1.8;margin:0}
+.gallery-feature-action{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:12px 16px;background:#d8b97a;color:#17140e;text-decoration:none;font-size:.73rem;font-weight:800;letter-spacing:.04em;transition:transform .2s,background .2s}
+.gallery-feature-action:hover{transform:translateY(-2px);background:#f0d6a2}
+.gallery-feature-art{position:relative;min-height:180px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.gallery-tile{position:relative;min-height:155px;padding:14px;border:1px solid #d8b97a88;background:linear-gradient(145deg,#4c402d,#171713 75%);box-shadow:0 14px 28px #0005;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.gallery-tile:before{content:"";position:absolute;width:150px;aspect-ratio:1;border:1px solid #d8b97a66;border-radius:50%;right:-55px;top:-48px;box-shadow:0 0 0 18px #d8b97a0c,0 0 0 38px #d8b97a08}
+.gallery-tile:nth-child(2){transform:translateY(20px);background:linear-gradient(145deg,#263d3d,#141918 75%);border-color:#70d9e877}
+.gallery-tile small{position:relative;color:#d8c69f;font:500 .56rem "DM Mono",monospace;letter-spacing:.13em}
+.gallery-tile strong{position:relative;max-width:170px;color:#f7efdf;font:500 clamp(1.2rem,2.4vw,1.8rem)/1.05 Georgia,serif}
+.gallery-tile span{position:relative;color:#c8bda8;font:500 .57rem "DM Mono",monospace;letter-spacing:.08em}
+@media(max-width:760px){.gallery-feature{grid-template-columns:1fr;gap:24px;margin-top:25px}.gallery-feature-art{min-height:145px;max-width:440px;width:100%}.gallery-tile{min-height:132px}}
+@media(max-width:480px){.gallery-feature{padding:23px 19px}.gallery-feature-art{gap:9px}.gallery-tile{min-height:120px;padding:11px}.gallery-tile strong{font-size:1.25rem}}
+
 </style>
 </head>
 <body>
@@ -137,6 +157,18 @@ footer{border-top:1px solid var(--show-line);padding:25px 20px;text-align:center
   <div class="visual-caption">Different products. One shared idea: make useful things easier to access.</div>
   <div class="visual-rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
  </aside>
+</section>
+<section class="gallery-feature" aria-labelledby="gallery-feature-title">
+ <div class="gallery-feature-copy">
+  <div class="gallery-feature-kicker">THE INTERACTIVE SIDE OF THE WORK</div>
+  <h2 id="gallery-feature-title">Step inside the Digital Gallery.</h2>
+  <p>Beyond the independent websites, explore interactive demos, student and university builds, AI experiments and browser experiences. Open an exhibit, try the working preview and explore the story behind selected projects.</p>
+  <a class="gallery-feature-action" href="demos/index.html">Explore the Digital Gallery <span aria-hidden="true">↗</span></a>
+ </div>
+ <div class="gallery-feature-art" aria-hidden="true">
+  <div class="gallery-tile"><small>01 · INTERACTIVE WORK</small><strong>Explore the exhibits</strong><span>OPEN · TEST · DISCOVER</span></div>
+  <div class="gallery-tile"><small>02 · PROJECT STORIES</small><strong>More than a screenshot</strong><span>IDEAS INTO EXPERIENCES</span></div>
+ </div>
 </section>
 <section class="products" id="products" aria-labelledby="products-title">
  <div class="section-heading"><div><div class="section-kicker">THE SHOWCASE</div><h2 id="products-title">Explore what’s been built.</h2></div><p>These are separate, independently accessible websites — not internal portfolio pages or small demo experiments.</p></div>
@@ -176,10 +208,6 @@ footer{border-top:1px solid var(--show-line);padding:25px 20px;text-align:center
   </article>
  </div>
  <p class="empty-state" id="empty-state">No products match that search. Try another term.</p>
-</section>
-<section class="closing">
- <div><div class="section-kicker">A SEPARATE COLLECTION</div><h2>Each product has its own place.</h2><p>Small practice apps and interactive experiments are kept in the Digital Demos gallery. This showcase stays focused on the independent websites and platforms themselves.</p></div>
- <a href="demos/index.html">Visit Digital Gallery ↗</a>
 </section>
 </main>
 <footer>© 2026 Syed Muhammad Ali Naqvi · Independent digital products, built around useful outcomes.</footer>
