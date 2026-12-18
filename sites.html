@@ -55,6 +55,92 @@ footer{padding:32px 18px 38px;line-height:1.9}
 .site-card-preview{box-shadow:inset 0 0 0 5px #101722,0 8px 0 -5px #6c7a8c,0 11px 0 -6px #344154,0 14px 0 -7px #202b3b}.site-card-preview:before{content:"";position:absolute;z-index:4;bottom:-9px;left:38%;width:24%;height:5px;border-radius:0 0 5px 5px;background:#6c7a8c}.site-gallery-preview{height:154px}.site-gallery-preview iframe{height:560px;transform:scale(.48);transform-origin:top left;width:208.34%;pointer-events:none}.card:hover .site-card-preview{border-color:var(--accent)}
 .card .site-card-preview+ .icon{margin-top:0}
 @media(max-width:720px){.site-card-preview{height:176px;margin:0 0 16px}.site-card-preview iframe{height:480px}}
+
+/* DIGITAL ECOSYSTEM — cohesive mini-computer showcase refresh */
+:root{--accent:#72e5df;--purple:#a99aff;--green:#8fe0b7;--bg:#080e18;--surface:#101b2a;--surface2:#142337;--border:#b9d5ed18;--border2:#b9d5ed38;--text:#edf6ff;--muted:#9aafc4;--shadow:0 22px 65px #02071199}
+html[data-theme=light]{--bg:#f1f5fa;--surface:#fff;--surface2:#eaf1f8;--border:#1a365018;--border2:#1a365033;--text:#142337;--muted:#5c6e82;--shadow:0 20px 55px #1a36501c}
+body{background:radial-gradient(ellipse at 78% 4%,#16445b26,transparent 32%),radial-gradient(ellipse at 5% 38%,#3c32731b,transparent 34%),var(--bg)}
+nav{border-bottom-color:var(--border2)}
+.hero{padding-top:clamp(75px,10vw,125px);padding-bottom:clamp(52px,7vw,85px)}
+.hero:after{content:"";position:absolute;right:4%;top:22%;width:clamp(115px,18vw,220px);aspect-ratio:1;border:1px solid #72e5df30;border-radius:32px;transform:rotate(14deg);box-shadow:0 0 0 18px #72e5df08,0 0 0 42px #72e5df05;pointer-events:none}
+.hero h1{max-width:850px;font-size:clamp(2.8rem,7vw,5.9rem);line-height:.99}
+.hero p{max-width:680px;font-size:clamp(1rem,1.6vw,1.13rem);line-height:1.85}
+.hero-meta{gap:9px}.pill{background:color-mix(in srgb,var(--surface) 86%,transparent);border-color:var(--border2)}
+.live-preview-section{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 0%,#5e76b329,transparent 40%),linear-gradient(145deg,#101e31,#0c1727 72%);border-block:1px solid #8cb5d52b}
+.live-preview-section:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.9%,#d6edff08 50%,transparent 50.1%);pointer-events:none}
+.live-preview-inner{position:relative;z-index:1}
+.live-preview-heading{align-items:center;margin:16px 0 25px}
+.live-preview-heading h2{font:700 clamp(1.9rem,4.5vw,3.1rem)/1.04 Syne,sans-serif;letter-spacing:-.05em}
+.preview-live-indicator{padding:7px 10px;border:1px solid #76e0b54d;border-radius:99px;background:#76e0b510}
+.preview-frame-wrap{border:1px solid #b9d5ed45;border-radius:17px;background:#f6f9fc;box-shadow:0 28px 75px #02071188}
+.preview-browserbar{height:44px;background:#e8eef5;border-bottom:1px solid #cbd5e1}
+.preview-browserbar>span{width:9px;height:9px}
+.preview-browserbar b{padding:5px 10px;border:1px solid #d4dce6;border-radius:6px;background:#f8fafc;flex:1}
+.preview-browserbar a{padding:6px 10px;border-radius:7px;background:#dff6f3;color:#176b70}
+.preview-frame-wrap iframe{height:clamp(560px,70svh,790px);min-height:560px}
+.preview-placeholder{background:radial-gradient(circle at 50% 30%,#eaf5f7,#f4f6fa 65%);min-height:270px}
+.preview-placeholder-mark{width:64px;height:64px;border-radius:18px;background:linear-gradient(145deg,#d8f5f1,#e8e2ff);color:#287d83;box-shadow:inset 0 0 0 1px #7dcfc855}
+main section{padding-top:clamp(48px,6vw,76px);padding-bottom:clamp(48px,6vw,76px)}
+.section-head{margin-bottom:30px}
+.section-head h2{font-size:clamp(2rem,4.4vw,3.15rem);letter-spacing:-.055em}
+.section-head p{line-height:1.8}
+.section-head .eyebrow{margin-bottom:8px}
+.alt{background:linear-gradient(145deg,color-mix(in srgb,var(--surface) 90%,transparent),color-mix(in srgb,var(--surface2) 82%,transparent));border-block-color:var(--border2)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{min-height:0;padding:17px 18px 19px;border-radius:19px;background:linear-gradient(150deg,var(--surface),color-mix(in srgb,var(--surface2) 78%,var(--bg)));border-color:var(--border2);box-shadow:0 8px 26px #02071118}
+.alt .card{background:linear-gradient(150deg,var(--surface2),color-mix(in srgb,var(--surface) 75%,var(--bg)))}
+.card:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--accent) 55%,var(--border2));box-shadow:0 22px 45px #02071145}
+.card:after{display:none}
+.card .icon{font-size:1.35rem;margin:2px 0 7px}
+.card .tag{font-size:.61rem;letter-spacing:.11em}
+.card h3{font-size:1.12rem;letter-spacing:-.025em}
+.card p{line-height:1.7;min-height:3.2em}
+.card .visit{padding-top:17px}
+.site-card-preview{height:190px;margin:0 0 18px;padding:0;border:1px solid #b7c8d855;border-radius:13px;background:#eaf0f7;box-shadow:0 8px 0 -4px #77899e,0 12px 0 -6px #43536a,0 16px 0 -8px #26364b;overflow:hidden}
+.site-card-preview-bar{height:26px;padding:0 10px;background:linear-gradient(180deg,#f8fafc,#e6edf4);border-bottom:1px solid #d1dbe6;gap:5px}
+.site-card-preview-bar i{width:7px;height:7px}
+.site-card-preview-bar i:first-child{background:#f28b82}.site-card-preview-bar i:nth-child(2){background:#fbbc4f}.site-card-preview-bar i:nth-child(3){background:#81c995}
+.site-card-preview-bar span{margin-left:7px;max-width:72%;font-size:8px;color:#536477}
+.site-card-preview iframe{position:absolute;left:0;top:26px;width:238.1%;height:780px;transform:scale(.42);transform-origin:top left;border:0;background:#fff;pointer-events:none}
+.site-card-preview:after{inset:26px 0 0;background:linear-gradient(180deg,transparent 60%,#f1f5f9b8);z-index:1}
+.site-card-preview:before{bottom:-9px}
+.site-card-preview .preview-overlay{right:8px;bottom:8px;padding:4px 7px;background:#0e1b2be8;color:#d9f6f3;border-color:#ffffff2e;font-size:8px;letter-spacing:.08em}
+.site-card-preview .preview-fallback{position:absolute;inset:26px 0 0;display:flex;align-items:center;justify-content:center;gap:13px;padding:18px;background:radial-gradient(circle at 70% 30%,#d8f5f1,#e7ebf6 62%,#f6f8fb);color:#26384e}
+.preview-fallback-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#13283a;color:#9cf0e4;font:800 15px Syne,sans-serif;box-shadow:0 8px 22px #13283a35}
+.preview-fallback-copy{min-width:0;display:grid;gap:4px}.preview-fallback-copy b{font:700 12px Syne,sans-serif;overflow-wrap:anywhere}.preview-fallback-copy small{font:9px 'JetBrains Mono',monospace;color:#62748a}
+.card .site-card-preview+.icon{margin-top:0}
+.site-gallery-preview{height:190px}
+.site-gallery-preview iframe{height:780px}
+.cta{padding-top:85px;padding-bottom:85px}
+.profile-card{border-radius:26px;border-color:var(--border2)}
+footer{background:color-mix(in srgb,var(--surface) 55%,transparent)}
+@media(max-width:980px){.grid,.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:after{right:5%;top:28%;opacity:.65}}
+@media(max-width:720px){
+ .hero{padding:62px 18px 45px}
+ .hero:after{width:95px;right:20px;top:27%;opacity:.35;border-radius:22px}
+ .hero h1{max-width:620px;font-size:clamp(2.45rem,12vw,3.8rem);line-height:1.02}
+ .hero p{font-size:1rem;max-width:570px}
+ main section{padding:44px 16px}
+ .section-head{margin-bottom:23px}
+ .grid,.apps{grid-template-columns:1fr;gap:15px}
+ .card{padding:15px;border-radius:17px}
+ .card p{min-height:0}
+ .site-card-preview{height:205px;margin-bottom:17px}
+ .site-card-preview iframe{width:238.1%;height:780px;transform:scale(.42)}
+ .site-gallery-preview{height:205px}
+ .live-preview-section{padding:39px 15px}
+ .live-preview-heading{display:block}
+ .live-preview-heading h2{font-size:clamp(1.8rem,9vw,2.5rem)}
+ .preview-live-indicator{margin-top:13px}
+ .preview-frame-wrap iframe{height:68svh;min-height:500px;max-height:760px}
+ .preview-browserbar{height:40px;padding:0 9px;gap:5px}
+ .preview-browserbar b{font-size:9px}
+ .preview-browserbar a{font-size:9px;padding:5px 7px}
+ .cta{padding:65px 18px}
+ .profile-end{padding:0 15px}
+}
+@media(max-width:380px){.site-card-preview{height:184px}.site-card-preview iframe{transform:scale(.39);width:256.5%}.site-gallery-preview{height:184px}}
+@media(prefers-reduced-motion:reduce){.card,.site-card-preview{transition:none}.card:hover{transform:none}}
 </style></head><body><!-- Shared global navigation is rendered by header.js --><header class="hero"><div class="glow"></div><div class="eyebrow">Digital Ecosystem / 01</div><h1>More than a portfolio.<br><span class="gradient">A connected body of work.</span></h1><p>A curated map of the platforms, academic work, learning hubs, and frontend applications I have built or maintained — organized so you can explore the part that matters to you.</p><div class="hero-meta"><span class="pill">PROFESSIONAL</span><span class="pill">ACADEMIC</span><span class="pill">LEARNING</span><span class="pill">APPLICATIONS</span></div></header>
 <section class="live-preview-section" aria-labelledby="live-preview-title">
 <div class="live-preview-inner">
@@ -67,4 +153,38 @@ footer{padding:32px 18px 38px;line-height:1.9}
 <section class="profile-end" aria-label="Connect with me"><div class="profile-card"><div class="eyebrow">LET'S CONNECT · KEEP IN TOUCH</div><h2>Thanks for exploring my digital workspace.</h2><p>If something here caught your attention — a project, a learning resource, or the way I approach building — I would be glad to connect and exchange ideas.</p><div class="profile-actions"><a class="btn primary" href="https://github.com/AliShah1029384756" target="_blank" rel="noopener noreferrer">⌘ Explore my GitHub</a><a class="btn" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noopener noreferrer">in Connect on LinkedIn</a><a class="btn" href="index.html">⌂ Main Portfolio</a></div><div class="social-note"><span>✦ Software · AI · Education</span><span>✦ Learning by building</span><span>✦ Open to meaningful connections</span></div></div></section>
 <footer><div class="footer-social"><a href="https://github.com/AliShah1029384756" target="_blank" rel="noopener noreferrer">⌘ GitHub</a><a href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noopener noreferrer">in LinkedIn</a><a href="index.html">⌂ Main Portfolio</a><a href="#top">↑ Back to top</a></div><div class="footer-copy">© 2026 Syed Muhammad Ali Naqvi · Digital Ecosystem · Built with curiosity and purpose.</div></footer>
 <script src="header.js"></script>
-<script>const previewSelect=document.getElementById('site-preview-select');const previewButton=document.getElementById('load-site-preview');const previewFrame=document.getElementById('live-site-frame');const previewPlaceholder=document.getElementById('preview-placeholder');const previewName=document.getElementById('preview-site-name');const previewLink=document.getElementById('preview-open-link');previewButton.addEventListener('click',()=>{const url=previewSelect.value;if(!url){previewSelect.focus();return;}const label=previewSelect.options[previewSelect.selectedIndex].text;previewName.textContent=label;previewLink.href=url;previewLink.hidden=false;previewPlaceholder.hidden=true;previewFrame.hidden=false;previewFrame.src=url;});</script></body></html>
+<script>
+const previewSelect=document.getElementById('site-preview-select');
+const previewButton=document.getElementById('load-site-preview');
+const previewFrame=document.getElementById('live-site-frame');
+const previewPlaceholder=document.getElementById('preview-placeholder');
+const previewName=document.getElementById('preview-site-name');
+const previewLink=document.getElementById('preview-open-link');
+previewButton.addEventListener('click',()=>{
+ const url=previewSelect.value;
+ if(!url){previewSelect.focus();return;}
+ const label=previewSelect.options[previewSelect.selectedIndex].text;
+ previewName.textContent=label;previewLink.href=url;previewLink.hidden=false;
+ previewPlaceholder.hidden=true;previewFrame.hidden=false;previewFrame.src=url;
+});
+/* Every destination card gets the same compact desktop-computer treatment. */
+document.querySelectorAll('main .card, .cta .btn, .profile-actions .btn').forEach(card=>{
+ if(card.querySelector('.site-card-preview'))return;
+ const href=card.getAttribute('href');if(!href)return;
+ const title=card.querySelector('h3')?.textContent?.trim()||card.textContent.trim().slice(0,36);
+ const isRepo=/github\.com\//i.test(href);
+ const isExternal=/^https?:/i.test(href);
+ const preview=document.createElement('div');preview.className='site-card-preview'+(href==='demos/index.html'?' site-gallery-preview':'');
+ preview.setAttribute('aria-hidden','true');
+ const safeTitle=title.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ preview.innerHTML='<div class="site-card-preview-bar"><i></i><i></i><i></i><span>'+safeTitle+'</span></div><div class="preview-fallback"><span class="preview-fallback-mark">'+safeTitle.split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase()+'</span><span class="preview-fallback-copy"><b>'+safeTitle+'</b><small>'+(isRepo?'SOURCE REPOSITORY':'WEBSITE PREVIEW')+'</small></span></div><span class="preview-overlay">'+(isRepo?'VIEW SOURCE':'OPEN DESTINATION')+'</span>';
+ if(!isRepo){
+  const frame=document.createElement('iframe');frame.src=isExternal?href:new URL(href,location.href).href;
+  frame.title=safeTitle+' mini computer preview';frame.loading='lazy';frame.tabIndex=-1;
+  frame.setAttribute('sandbox','allow-scripts allow-same-origin');frame.referrerPolicy='strict-origin-when-cross-origin';
+  frame.addEventListener('load',()=>{preview.classList.add('preview-loaded');const fallback=preview.querySelector('.preview-fallback');if(fallback)fallback.style.opacity='0';});
+  preview.appendChild(frame);
+ }
+ card.insertBefore(preview,card.firstChild);
+});
+</script></body></html>
