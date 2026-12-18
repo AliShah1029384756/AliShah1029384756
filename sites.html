@@ -101,11 +101,11 @@ main section{padding-top:clamp(48px,6vw,76px);padding-bottom:clamp(48px,6vw,76px
 .site-card-preview-bar i{width:7px;height:7px}
 .site-card-preview-bar i:first-child{background:#f28b82}.site-card-preview-bar i:nth-child(2){background:#fbbc4f}.site-card-preview-bar i:nth-child(3){background:#81c995}
 .site-card-preview-bar span{margin-left:7px;max-width:72%;font-size:8px;color:#536477}
-.site-card-preview iframe{position:absolute;left:0;top:26px;width:238.1%;height:780px;transform:scale(.42);transform-origin:top left;border:0;background:#fff;pointer-events:none}
+.site-card-preview iframe{position:absolute;z-index:1;left:0;top:26px;width:238.1%;height:780px;transform:scale(.42);transform-origin:top left;border:0;background:#fff;pointer-events:none}
 .site-card-preview:after{inset:26px 0 0;background:linear-gradient(180deg,transparent 60%,#f1f5f9b8);z-index:1}
 .site-card-preview:before{bottom:-9px}
-.site-card-preview .preview-overlay{right:8px;bottom:8px;padding:4px 7px;background:#0e1b2be8;color:#d9f6f3;border-color:#ffffff2e;font-size:8px;letter-spacing:.08em}
-.site-card-preview .preview-fallback{position:absolute;inset:26px 0 0;display:flex;align-items:center;justify-content:center;gap:13px;padding:18px;background:radial-gradient(circle at 70% 30%,#d8f5f1,#e7ebf6 62%,#f6f8fb);color:#26384e}
+.site-card-preview .preview-fallback{transition:opacity .35s}.site-card-preview .preview-overlay{right:8px;bottom:8px;padding:4px 7px;background:#0e1b2be8;color:#d9f6f3;border-color:#ffffff2e;font-size:8px;letter-spacing:.08em}
+.site-card-preview .preview-fallback{position:absolute;z-index:2;inset:26px 0 0;display:flex;align-items:center;justify-content:center;gap:13px;padding:18px;background:radial-gradient(circle at 70% 30%,#d8f5f1,#e7ebf6 62%,#f6f8fb);color:#26384e}
 .preview-fallback-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#13283a;color:#9cf0e4;font:800 15px Syne,sans-serif;box-shadow:0 8px 22px #13283a35}
 .preview-fallback-copy{min-width:0;display:grid;gap:4px}.preview-fallback-copy b{font:700 12px Syne,sans-serif;overflow-wrap:anywhere}.preview-fallback-copy small{font:9px 'JetBrains Mono',monospace;color:#62748a}
 .card .site-card-preview+.icon{margin-top:0}
@@ -169,7 +169,7 @@ previewButton.addEventListener('click',()=>{
 });
 /* Every destination card gets the same compact desktop-computer treatment. */
 document.querySelectorAll('main .card').forEach(card=>{
- if(card.querySelector('.site-card-preview'))return;
+ const existingPreview=card.querySelector('.site-card-preview');if(existingPreview)existingPreview.remove();
  const href=card.getAttribute('href');if(!href)return;
  const title=card.querySelector('h3')?.textContent?.trim()||card.textContent.trim().slice(0,36);
  const isRepo=/github\.com\//i.test(href);
