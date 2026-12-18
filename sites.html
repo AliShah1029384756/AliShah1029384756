@@ -138,6 +138,53 @@ footer{border-top:1px solid var(--show-line);padding:25px 20px;text-align:center
 @media(max-width:760px){.gallery-feature{grid-template-columns:1fr;gap:24px;margin-top:25px}.gallery-feature-art{min-height:145px;max-width:440px;width:100%}.gallery-tile{min-height:132px}}
 @media(max-width:480px){.gallery-feature{padding:23px 19px}.gallery-feature-art{gap:9px}.gallery-tile{min-height:120px;padding:11px}.gallery-tile strong{font-size:1.25rem}}
 
+
+/* Lower-page refinement: keep the same visual confidence after the hero. */
+.products{padding-top:72px}
+.products:before{content:"";display:block;width:100%;height:1px;margin:0 0 48px;background:linear-gradient(90deg,transparent,var(--show-line) 12%,var(--show-line) 88%,transparent)}
+.section-heading{margin-bottom:30px}
+.section-heading>div{position:relative}
+.section-heading h2{font-size:clamp(2rem,3.8vw,2.8rem);margin-top:11px}
+.section-heading p{max-width:440px;font-size:.88rem}
+.product-grid{gap:24px}
+.product-card{position:relative;border-radius:18px;background:linear-gradient(155deg,var(--show-panel),color-mix(in srgb,var(--show-panel) 88%,var(--product-accent) 12%));box-shadow:0 10px 32px #02061118}
+.product-card:before{content:"";position:absolute;z-index:3;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--product-accent),transparent 82%);opacity:.9}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 25px 55px #02061155}
+.product-card.featured{min-height:360px}
+.product-card.featured .product-content{padding:clamp(24px,3vw,36px)}
+.preview-shell{padding:15px 15px 0}
+.preview-viewport{aspect-ratio:16/10;border-radius:0 0 11px 11px}
+.product-content{padding:23px 24px 22px}
+.product-content h3{font-size:1.38rem;line-height:1.16}
+.product-content p{font-size:.85rem;line-height:1.82}
+.product-highlights{gap:8px;margin-top:19px}
+.product-highlights span{background:color-mix(in srgb,var(--show-panel2) 65%,transparent);padding:6px 9px}
+.product-footer{border-top:1px solid var(--show-line);margin-top:22px;padding-top:17px}
+.product-number{padding:5px 8px;border:1px solid var(--show-line);border-radius:5px;background:var(--show-panel2)}
+.product-card:nth-child(2) .preview-shell{background:linear-gradient(145deg,#23301e,var(--show-panel2))}
+.product-card:nth-child(3) .preview-shell{background:linear-gradient(145deg,#28233d,var(--show-panel2))}
+.product-card:nth-child(4) .preview-shell{background:linear-gradient(145deg,#1d3038,var(--show-panel2))}
+.product-card:nth-child(5) .preview-shell{background:linear-gradient(145deg,#392d20,var(--show-panel2))}
+.product-card:nth-child(6) .preview-shell{background:linear-gradient(145deg,#382333,var(--show-panel2))}
+.product-card:nth-child(7) .preview-shell{background:linear-gradient(145deg,#242c45,var(--show-panel2))}
+.gallery-feature{margin-top:42px;margin-bottom:4px;padding:clamp(28px,4.5vw,48px);border-radius:22px}
+.gallery-feature-art{gap:14px}
+.gallery-tile{border-radius:3px;min-height:174px;padding:17px}
+.gallery-tile:nth-child(2){transform:translateY(24px)}
+.gallery-tile strong{font-size:clamp(1.25rem,2.5vw,1.9rem)}
+.collection-end{position:relative;overflow:hidden;margin:10px 0 76px;padding:clamp(28px,5vw,48px);border:1px solid var(--show-line);border-radius:20px;background:radial-gradient(ellipse at 90% 10%,var(--show-glow),transparent 42%),linear-gradient(125deg,var(--show-panel),var(--show-panel2));display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.collection-end:after{content:"";position:absolute;width:220px;height:220px;right:12%;bottom:-175px;border:1px solid var(--show-accent2);border-radius:50%;opacity:.18;box-shadow:0 0 0 25px var(--show-glow),0 0 0 50px var(--show-glow)}
+.collection-end-copy{position:relative;z-index:1}
+.collection-end-kicker{font:500 .66rem "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--show-accent2)}
+.collection-end h2{font:800 clamp(1.7rem,3vw,2.5rem)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:10px 0}
+.collection-end p{max-width:650px;color:var(--show-muted);font-size:.86rem;line-height:1.8;margin:0}
+.collection-end-links{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;min-width:160px}
+.collection-end-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px;border:1px solid var(--show-line);border-radius:8px;color:var(--show-text);background:var(--show-panel);text-decoration:none;font-size:.77rem;font-weight:700;transition:.2s}
+.collection-end-links a:hover{border-color:var(--show-accent2);transform:translateX(3px)}
+.collection-end-links a:first-child{background:var(--show-accent);border-color:var(--show-accent);color:#14210e}
+@media(max-width:760px){.collection-end{grid-template-columns:1fr;margin-bottom:55px}.collection-end-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.collection-end-links a{font-size:.72rem}.products:before{margin-bottom:36px}}
+@media(max-width:620px){.products{padding-top:48px}.product-grid{gap:17px}.product-card.featured{min-height:0}.product-content{padding:20px}.product-content h3{font-size:1.28rem}.preview-shell{padding:11px 11px 0}.gallery-feature{margin-top:28px}.gallery-tile{min-height:126px}.collection-end{padding:25px 20px}.collection-end-links{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -208,6 +255,18 @@ footer{border-top:1px solid var(--show-line);padding:25px 20px;text-align:center
   </article>
  </div>
  <p class="empty-state" id="empty-state">No products match that search. Try another term.</p>
+</section>
+<section class="collection-end" aria-labelledby="collection-end-title">
+ <div class="collection-end-copy">
+  <div class="collection-end-kicker">THE WORK CONTINUES</div>
+  <h2 id="collection-end-title">Curious about what’s behind the products?</h2>
+  <p>Explore the source, follow the wider journey, or return to the main portfolio. The products are only one part of the work — the ideas, experiments and learning behind them matter too.</p>
+ </div>
+ <nav class="collection-end-links" aria-label="More from Ali">
+  <a href="https://github.com/AliShah1029384756" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+  <a href="index.html">Main portfolio <span>↗</span></a>
+ </nav>
 </section>
 </main>
 <footer>© 2026 Syed Muhammad Ali Naqvi · Independent digital products, built around useful outcomes.</footer>
