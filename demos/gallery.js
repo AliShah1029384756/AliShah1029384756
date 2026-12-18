@@ -9,6 +9,7 @@ let active="All Exhibitions",query="",serial=0;
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const initials=s=>String(s||"").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
 const titleCase=s=>String(s||"Exhibition").replace(/\s*&\s*/g," & ");
+const demoUrl=p=>p.demo.startsWith("http")?p.demo:"../"+p.demo;
 function makePiece(p){
 const number=String(++serial).padStart(2,"0");
 const tags=(p.tags||[]).slice(0,3).map(t=>'<span>'+esc(t)+'</span>').join("");
@@ -41,10 +42,10 @@ const p=pieces.find(x=>x.id===id);if(!p)return;
 const modal=document.querySelector("#gallery-modal"),frame=modal.querySelector("iframe");
 modal.querySelector("[data-modal-title]").textContent=p.name;
 modal.querySelector("[data-modal-kind]").textContent=(p.category||"DIGITAL EXHIBIT")+" · FULL INTERACTIVE VIEW";
-modal.querySelector("[data-modal-open]").href="../"+p.demo;
+modal.querySelector("[data-modal-open]").href=demoUrl(p);
 frame.onload=()=>{modal.classList.remove("is-loading");modal.classList.add("is-loaded");};
 modal.classList.remove("is-loaded");modal.classList.add("is-loading");
-frame.src="../"+p.demo;frame.title=p.name+" full interactive preview";
+frame.src=demoUrl(p);frame.title=p.name+" full interactive preview";
 modal.classList.add("is-open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
 modal.querySelector("button").focus();
 }
