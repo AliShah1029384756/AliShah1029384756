@@ -66,18 +66,147 @@ body{margin:0;background:var(--m-bg);color:var(--m-text);font-family:Inter,syste
 .mentor-footer a{color:var(--m-accent);text-decoration:none}
 @media(max-width:900px){.mentorship-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.mentor-hero{padding:48px 0 35px}.stats{grid-template-columns:repeat(2,1fr);gap:16px}.section{padding:35px 0}.section-head{display:block}.section-head p{margin-top:10px}.mentorship-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.filterbar input{width:100%;margin:4px 0 0}.mentor-card{padding:17px}}
+
+/* Mentorship showcase — editorial visual system */
+.mentor-shell{width:min(1200px,92vw)}
+.mentor-hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);column-gap:44px;row-gap:28px;align-items:center;padding:76px 0 42px}
+.mentor-hero:after{display:none}
+.hero-copy{position:relative;z-index:1}
+.kicker-dot,.art-pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--m-accent);box-shadow:0 0 14px var(--m-accent);vertical-align:middle;margin-right:8px}
+.mentor-hero h1{font-size:clamp(3rem,6.2vw,5.6rem);line-height:.99;max-width:760px;margin:22px 0 20px}
+.mentor-lead{font-size:1rem;max-width:660px}
+.hero-ownership{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:19px 0 0;color:var(--m-soft);font:600 .61rem "JetBrains Mono",monospace;letter-spacing:.09em}
+.hero-ownership i,.domain-ribbon i{width:4px;height:4px;border-radius:50%;background:var(--m-accent);opacity:.8}
+.hero-actions{margin-top:25px}
+.hero-actions a{min-height:45px}
+.hero-actions .primary-link{box-shadow:0 8px 25px #70e4d022}
+.hero-actions b{margin-left:8px}
+.hero-art{position:relative;min-height:340px;display:grid;place-items:center;isolation:isolate}
+.art-orbit{position:absolute;border:1px solid #70e4d027;border-radius:50%;aspect-ratio:1;z-index:-1}
+.orbit-one{width:340px}.orbit-two{width:420px;border-style:dashed;opacity:.65}
+.art-window{width:min(100%,410px);border:1px solid var(--m-line);border-radius:17px;background:linear-gradient(145deg,var(--m-panel),var(--m-bg));box-shadow:0 25px 80px #0005;overflow:hidden;transform:rotate(-2deg)}
+.art-window-top,.visual-head{height:37px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 13px;border-bottom:1px solid var(--m-line);font:600 .56rem "JetBrains Mono",monospace;letter-spacing:.07em;color:var(--m-soft)}
+.window-dots{color:#7ee1c3;letter-spacing:.18em}
+.art-live{color:var(--m-accent)}
+.art-window-body{padding:21px}
+.art-label{font:600 .6rem "JetBrains Mono",monospace;color:var(--m-accent);letter-spacing:.13em;margin-bottom:15px}
+.art-flow{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0}
+.art-node{flex:1;min-height:76px;border:1px solid var(--m-line);background:var(--m-panel2);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:5px}
+.art-node b{font:700 .62rem "JetBrains Mono",monospace;color:var(--m-accent)}
+.art-node span{font-size:.7rem;line-height:1.35;font-weight:650}
+.accent-node{border-color:#70e4d066;background:#70e4d00c}
+.art-arrow{color:var(--m-accent);font-size:1.1rem}
+.art-foot{margin-top:17px;padding-top:13px;border-top:1px solid var(--m-line);font:600 .57rem "JetBrains Mono",monospace;letter-spacing:.13em;color:var(--m-muted)}
+.art-caption{position:absolute;bottom:0;right:3%;font-size:.65rem;color:var(--m-soft);letter-spacing:.04em}
+.stats{grid-column:1/-1;width:100%;max-width:none;grid-template-columns:repeat(4,minmax(0,1fr));padding-top:24px;border-top:1px solid var(--m-line);margin-top:6px}
+.stat{border-left:0;border-right:1px solid var(--m-line);padding:2px 20px}
+.stat:first-child{padding-left:0}.stat:last-child{border:0}
+.stat strong{font-size:2rem;color:var(--m-text)}
+.domain-ribbon{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--m-line);color:var(--m-soft);font:600 .59rem "JetBrains Mono",monospace;letter-spacing:.1em}
+.section{padding:58px 0}
+.section-head{margin-bottom:25px}
+.section-head h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+.section-head p{line-height:1.8}
+.filterbar{padding:13px;border:1px solid var(--m-line);border-radius:13px;background:var(--m-panel);align-items:center}
+.filterbar button{padding:9px 14px;transition:background .18s,color .18s,border-color .18s}
+.filterbar input{margin-left:auto;min-height:38px}
+.mentorship-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.mentor-card{padding:0;border-radius:17px;transition:transform .22s,border-color .22s,box-shadow .22s}
+.mentor-card:hover{transform:translateY(-4px);box-shadow:0 20px 45px #0002}
+.card-top{padding:16px 19px 0;margin-bottom:12px}
+.project-visual{height:152px;margin:0 19px 17px;border:1px solid var(--m-line);border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--m-panel2),var(--m-bg));position:relative}
+.project-visual:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff08 50%,transparent 65%)}
+.visual-head{height:32px;font-size:.52rem}
+.visual-head b{font-size:.5rem;color:var(--m-accent);font-weight:600}
+.visual-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:13px 14px 8px}
+.visual-metrics div{padding:8px;background:var(--m-bg);border:1px solid var(--m-line);border-radius:7px}
+.visual-metrics small,.word-entry small,.iq-question small,.result-paper small,.body-facts small{display:block;color:var(--m-soft);font:600 .48rem "JetBrains Mono",monospace;letter-spacing:.08em}
+.visual-metrics strong{display:block;font:700 1.15rem "Space Grotesk",sans-serif;margin-top:3px}
+.metric-ok{color:var(--m-accent)}
+.visual-table{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;padding:4px 14px}
+.visual-table i{height:5px;border-radius:4px;background:var(--m-line)}
+.visual-table i:nth-child(3n+1){background:#70e4d077}
+.face-stage{height:119px;display:flex;align-items:center;justify-content:space-evenly;padding:8px 20px}
+.face-outline{width:76px;height:89px;border:2px solid #8db8ff;border-radius:48% 48% 44% 44%;position:relative;background:#8db8ff0b}
+.eye{position:absolute;top:32px;width:7px;height:4px;border-radius:50%;background:var(--m-blue)}.eye-a{left:17px}.eye-b{right:17px}
+.nose{position:absolute;left:35px;top:39px;width:5px;height:14px;border-right:1px solid var(--m-blue);transform:rotate(10deg)}
+.mouth{position:absolute;left:25px;bottom:19px;width:25px;height:9px;border-bottom:2px solid var(--m-accent);border-radius:50%}
+.face-bars{width:52%;display:grid;gap:9px;font-size:.56rem;color:var(--m-muted)}
+.face-bars span{display:grid;grid-template-columns:55px 1fr;align-items:center;gap:6px}
+.face-bars i{height:5px;background:linear-gradient(90deg,var(--m-accent) var(--bar),var(--m-line) var(--bar));border-radius:5px}
+.vision-scene{display:flex;align-items:center;gap:18px;padding:12px 18px}
+.vision-frame{height:94px;width:40%;border:1px dashed var(--m-blue);border-radius:9px;display:grid;place-content:center;text-align:center;position:relative;background:#8db8ff09}
+.vision-frame i{width:30px;height:35px;border:1px solid var(--m-blue);border-radius:5px;margin:auto}
+.vision-frame b{font:600 .5rem "JetBrains Mono",monospace;color:var(--m-blue);margin-top:4px}
+.vision-frame small{font-size:.48rem;color:var(--m-soft)}
+.vision-readout{flex:1;display:grid;gap:7px}.vision-readout strong{font-size:.7rem}.vision-readout span{font-size:.56rem;color:var(--m-muted)}
+.sound-wave{display:flex;align-items:center;gap:3px;height:20px}.sound-wave i{width:3px;height:var(--h,9px);border-radius:5px;background:var(--m-accent)}.sound-wave i:nth-child(2n){--h:16px}.sound-wave i:nth-child(3n){--h:6px}
+.health-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:19px 13px}
+.health-step{border:1px solid var(--m-line);border-radius:8px;padding:10px 8px;color:var(--m-accent);font:600 .55rem "JetBrains Mono",monospace}
+.health-step b,.health-step span{display:block;font:600 .62rem "Space Grotesk",sans-serif;color:var(--m-text);margin-top:7px}
+.health-step span{font-size:.52rem;color:var(--m-soft);font-weight:400;margin-top:2px}
+.health-step.active{background:#70e4d00d;border-color:#70e4d066}
+.body-layout{display:flex;align-items:center;justify-content:center;gap:32px;height:118px}
+.body-figure{width:65px;height:95px;position:relative;border:1px solid #8db8ff77;border-radius:40% 40% 22% 22%;background:#8db8ff0b}
+.body-figure:before{content:"";position:absolute;width:25px;height:25px;border:1px solid #8db8ff77;border-radius:50%;top:-27px;left:19px}
+.body-figure i,.body-figure b,.body-figure em{position:absolute;display:block;border:1px solid var(--m-accent);border-radius:50%;width:14px;height:17px;top:28px;left:15px}
+.body-figure b{left:34px;top:34px;width:13px;height:22px}.body-figure em{left:25px;top:56px;width:17px;height:13px}
+.body-facts{display:grid;gap:4px}.body-facts strong{font-size:.78rem}.body-facts span{font-size:.55rem;color:var(--m-muted)}
+.word-entry{padding:14px 19px}.word-entry strong{display:block;font-size:1.05rem;margin:5px 0}.word-entry strong span{font-size:.57rem;font-weight:400;color:var(--m-soft)}
+.word-entry p{font-size:.62rem;color:var(--m-muted);margin:0 0 9px}
+.word-pills{display:flex;gap:6px}.word-pills i{font-style:normal;border:1px solid var(--m-line);border-radius:5px;padding:3px 7px;font-size:.5rem;color:var(--m-accent)}
+.iq-question{padding:13px 17px}.iq-question strong{display:block;font-size:.8rem;margin:5px 0 9px}
+.iq-options{display:flex;gap:7px}.iq-options i{font-style:normal;border:1px solid var(--m-line);padding:5px 12px;border-radius:6px;font-size:.6rem;color:var(--m-muted)}.iq-options .selected{border-color:var(--m-accent);background:#70e4d018;color:var(--m-accent)}
+.iq-question>span{font-size:.52rem;color:var(--m-soft);display:block;margin-top:7px}
+.result-paper{margin:11px 15px;padding:10px 12px;border:1px solid var(--m-line);border-radius:8px;background:var(--m-bg);display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.result-paper strong{font-size:.7rem}
+.result-lines{display:grid;gap:5px;align-content:center}.result-lines i{height:4px;background:var(--m-line);border-radius:5px}.result-lines i:nth-child(2){width:78%}
+.result-total{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--m-line);padding-top:7px;font-size:.58rem;color:var(--m-muted)}.result-total b{color:var(--m-accent);font-size:.75rem}
+.mentor-card h3,.mentor-card>p,.mentor-card .tags,.mentor-card .card-note,.mentor-card .project-actions{margin-left:19px;margin-right:19px}
+.mentor-card h3{font-size:1.25rem;margin-top:0;margin-bottom:8px}
+.mentor-card>p{font-size:.82rem;line-height:1.8}
+.mentor-card .tags{margin-top:13px;margin-bottom:0}
+.mentor-card .card-note{margin-top:13px;padding:12px 0 0;font-size:.69rem;line-height:1.7}
+.mentor-card .project-actions{padding-bottom:18px}
+.project-actions a{min-height:36px}
+.project-actions .try{box-shadow:0 6px 18px #70e4d01a}
+.mentorship-note{padding:22px 24px;line-height:1.9}
+.steps{gap:14px}
+.step{padding:20px;border:1px solid var(--m-line);border-top:2px solid var(--m-accent);border-radius:0 0 13px 13px}
+.step b{font-size:1rem}
+.step p{line-height:1.8}
+@media(max-width:850px){.mentor-hero{grid-template-columns:1fr;gap:15px;padding-top:55px}.hero-art{min-height:310px}.art-caption{bottom:-2px;right:8%}.mentorship-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.domain-ribbon{justify-content:center}}
+@media(max-width:600px){.mentor-shell{width:min(100% - 30px,520px)}.mentor-hero{padding:43px 0 30px}.mentor-hero h1{font-size:clamp(2.8rem,14vw,4.1rem)}.hero-art{min-height:285px;margin:4px 0 16px}.art-window{width:91%}.orbit-one{width:270px}.orbit-two{width:320px}.art-caption{font-size:.55rem;right:4%;bottom:-2px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:17px}.stat{padding:0 12px}.stat:nth-child(2){border:0}.stat strong{font-size:1.75rem}.domain-ribbon{gap:9px;font-size:.5rem;padding:14px 0}.section{padding:40px 0}.section-head{margin-bottom:18px}.filterbar{padding:9px}.filterbar button{font-size:.65rem;padding:8px 10px}.mentorship-grid{grid-template-columns:1fr;gap:14px}.project-visual{height:145px}.mentor-card h3{font-size:1.17rem}.mentor-card>p{font-size:.79rem}.mentor-card .project-actions{gap:5px}.project-actions a{font-size:.63rem;padding:8px}.steps{grid-template-columns:1fr;gap:10px}.mentorship-note{padding:17px;font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){.mentor-card,.filterbar button{transition:none}.mentor-card:hover{transform:none}}
+
 </style>
 </head>
 <body id="top">
 <div class="noise" aria-hidden="true"></div>
 <main class="mentor-shell">
 <section class="mentor-hero">
-<div class="kicker">TEACHING · GUIDANCE · STUDENT INNOVATION</div>
-<h1>From classroom<br>to <em>real-world builds.</em></h1>
-<p class="mentor-lead">I teach Computer Science and guide students as they turn concepts into practical software projects. This collection highlights student-built work across computer vision, digital health, language technology and education — with interactive browser previews where possible. The projects belong to their student creators; my contribution is teaching, guidance and mentorship.</p>
-<div class="hero-actions"><a class="primary-link" href="#student-work">Explore student projects ↓</a><a class="secondary-link" href="about.html">About my teaching</a></div>
-<div class="stats"><div class="stat"><strong>08</strong><span>Student project showcases</span></div><div class="stat"><strong>07+</strong><span>Technology & learning domains</span></div><div class="stat"><strong>08</strong><span>Interactive browser previews</span></div><div class="stat"><strong>01</strong><span>Mentorship collection</span></div></div>
+<div class="hero-copy">
+<div class="kicker"><span class="kicker-dot"></span> TEACHING · GUIDANCE · STUDENT INNOVATION</div>
+<h1>Helping ideas<br>become <em>real builds.</em></h1>
+<p class="mentor-lead">I teach Computer Science and guide learners beyond the classroom — helping them explore unfamiliar domains, understand real problems and turn what they learn into practical software.</p>
+<p class="hero-ownership"><span>STUDENT-CREATED PROJECTS</span><i></i><span>MENTORSHIP BY ALI NAQVI</span></p>
+<div class="hero-actions"><a class="primary-link" href="#student-work">Explore the student work <b>↓</b></a><a class="secondary-link" href="about.html">My teaching background ↗</a></div>
+</div>
+<div class="hero-art" aria-label="A visual map of the student project learning journey">
+<div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+<div class="art-window">
+<div class="art-window-top"><span class="window-dots">● ● ●</span><span>LEARNING → BUILDING</span><span class="art-live">PORTFOLIO</span></div>
+<div class="art-window-body">
+<div class="art-label">A PROJECT JOURNEY</div>
+<div class="art-flow"><div class="art-node"><b>01</b><span>Understand<br>the problem</span></div><div class="art-arrow">→</div><div class="art-node"><b>02</b><span>Explore<br>the domain</span></div></div>
+<div class="art-flow"><div class="art-node accent-node"><b>03</b><span>Build &<br>experiment</span></div><div class="art-arrow">→</div><div class="art-node"><b>04</b><span>Present<br>the outcome</span></div></div>
+<div class="art-foot"><span class="art-pulse"></span> LEARN BY MAKING</div>
+</div></div>
+<div class="art-caption">A practical learning mindset — not just finished screenshots.</div>
+</div>
+<div class="stats"><div class="stat"><strong>08</strong><span>Student project stories</span></div><div class="stat"><strong>05</strong><span>Broad learning areas</span></div><div class="stat"><strong>08</strong><span>Browser-based previews</span></div><div class="stat"><strong>01</strong><span>Mentorship showcase</span></div></div>
 </section>
+<section class="domain-ribbon" aria-label="Project domains"><span>COMPUTER VISION</span><i></i><span>HEALTH TECHNOLOGY</span><i></i><span>LANGUAGE TOOLS</span><i></i><span>SCIENCE LEARNING</span><i></i><span>STUDENT UTILITIES</span></section>
 <section class="section" id="student-work">
 <div class="section-head"><div><div class="kicker">01 / STUDENT WORK</div><h2>Projects worth exploring.</h2></div><p>Each project links to its original student repository, a portfolio case study and a browser experience. Demo labels explain what is genuinely running and what is a simulation.</p></div>
 <div class="filterbar" role="group" aria-label="Filter student projects">
@@ -90,39 +219,39 @@ body{margin:0;background:var(--m-bg);color:var(--m-text);font-family:Inter,syste
 </div>
 <div class="mentorship-grid" id="project-grid">
 <article class="mentor-card" data-domain="vision" data-search="smartattend attendance opencv lbph streamlit sqlite computer vision class 12">
-<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Workflow simulation</span></div><div class="project-icon">◉</div><h3>SmartAttend AI</h3><p>Class 12 attendance management using OpenCV LBPH face recognition, Streamlit and SQLite. The original app supports student enrolment, local face-sample capture, model training, period-wise attendance and CSV reports.</p><div class="tags"><span>Python</span><span>OpenCV LBPH</span><span>Streamlit</span><span>SQLite</span></div><div class="card-note">Browser preview uses fictional sample data. It does not access a camera, train or run the original face model, or connect to a real database.</div><div class="project-actions"><a class="try" href="demos/smartattend-ai/">Try browser demo ↗</a><a class="story" href="projects/smartattend-ai.html">Project story</a><a class="source" href="https://github.com/aaa234-design/SmartAttend-AI" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Workflow simulation</span></div><div class="project-visual visual-attend"><div class="visual-head"><span>SMARTATTEND / CLASS 12</span><b>LOCAL APP</b></div><div class="visual-metrics"><div><small>STUDENTS</small><strong>32</strong></div><div><small>ATTENDANCE</small><strong>28/32</strong></div><div><small>STATUS</small><strong class="metric-ok">Ready</strong></div></div><div class="visual-table"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="project-icon">◉</div><h3>SmartAttend AI</h3><p>Class 12 attendance management using OpenCV LBPH face recognition, Streamlit and SQLite. The original app supports student enrolment, local face-sample capture, model training, period-wise attendance and CSV reports.</p><div class="tags"><span>Python</span><span>OpenCV LBPH</span><span>Streamlit</span><span>SQLite</span></div><div class="card-note">Browser preview uses fictional sample data. It does not access a camera, train or run the original face model, or connect to a real database.</div><div class="project-actions"><a class="try" href="demos/smartattend-ai/">Try browser demo ↗</a><a class="story" href="projects/smartattend-ai.html">Project story</a><a class="source" href="https://github.com/aaa234-design/SmartAttend-AI" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="vision" data-search="facial expression recognition deepface opencv flask seven categories emotion computer vision">
-<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Illustrative preview</span></div><div class="project-icon">⌁</div><h3>Facial Expression Recognition</h3><p>A Flask application built around DeepFace and OpenCV to estimate visible expression patterns from images or webcam frames, with multiple-face output and category scores.</p><div class="tags"><span>Python</span><span>Flask</span><span>DeepFace</span><span>OpenCV</span></div><div class="card-note">The browser preview shows fixed sample results only. It does not process photos, access a camera or run the DeepFace model. Expression labels are not proof of inner feelings.</div><div class="project-actions"><a class="try" href="demos/facial-expression/">Try browser demo ↗</a><a class="story" href="projects/facial-expression.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Facial-Expression-Project" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Illustrative preview</span></div><div class="project-visual visual-face"><div class="visual-head"><span>EXPRESSION ANALYSIS</span><b>SAMPLE VIEW</b></div><div class="face-stage"><div class="face-outline"><i class="eye eye-a"></i><i class="eye eye-b"></i><i class="nose"></i><i class="mouth"></i></div><div class="face-bars"><span>Happy <i style="--bar:72%"></i></span><span>Neutral <i style="--bar:48%"></i></span><span>Other <i style="--bar:18%"></i></span></div></div></div><div class="project-icon">⌁</div><h3>Facial Expression Recognition</h3><p>A Flask application built around DeepFace and OpenCV to estimate visible expression patterns from images or webcam frames, with multiple-face output and category scores.</p><div class="tags"><span>Python</span><span>Flask</span><span>DeepFace</span><span>OpenCV</span></div><div class="card-note">The browser preview shows fixed sample results only. It does not process photos, access a camera or run the DeepFace model. Expression labels are not proof of inner feelings.</div><div class="project-actions"><a class="try" href="demos/facial-expression/">Try browser demo ↗</a><a class="story" href="projects/facial-expression.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Facial-Expression-Project" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="vision" data-search="visionspeak object detection yoloworld opencv streamlit voice assistant 100 objects">
-<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Illustrative preview</span></div><div class="project-icon">◈</div><h3>VisionSpeak</h3><p>A Windows-friendly object-awareness app using YOLO-World, OpenCV and offline text-to-speech, with image upload and webcam snapshot workflows across a curated object vocabulary.</p><div class="tags"><span>Python</span><span>YOLO-World</span><span>OpenCV</span><span>Text-to-speech</span></div><div class="card-note">The browser preview demonstrates the workflow and sample object vocabulary. It does not load YOLO-World, access the camera or run Windows speech.</div><div class="project-actions"><a class="try" href="demos/visionspeak-student/">Try browser demo ↗</a><a class="story" href="projects/visionspeak-student.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Vision-speak" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">AI & COMPUTER VISION</span><span class="status">Illustrative preview</span></div><div class="project-visual visual-vision"><div class="visual-head"><span>VISION / OBJECT AWARENESS</span><b>CONCEPT</b></div><div class="vision-scene"><div class="vision-frame"><i></i><b>OBJECT</b><small>sample detection</small></div><div class="vision-readout"><strong>“A person nearby”</strong><span>Visual label → spoken feedback</span><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><div class="project-icon">◈</div><h3>VisionSpeak</h3><p>A Windows-friendly object-awareness app using YOLO-World, OpenCV and offline text-to-speech, with image upload and webcam snapshot workflows across a curated object vocabulary.</p><div class="tags"><span>Python</span><span>YOLO-World</span><span>OpenCV</span><span>Text-to-speech</span></div><div class="card-note">The browser preview demonstrates the workflow and sample object vocabulary. It does not load YOLO-World, access the camera or run Windows speech.</div><div class="project-actions"><a class="try" href="demos/visionspeak-student/">Try browser demo ↗</a><a class="story" href="projects/visionspeak-student.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Vision-speak" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="health" data-search="carebridge online doctor patient intake symptom records vital signs php mysql clinician review healthcare">
-<div class="card-top"><span class="domain">HEALTHCARE SYSTEMS</span><span class="status">Workflow preview</span></div><div class="project-icon">✚</div><h3>CareBridge — Health Assistant</h3><p>A PHP and MySQL starter for patient registration, symptom and medical-history intake, manually entered vital signs, medicine-reference lookup and clinician review.</p><div class="tags"><span>PHP 8+</span><span>MySQL</span><span>Patient intake</span><span>Clinician review</span></div><div class="card-note">The preview is a browser-side workflow adaptation, not the original PHP/MySQL deployment. It does not diagnose, prescribe or recommend treatment.</div><div class="project-actions"><a class="try" href="demos/carebridge/">Try browser demo ↗</a><a class="story" href="projects/carebridge.html">Project story</a><a class="source" href="https://github.com/aaa234-design/AI-Online-Doctor-Health-Assistant" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">HEALTHCARE SYSTEMS</span><span class="status">Workflow preview</span></div><div class="project-visual visual-health"><div class="visual-head"><span>CAREBRIDGE / PATIENT INTAKE</span><b>WORKFLOW</b></div><div class="health-flow"><div class="health-step active">01 <b>Patient details</b><span>Intake form</span></div><div class="health-step">02 <b>Clinical review</b><span>Human assessment</span></div><div class="health-step">03 <b>Follow-up</b><span>Care coordination</span></div></div></div><div class="project-icon">✚</div><h3>CareBridge — Health Assistant</h3><p>A PHP and MySQL starter for patient registration, symptom and medical-history intake, manually entered vital signs, medicine-reference lookup and clinician review.</p><div class="tags"><span>PHP 8+</span><span>MySQL</span><span>Patient intake</span><span>Clinician review</span></div><div class="card-note">The preview is a browser-side workflow adaptation, not the original PHP/MySQL deployment. It does not diagnose, prescribe or recommend treatment.</div><div class="project-actions"><a class="try" href="demos/carebridge/">Try browser demo ↗</a><a class="story" href="projects/carebridge.html">Project story</a><a class="source" href="https://github.com/aaa234-design/AI-Online-Doctor-Health-Assistant" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="learning" data-search="body atlas human biology organ explorer body systems quiz flask sqlite education anatomy">
-<div class="card-top"><span class="domain">SCIENCE & LEARNING</span><span class="status">Interactive adaptation</span></div><div class="project-icon">◎</div><h3>BODY ATLAS</h3><p>A human-biology learning explorer with organ search, body-system filters, detail panels, key facts and a knowledge quiz.</p><div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>Biology</span></div><div class="card-note">Search, organ details and quiz scoring work in the browser using embedded learning data; the original Flask API and SQLite database are not connected.</div><div class="project-actions"><a class="try" href="demos/body-atlas/">Try browser demo ↗</a><a class="story" href="projects/body-atlas.html">Project story</a><a class="source" href="https://github.com/aaa234-design/BODY-ATLAS" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">SCIENCE & LEARNING</span><span class="status">Interactive adaptation</span></div><div class="project-visual visual-body"><div class="visual-head"><span>BODY ATLAS / LEARN</span><b>EXPLORER</b></div><div class="body-layout"><div class="body-figure"><i></i><b></b><em></em></div><div class="body-facts"><small>BODY SYSTEM</small><strong>Explore anatomy</strong><span>Organ guide</span><span>Key facts</span><span>Knowledge quiz</span></div></div></div><div class="project-icon">◎</div><h3>BODY ATLAS</h3><p>A human-biology learning explorer with organ search, body-system filters, detail panels, key facts and a knowledge quiz.</p><div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>Biology</span></div><div class="card-note">Search, organ details and quiz scoring work in the browser using embedded learning data; the original Flask API and SQLite database are not connected.</div><div class="project-actions"><a class="try" href="demos/body-atlas/">Try browser demo ↗</a><a class="story" href="projects/body-atlas.html">Project story</a><a class="source" href="https://github.com/aaa234-design/BODY-ATLAS" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="learning" data-search="wordwise multilingual dictionary translation vocabulary speech pdf OCR">
-<div class="card-top"><span class="domain">LANGUAGE TECHNOLOGY</span><span class="status">Working browser app</span></div><div class="project-icon">文</div><h3>WordWise</h3><p>A multilingual dictionary and language-learning workspace with definitions, phonetics, translations, saved vocabulary, PDF text tools and browser speech.</p><div class="tags"><span>HTML / CSS / JS</span><span>Dictionary API</span><span>Translation API</span><span>Web Speech</span></div><div class="card-note">The browser experience runs its actual front-end flows and public API integrations. Availability, translation coverage, microphone support and voice quality depend on external services and the device.</div><div class="project-actions"><a class="try" href="demos/wordwise/">Try working app ↗</a><a class="story" href="projects/wordwise.html">Project story</a><a class="source" href="https://github.com/aaa234-design/WordWise" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">LANGUAGE TECHNOLOGY</span><span class="status">Working browser app</span></div><div class="project-visual visual-word"><div class="visual-head"><span>WORDWISE / LANGUAGE</span><b>LEARN</b></div><div class="word-entry"><small>WORD OF THE MOMENT</small><strong>Curiosity <span>/ˌkjʊəriˈɒsɪti/</span></strong><p>A strong desire to know or learn something.</p><div class="word-pills"><i>Definition</i><i>Translation</i><i>Save word</i></div></div></div><div class="project-icon">文</div><h3>WordWise</h3><p>A multilingual dictionary and language-learning workspace with definitions, phonetics, translations, saved vocabulary, PDF text tools and browser speech.</p><div class="tags"><span>HTML / CSS / JS</span><span>Dictionary API</span><span>Translation API</span><span>Web Speech</span></div><div class="card-note">The browser experience runs its actual front-end flows and public API integrations. Availability, translation coverage, microphone support and voice quality depend on external services and the device.</div><div class="project-actions"><a class="try" href="demos/wordwise/">Try working app ↗</a><a class="story" href="projects/wordwise.html">Project story</a><a class="source" href="https://github.com/aaa234-design/WordWise" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="learning" data-search="AI smart IQ analyzer reasoning quiz five questions python streamlit logic numerical pattern verbal">
-<div class="card-top"><span class="domain">REASONING & LEARNING</span><span class="status">Interactive quiz</span></div><div class="project-icon">⌗</div><h3>AI Smart IQ Analyzer</h3><p>A five-question reasoning quiz covering logical, numerical, pattern and verbal questions, with automatic scoring, feedback and answer explanations.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Reasoning quiz</span></div><div class="card-note">The browser adaptation reproduces the quiz flow and scoring. Five questions are not a standardized IQ test; this is not a validated psychometric assessment.</div><div class="project-actions"><a class="try" href="demos/iq-test/">Try interactive quiz ↗</a><a class="story" href="projects/iq-test.html">Project story</a><a class="source" href="https://github.com/aaa234-design/AI-Smart-IQ-Analyzer" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">REASONING & LEARNING</span><span class="status">Interactive quiz</span></div><div class="project-visual visual-iq"><div class="visual-head"><span>REASONING CHALLENGE</span><b>QUIZ</b></div><div class="iq-question"><small>QUESTION 03 / 05</small><strong>Find the next number</strong><div class="iq-options"><i>12</i><i class="selected">16</i><i>18</i><i>20</i></div><span>Logic · Patterns · Feedback</span></div></div><div class="project-icon">⌗</div><h3>AI Smart IQ Analyzer</h3><p>A five-question reasoning quiz covering logical, numerical, pattern and verbal questions, with automatic scoring, feedback and answer explanations.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Reasoning quiz</span></div><div class="card-note">The browser adaptation reproduces the quiz flow and scoring. Five questions are not a standardized IQ test; this is not a validated psychometric assessment.</div><div class="project-actions"><a class="try" href="demos/iq-test/">Try interactive quiz ↗</a><a class="story" href="projects/iq-test.html">Project story</a><a class="source" href="https://github.com/aaa234-design/AI-Smart-IQ-Analyzer" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 <article class="mentor-card" data-domain="tools" data-search="student result calculator marks grades percentage class records print pdf offline">
-<div class="card-top"><span class="domain">STUDENT UTILITIES</span><span class="status">Working offline app</span></div><div class="project-icon">∑</div><h3>Student Result Calculator</h3><p>An offline result tool with editable subjects and maximum marks, automatic totals, percentage and grades, saved student records, class filters and print-to-PDF reports.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Local storage</span></div><div class="card-note">The portfolio adaptation works locally in the browser. Saved records stay on the same device/browser; PDF export uses the browser print dialog.</div><div class="project-actions"><a class="try" href="demos/student-result-calculator/">Try working app ↗</a><a class="story" href="projects/student-result-calculator.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Student-Result-Calculator" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
+<div class="card-top"><span class="domain">STUDENT UTILITIES</span><span class="status">Working offline app</span></div><div class="project-visual visual-result"><div class="visual-head"><span>STUDENT RESULTS</span><b>OFFLINE TOOL</b></div><div class="result-paper"><div><small>STUDENT REPORT</small><strong>Academic summary</strong></div><div class="result-lines"><i></i><i></i><i></i></div><div class="result-total"><span>Percentage</span><b>84.5%</b></div></div></div><div class="project-icon">∑</div><h3>Student Result Calculator</h3><p>An offline result tool with editable subjects and maximum marks, automatic totals, percentage and grades, saved student records, class filters and print-to-PDF reports.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Local storage</span></div><div class="card-note">The portfolio adaptation works locally in the browser. Saved records stay on the same device/browser; PDF export uses the browser print dialog.</div><div class="project-actions"><a class="try" href="demos/student-result-calculator/">Try working app ↗</a><a class="story" href="projects/student-result-calculator.html">Project story</a><a class="source" href="https://github.com/aaa234-design/Student-Result-Calculator" target="_blank" rel="noopener noreferrer">Student GitHub ↗</a></div>
 </article>
 </div>
 <p id="no-results" hidden style="color:var(--m-muted);padding:20px 0">No matching projects. Try another keyword or filter.</p>
 </section>
 <section class="section">
-<div class="section-head"><div><div class="kicker">02 / THE MENTORSHIP</div><h2>How learning becomes building.</h2></div><p>The aim is not to take credit for student work. It is to make the learning process visible: understand a problem, explore a domain, build a solution and explain what was learned.</p></div>
+<div class="section-head"><div><div class="kicker">02 / THE MENTORSHIP</div><h2>How learning becomes building.</h2></div><p>My role is to make the learning journey clearer: help students frame a problem, explore the right concepts, work through challenges and communicate what they have built. The student remains the creator of the work.</p></div>
 <div class="steps">
-<div class="step"><b>01 · Understand</b><p>Start with a real problem, identify users and define what the project should help them do.</p></div>
-<div class="step"><b>02 · Explore</b><p>Break down the domain, compare possible approaches and learn the tools needed for the task.</p></div>
-<div class="step"><b>03 · Build & debug</b><p>Guide implementation, testing, debugging and iterative improvement while students develop their own work.</p></div>
-<div class="step"><b>04 · Present</b><p>Help students explain the problem, demonstrate the result, discuss limitations and share their source code.</p></div>
+<div class="step"><b>01 · Find the why</b><p>Help students recognise a real-world need, identify who it affects and define a useful project goal.</p></div>
+<div class="step"><b>02 · Learn the domain</b><p>Introduce relevant concepts, technologies and approaches so students understand the problem before building.</p></div>
+<div class="step"><b>03 · Build with guidance</b><p>Support planning, implementation, debugging and iteration while students do the hands-on development.</p></div>
+<div class="step"><b>04 · Own the outcome</b><p>Encourage students to demonstrate their work, explain decisions, recognise limitations and share their code.</p></div>
 </div>
 </section>
 <section class="section">
