@@ -108,12 +108,12 @@ flowchart LR
 ## ◈ Technical Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,c,cpp,java,react,nodejs,express,mongodb,mysql,sqlite,firebase,git,github,linux,postman&perline=8" alt="Languages, frameworks, databases and tools used across projects" />
+  <img src="https://skillicons.dev/icons?i=js,python,c,cpp,java,react,nodejs,express,mongodb,git,github,linux,postman&perline=8" alt="Languages, frameworks, databases and tools used across projects" />
 </p>
 
 - **Languages:** JavaScript, Python, C, C++, Java, SQL
 - **Frontend & backend:** React, Node.js, Express, REST APIs, HTML, CSS
-- **Data & storage:** MongoDB, MySQL, SQLite, Firebase
+- **Data & storage:** MongoDB/Mongoose, browser localStorage
 - **AI & computer vision:** Groq API integration, OpenCV, Ultralytics YOLO
 - **Tools & analytics:** Git, GitHub, Postman, Linux, Power BI, Power Query, DAX
 
