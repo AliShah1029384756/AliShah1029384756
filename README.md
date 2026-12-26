@@ -121,7 +121,7 @@ flowchart LR
 
 ## ◈ Beyond the Code
 
-**Digital Marketing Intern · Atlas Honda Pakistan**  
+**Digital Marketing Intern · Atlas Honda Cars (Pakistan) Ltd.**  
 *June–August 2026 · Lahore*  
 Completed a six-week internship and gained exposure to digital marketing workflows in the motorcycle business.
 
