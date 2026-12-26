@@ -115,7 +115,7 @@ flowchart LR
 - **Frontend & backend:** React, Node.js, Express, REST APIs, HTML, CSS
 - **Data & storage:** MongoDB/Mongoose, browser localStorage
 - **AI & computer vision:** Groq API integration, OpenCV, Ultralytics YOLO
-- **Tools & analytics:** Git, GitHub, Postman, Linux, Power BI, Power Query, DAX
+- **Tools & analytics:** Git, GitHub, Postman, Linux, Power BI coursework, Power Query, DAX
 
 *Tools listed reflect hands-on use across projects and learning; depth varies by technology.*
 
