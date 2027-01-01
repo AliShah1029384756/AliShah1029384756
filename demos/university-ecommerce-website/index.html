@@ -135,7 +135,7 @@ const KEY='furni-demo-cart',PRODUCTS=[
 let cart=read(),user=readUser();
 function read(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(v))return [];return v.map(item=>{const product=PRODUCTS.find(p=>p.id===String(item?.id));if(!product)return null;const quantity=Math.max(1,Math.min(20,Math.floor(Number(item.quantity)||1)));return {...product,quantity}}).filter(Boolean)}catch(e){return []}}
 function readUser(){try{return JSON.parse(localStorage.getItem('furni-demo-user')||'null')}catch(e){return null}}
-function save(){localStorage.setItem(KEY,JSON.stringify(cart));render()}
+function save(){localStorage.setItem(KEY,JSON.stringify(cart));renderCart()}
 function money(n){return 'Rs '+Number(n||0).toLocaleString('en-PK')}
 function toast(s){const r=document.getElementById('toastRoot');r.innerHTML='<div class="toast">'+s+'</div>';setTimeout(()=>r.innerHTML='',2200)}
 function go(id){document.querySelectorAll('.view').forEach(v=>v.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));if(id==='cart')renderCart();if(id==='checkout')renderCheckout();window.scrollTo({top:0,behavior:'smooth'})}
