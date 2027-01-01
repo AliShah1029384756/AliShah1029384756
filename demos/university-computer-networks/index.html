@@ -2,7 +2,57 @@
 <style>
 :root{--bg:#101a15;--panel:#19271f;--panel2:#22352a;--line:#304438;--ink:#edf3ed;--muted:#9caf9f;--green:#9dc58a;--lime:#d4e8a8;--gold:#d6ad65;--red:#df8d7d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{min-height:100vh}.top{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(3vw,16px);background:#142119}.brand{display:flex;align-items:center;gap:12px}.mark{width:39px;height:39px;border-radius:11px;background:var(--lime);color:#1d3024;display:grid;place-items:center;font-size:23px}.brand b{display:block;font-size:16px}.brand small{color:var(--muted);font-size:11px}.status{display:flex;gap:8px;align-items:center;color:var(--gold);font-size:11px}.dot{width:8px;height:8px;border-radius:50%;background:currentColor}.wrap{max-width:1380px;margin:auto;padding:24px}.notice{padding:11px 14px;background:#352c1d;border:1px solid #655333;border-radius:9px;color:#f2dcae;font-size:12px;margin-bottom:18px}.heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:18px}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.heading h1{font:32px Georgia,serif;margin:4px 0}.heading p{margin:0;color:var(--muted)}.layout{display:grid;grid-template-columns:275px minmax(320px,1fr) 300px;gap:15px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px;min-width:0}.panel h2{font-size:15px;margin:0 0 14px}.field{width:100%;background:#101b15;border:1px solid var(--line);border-radius:7px;padding:10px 11px;color:var(--ink);margin-bottom:9px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:7px;padding:9px 11px;font-size:12px;font-weight:650}.btn.primary{background:var(--lime);color:#1b2b20;border-color:var(--lime)}.btn.ghost{background:transparent}.btn:disabled{opacity:.4;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap}.help{font-size:11px;color:var(--muted);margin:9px 0}.sep{height:1px;background:var(--line);margin:15px 0}.users{display:grid;gap:8px}.user{display:flex;align-items:center;gap:9px;padding:9px;border:1px solid var(--line);border-radius:8px}.avatar{width:32px;height:32px;border-radius:50%;background:#314a39;display:grid;place-items:center}.userinfo{flex:1;min-width:0}.userinfo b{display:block;font-size:12px}.userinfo small{color:var(--muted);font-size:10px}.role{color:var(--green);font-size:10px}.board-panel{display:flex;flex-direction:column;align-items:center}.board-head{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.board-head h2{margin:0}.board{width:min(100%,520px);aspect-ratio:1;display:grid;grid-template-columns:repeat(8,1fr);border:5px solid #304438;border-radius:5px;overflow:hidden;touch-action:manipulation}.square{display:grid;place-items:center;position:relative;cursor:pointer;user-select:none;font-size:clamp(22px,4vw,48px);line-height:1}.square.light{background:#e6d7b7;color:#28372c}.square.dark{background:#779171;color:#f8f5e9}.square.selected{outline:3px solid #e4b75f;outline-offset:-3px}.square.possible:after{content:"";position:absolute;width:24%;height:24%;border-radius:50%;background:#233d28a8}.square.capture:after{content:"";position:absolute;inset:4px;border:4px solid #d7a64e;border-radius:50%}.coords{position:absolute;font-size:8px;opacity:.65;bottom:3px;left:4px}.turn{margin:12px 0 3px;font-size:12px;color:var(--green)}.game-status{font-size:11px;color:var(--muted);min-height:18px}.chat{height:420px;display:flex;flex-direction:column}.chatlog{flex:1;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:4px 0}.bubble{align-self:flex-start;max-width:90%;background:#283c2e;padding:8px 10px;border-radius:9px;font-size:12px;overflow-wrap:anywhere}.bubble.me{align-self:flex-end;background:#3b4d31}.bubble small{display:block;color:#b4c6b4;font-size:9px;margin-top:3px}.chatform{display:flex;gap:7px;border-top:1px solid var(--line);padding-top:11px}.chatform .field{margin:0;min-width:0}.empty{padding:25px 5px;text-align:center;color:var(--muted);font-size:12px}.roomtag{display:inline-block;background:#293d2e;border-radius:20px;color:var(--green);padding:4px 9px;font-size:10px}.footer{padding:18px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;margin-top:22px}.toast{position:fixed;right:18px;bottom:18px;background:#2a4031;border:1px solid #47634b;border-radius:8px;padding:11px 15px;z-index:9}.hidden{display:none!important}
 @media(max-width:1050px){.layout{grid-template-columns:250px minmax(320px,1fr)}.right{grid-column:1/-1}.chat{height:260px}}@media(max-width:680px){.top{height:60px}.wrap{padding:15px 11px}.heading{align-items:flex-start;flex-direction:column}.heading h1{font-size:27px}.layout{grid-template-columns:1fr}.right{grid-column:auto}.board{width:min(100%,430px)}.panel{padding:13px}.chat{height:250px}}
-</style></head><body><header class="top"><div class="brand"><div class="mark">♞</div><div><b>Chess Rooms</b><small>Multiplayer coursework preview</small></div></div><div class="status"><span class="dot"></span>Local simulation</div></header>
+</style><style id="portfolio-polish">
+:root{--bg:#0b1220;--panel:#111d30;--panel2:#172840;--line:#263b56;--ink:#f2f6fc;--muted:#9aabc2;--green:#8fd7c2;--lime:#d5f2e8;--gold:#e6c17b;--red:#ed958c}
+body{background:radial-gradient(ellipse at 50% -20%,#1d3b5e 0,transparent 48%),linear-gradient(180deg,#0b1220,#0c1627 65%,#0a1321);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.005em}
+.top{height:76px;padding-inline:max(4vw,20px);background:#0d1929eF;border-bottom-color:#263b56;backdrop-filter:blur(16px)}
+.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#c7f1e5,#74cbb7);box-shadow:0 8px 26px #65cdb52a;font-size:25px}
+.brand b{font-size:15px;letter-spacing:.02em}.brand small{font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.status{padding:8px 12px;border:1px solid #2c4960;border-radius:999px;background:#13263a;color:#9fe2cf;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.dot{box-shadow:0 0 0 4px #8fd7c21c}
+.wrap{max-width:1480px;padding:30px clamp(14px,3vw,38px) 38px}
+.notice{padding:13px 16px;background:linear-gradient(110deg,#332b20,#282638);border:1px solid #66543b;border-radius:13px;color:#f4dfb8;line-height:1.6}
+.heading{align-items:center;margin:28px 0 22px}.eyebrow{font-size:10px;letter-spacing:.2em;color:#8fd7c2}
+.heading h1{font:clamp(32px,4vw,48px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:8px 0 10px;color:#f4f7fc}
+.heading p{font-size:14px;max-width:580px;line-height:1.7}
+.roomtag{padding:8px 13px;border:1px solid #35536c;background:#132a3d;color:#b7e9dc;font-size:11px;font-weight:700;letter-spacing:.04em}
+.layout{grid-template-columns:minmax(230px,270px) minmax(340px,1fr) minmax(250px,290px);gap:18px}
+.panel{background:linear-gradient(155deg,#14243a,#101d30 70%);border:1px solid #2a405c;border-radius:20px;padding:20px;box-shadow:0 18px 50px #02081242,inset 0 1px #ffffff08}
+.panel h2{font-size:14px;letter-spacing:.025em;margin-bottom:16px}
+.field{background:#0b1728;border:1px solid #304761;border-radius:10px;padding:12px 13px;color:#f2f6fc;min-height:44px;outline:none;transition:border-color .18s,box-shadow .18s}
+.field:focus{border-color:#8fd7c2;box-shadow:0 0 0 3px #8fd7c21e}
+.field::placeholder{color:#8296ad}
+.btn{background:#1a2d46;border:1px solid #38516e;border-radius:10px;padding:10px 14px;min-height:42px;font-size:12px;transition:transform .18s,border-color .18s,background .18s}
+.btn:hover:not(:disabled){transform:translateY(-1px);border-color:#8fd7c2;background:#203a55}
+.btn.primary{background:linear-gradient(135deg,#b9eddd,#82d2be);border-color:#b9eddd;color:#0d2828;box-shadow:0 8px 20px #72cdb52a}
+.btn.primary:hover:not(:disabled){background:#d1f5e9}
+.actions{gap:9px}.help{line-height:1.65;color:#9eafc4}.sep{background:#2b4059;margin:18px 0}
+.user{padding:10px;border:1px solid #2d435e;border-radius:12px;background:#0e1b2d}
+.avatar{width:36px;height:36px;background:#203d51;color:#b9eddd;font-size:17px}
+.role{color:#9fe2cf;font-weight:700;letter-spacing:.04em}
+.board-panel{padding:22px;background:radial-gradient(ellipse at 50% 38%,#1b3450,#111f33 68%);border-color:#35506e}
+.board-head{margin-bottom:16px}.board-head h2{font-size:15px}
+.board{width:min(100%,610px);border:8px solid #182b42;border-radius:13px;box-shadow:0 18px 45px #03091485,0 0 0 1px #7896b444;overflow:hidden}
+.square{font-size:clamp(24px,4.5vw,54px);transition:filter .12s}
+.square.light{background:#e9e4d7;color:#25334a}.square.dark{background:#718b9b;color:#f7f4eb}
+.square:hover{filter:brightness(1.08)}
+.square.selected{outline:4px solid #f2cb72;outline-offset:-4px;z-index:1}
+.square.possible:after{background:#183d3caa;width:21%;height:21%}
+.square.capture:after{border:4px solid #d78d70;inset:5%;box-shadow:inset 0 0 0 2px #fff5}
+.turn{font-size:13px;font-weight:750;color:#a8ead7;margin-top:17px}
+.game-status{font-size:12px;color:#c2cde0;min-height:20px}
+.chat{height:460px}.chatlog{gap:10px}
+.bubble{background:#1a3048;border:1px solid #2c4763;border-radius:14px 14px 14px 5px;padding:10px 12px;line-height:1.5}
+.bubble.me{background:#21483f;border-color:#397060;border-radius:14px 14px 5px 14px}
+.bubble small{color:#a9c5c3}
+.chatform{padding-top:13px;border-color:#2b4059}.chatform .field{flex:1}
+.empty{color:#91a4bc}.footer{border-color:#263b56;padding-top:22px;color:#8498b1}
+button:focus-visible{outline:3px solid #a8ead7;outline-offset:3px}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(220px,.8fr) minmax(0,1.4fr)}.right{grid-column:1/-1}.chat{height:270px}}
+@media(max-width:680px){.top{height:66px;padding-inline:14px}.status{font-size:9px;padding:7px 9px}.wrap{padding:18px 12px 28px}.heading{gap:10px}.heading h1{font-size:32px}.heading p{font-size:13px}.roomtag{align-self:flex-start}.layout{grid-template-columns:1fr;gap:12px}.panel{padding:15px;border-radius:16px}.board-panel{padding:14px 10px}.board{width:100%;border-width:5px;border-radius:9px}.square{font-size:clamp(24px,9vw,43px)}.chat{height:245px}.actions .btn{flex:1}.footer{padding:16px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head><body><header class="top"><div class="brand"><div class="mark">♞</div><div><b>Chess Rooms</b><small>Multiplayer coursework preview</small></div></div><div class="status"><span class="dot"></span>Local simulation</div></header>
 <main class="wrap"><div class="notice"><b>Simulation notice:</b> This portfolio demo uses a local chess engine and simulated room members. It does not connect to Socket.IO, create real rooms across devices, or synchronize games over a network.</div>
 <div class="heading"><div><div class="eyebrow">Computer Networks · Real-time systems</div><h1>Play a room. Share the board.</h1><p>Explore the room, player, spectator, chess and chat workflows.</p></div><span class="roomtag" id="roomBadge">No room joined</span></div>
 <div class="layout">
