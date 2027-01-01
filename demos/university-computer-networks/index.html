@@ -51,6 +51,22 @@ button:focus-visible{outline:3px solid #a8ead7;outline-offset:3px}
 @media(max-width:1050px){.layout{grid-template-columns:minmax(220px,.8fr) minmax(0,1.4fr)}.right{grid-column:1/-1}.chat{height:270px}}
 @media(max-width:680px){.top{height:66px;padding-inline:14px}.status{font-size:9px;padding:7px 9px}.wrap{padding:18px 12px 28px}.heading{gap:10px}.heading h1{font-size:32px}.heading p{font-size:13px}.roomtag{align-self:flex-start}.layout{grid-template-columns:1fr;gap:12px}.panel{padding:15px;border-radius:16px}.board-panel{padding:14px 10px}.board{width:100%;border-width:5px;border-radius:9px}.square{font-size:clamp(24px,9vw,43px)}.chat{height:245px}.actions .btn{flex:1}.footer{padding:16px 12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Final responsive and board-detail pass */
+.board{isolation:isolate;box-shadow:0 18px 45px #03091485,0 0 0 1px #7896b444,inset 0 0 0 1px #ffffff20}
+.square{min-width:0;min-height:0;padding:0;border:0;border-radius:0;display:grid;place-items:center;font-family:"Segoe UI Symbol",system-ui,sans-serif;font-weight:500}
+.square:focus-visible{outline:3px solid #f2cb72;outline-offset:-4px;z-index:2}
+.square.selected{background-image:linear-gradient(#f2cb7230,#f2cb7230)}
+.square.possible:after{pointer-events:none}
+.square.capture:after{pointer-events:none}
+.board-head .actions{flex-shrink:0}
+.board-head .btn{min-width:54px}
+.chatform .btn{min-width:62px}
+#roomMessage{min-height:18px}
+#toast:not(:empty){max-width:min(360px,calc(100vw - 32px));padding:12px 16px;border:1px solid #52756e;border-radius:12px;background:#142b35;color:#d8f7ee;box-shadow:0 16px 42px #02091480;font-size:12px}
+@media(max-width:680px){.top{gap:10px}.brand{min-width:0}.brand small{font-size:9px}.status{white-space:nowrap}.heading h1{font-size:clamp(29px,8vw,36px)}.layout{gap:12px}.board{width:min(100%,calc(100vw - 48px));}.square{font-size:clamp(25px,9vw,43px)}.board-head{align-items:center}.board-head h2{font-size:14px}.panel.right{min-width:0}.chat{height:235px}.chatform{gap:6px}.chatform .field{font-size:13px}.footer{line-height:1.65}}
+@media(max-width:360px){.status{font-size:8px;padding:6px 8px}.mark{width:36px;height:36px}.brand{gap:8px}.board{width:calc(100vw - 42px)}.square{font-size:clamp(22px,8.5vw,31px)}.panel{padding:12px}}
+
 </style>
 </head><body><header class="top"><div class="brand"><div class="mark">♞</div><div><b>Chess Rooms</b><small>Multiplayer coursework preview</small></div></div><div class="status"><span class="dot"></span>Local simulation</div></header>
 <main class="wrap"><div class="notice"><b>Simulation notice:</b> This portfolio demo uses a local chess engine and simulated room members. It does not connect to Socket.IO, create real rooms across devices, or synchronize games over a network.</div>
