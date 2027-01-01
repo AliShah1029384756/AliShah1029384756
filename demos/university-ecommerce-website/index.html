@@ -123,14 +123,14 @@ button:disabled{cursor:not-allowed;opacity:.45}
 <script>
 (function(){
 const KEY='furni-demo-cart',PRODUCTS=[
-{id:'1',name:'Nordic Chair',price:14000,icon:'🪑',category:'Chairs'},
-{id:'2',name:'Modern Chair',price:12500,icon:'🪑',category:'Chairs'},
-{id:'3',name:'Kruzo Aero Chair',price:21840,icon:'💺',category:'Chairs'},
-{id:'4',name:'Ergonomic Chair',price:12040,icon:'🪑',category:'Office'},
-{id:'5',name:'Minimalist Chair',price:15200,icon:'🪑',category:'Chairs'},
-{id:'6',name:'Vintage Chair',price:18750,icon:'🛋️',category:'Lounge'},
-{id:'7',name:'Executive Chair',price:24990,icon:'💺',category:'Office'},
-{id:'8',name:'Lounge Chair',price:16500,icon:'🛋️',category:'Lounge'}];
+{id:'1',name:'Nordic Chair',price:14000,category:'Chairs'},
+{id:'2',name:'Modern Chair',price:12500,category:'Chairs'},
+{id:'3',name:'Kruzo Aero Chair',price:21840,category:'Chairs'},
+{id:'4',name:'Ergonomic Chair',price:12040,category:'Office'},
+{id:'5',name:'Minimalist Chair',price:15200,category:'Chairs'},
+{id:'6',name:'Vintage Chair',price:18750,category:'Lounge'},
+{id:'7',name:'Executive Chair',price:24990,category:'Office'},
+{id:'8',name:'Lounge Chair',price:16500,category:'Lounge'}];
 let cart=read(),user=readUser();
 function read(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}}
 function readUser(){try{return JSON.parse(localStorage.getItem('furni-demo-user')||'null')}catch(e){return null}}
